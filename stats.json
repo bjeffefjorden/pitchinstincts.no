@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "sample": false,
- "updated": "2026-11-26",
- "data_through": "2026-11-25",
+ "updated": "2026-11-28",
+ "data_through": "2026-11-27",
  "channels": {
   "instagram": {
-   "followers": 310,
+   "followers": 311,
    "followers_weekly": [
     {
      "week_start": "2026-10-19",
@@ -29,12 +29,12 @@
     },
     {
      "week_start": "2026-11-23",
-     "followers": 310
+     "followers": 311
     }
    ],
-   "views_total": 56038,
-   "likes_total": 703,
-   "posts_published": 99,
+   "views_total": 57156,
+   "likes_total": 718,
+   "posts_published": 101,
    "weekly": [
     {
      "week_start": "2026-10-26",
@@ -58,8 +58,8 @@
     },
     {
      "week_start": "2026-11-23",
-     "views": 1304,
-     "likes": 4,
+     "views": 2422,
+     "likes": 20,
      "partial": true
     }
    ]
@@ -92,9 +92,9 @@
      "followers": 22
     }
    ],
-   "views_total": 29714,
-   "likes_total": 71,
-   "posts_published": 113,
+   "views_total": 30219,
+   "likes_total": 73,
+   "posts_published": 115,
    "weekly": [
     {
      "week_start": "2026-10-26",
@@ -118,16 +118,16 @@
     },
     {
      "week_start": "2026-11-23",
-     "views": 1322,
-     "likes": 5,
+     "views": 1827,
+     "likes": 7,
      "partial": true
     }
    ]
   },
   "app_store": {
-   "downloads_total": 265,
-   "last_7d": 4,
-   "last_30d": 34,
+   "downloads_total": 270,
+   "last_7d": 8,
+   "last_30d": 36,
    "weekly": [
     {
      "week_start": "2026-10-05",
@@ -159,15 +159,15 @@
     },
     {
      "week_start": "2026-11-23",
-     "downloads": 3,
+     "downloads": 8,
      "partial": true
     }
    ]
   },
   "google_play": {
-   "downloads_total": 37,
-   "last_7d": 10,
-   "last_30d": 37,
+   "downloads_total": 40,
+   "last_7d": 4,
+   "last_30d": 26,
    "weekly": [
     {
      "week_start": "2026-10-19",
@@ -187,7 +187,11 @@
     },
     {
      "week_start": "2026-11-16",
-     "downloads": 3,
+     "downloads": 4
+    },
+    {
+     "week_start": "2026-11-23",
+     "downloads": 2,
      "partial": true
     }
    ],
@@ -202,7 +206,7 @@
    "hook": "Up. Back. Through.",
    "url": "https://www.instagram.com/reel/DfAp41ugm8M/",
    "date": "2026-10-27",
-   "views": 2924,
+   "views": 2932,
    "likes": 30
   },
   {
@@ -220,7 +224,7 @@
    "hook": "Hiding is easy. Hit it long, blame the pitch, go home.",
    "url": "https://www.instagram.com/reel/DeqgmVFAux4/",
    "date": "2026-10-19",
-   "views": 2135,
+   "views": 2136,
    "likes": 32
   },
   {
@@ -229,7 +233,7 @@
    "hook": "The third man runs before the ball arrives. ⚽",
    "url": "https://www.instagram.com/reel/DfsDYDiAQ2d/",
    "date": "2026-11-13",
-   "views": 1783,
+   "views": 1785,
    "likes": 27
   },
   {
@@ -274,7 +278,7 @@
    "hook": "Apoyo. Descarga. Tercer hombre. 🐺",
    "url": "https://www.instagram.com/reel/DfQXpRyA7c_/",
    "date": "2026-11-02",
-   "views": 1439,
+   "views": 1442,
    "likes": 25
   },
   {
@@ -292,10 +296,10 @@
   "rows": [
    {
     "code": "NO",
-    "downloads": 250
+    "downloads": 251
    }
   ],
-  "other": 15
+  "other": 19
  },
  "milestones": [
   {
