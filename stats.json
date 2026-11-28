@@ -291,15 +291,191 @@
    "likes": 14
   }
  ],
+ "bubbles": [
+  {
+   "h": "This rondo is your build-up in disguise.",
+   "u": "https://www.instagram.com/reel/DgRq0ANh5wN/"
+  },
+  {
+   "h": "The best pass in the box is backwards.",
+   "u": "https://www.instagram.com/reel/DgO8dx8AaQX/"
+  },
+  {
+   "h": "He never touched the ball. His run made the goal.",
+   "u": "https://www.instagram.com/reel/DgMiGA2A5b0/"
+  },
+  {
+   "h": "Triangles keep the ball. Lines lose it.",
+   "u": "https://www.instagram.com/reel/DgLYi8TgN4P/"
+  },
+  {
+   "h": "Every answer they pick leaves a man free.",
+   "u": "https://www.instagram.com/reel/DgHLBprAfpl/"
+  },
+  {
+   "h": "The futsal high press has one weak spot: the pivot.",
+   "u": "https://www.instagram.com/reel/DgEnkhKg0dc/"
+  },
+  {
+   "h": "Futsal is coming to Pitch Instincts.",
+   "u": "https://www.instagram.com/reel/DgCvsOKg_1z/"
+  },
+  {
+   "h": "Go when the ball goes in. Not when it comes out.",
+   "u": "https://www.instagram.com/reel/DgCckkxAfJC/"
+  },
+  {
+   "h": "Stop chasing the ball.",
+   "u": "https://www.instagram.com/reel/DgAObp1ANYI/"
+  },
+  {
+   "h": "Pass wide = press. Win it. Go wide.",
+   "u": "https://www.instagram.com/reel/Df_0c4mgWZd/"
+  }
+ ],
  "countries": {
-  "min_count": 10,
+  "min_count": 1,
   "rows": [
    {
     "code": "NO",
-    "downloads": 251
+    "downloads": 282
+   },
+   {
+    "code": "US",
+    "downloads": 9
+   },
+   {
+    "code": "BR",
+    "downloads": 4
+   },
+   {
+    "code": "IT",
+    "downloads": 3
+   },
+   {
+    "code": "AU",
+    "downloads": 2
+   },
+   {
+    "code": "CD",
+    "downloads": 1
+   },
+   {
+    "code": "CN",
+    "downloads": 1
+   },
+   {
+    "code": "DK",
+    "downloads": 1
+   },
+   {
+    "code": "FI",
+    "downloads": 1
+   },
+   {
+    "code": "GB",
+    "downloads": 1
+   },
+   {
+    "code": "MX",
+    "downloads": 1
+   },
+   {
+    "code": "QA",
+    "downloads": 1
+   },
+   {
+    "code": "SE",
+    "downloads": 1
+   },
+   {
+    "code": "SN",
+    "downloads": 1
+   },
+   {
+    "code": "TW",
+    "downloads": 1
    }
   ],
-  "other": 19
+  "other": 0,
+  "stores": {
+   "app_store": [
+    {
+     "code": "NO",
+     "downloads": 251
+    },
+    {
+     "code": "US",
+     "downloads": 9
+    },
+    {
+     "code": "BR",
+     "downloads": 3
+    },
+    {
+     "code": "AU",
+     "downloads": 2
+    },
+    {
+     "code": "CN",
+     "downloads": 1
+    },
+    {
+     "code": "DK",
+     "downloads": 1
+    },
+    {
+     "code": "IT",
+     "downloads": 1
+    },
+    {
+     "code": "MX",
+     "downloads": 1
+    },
+    {
+     "code": "QA",
+     "downloads": 1
+    }
+   ],
+   "google_play": [
+    {
+     "code": "NO",
+     "downloads": 31
+    },
+    {
+     "code": "IT",
+     "downloads": 2
+    },
+    {
+     "code": "BR",
+     "downloads": 1
+    },
+    {
+     "code": "CD",
+     "downloads": 1
+    },
+    {
+     "code": "FI",
+     "downloads": 1
+    },
+    {
+     "code": "GB",
+     "downloads": 1
+    },
+    {
+     "code": "SE",
+     "downloads": 1
+    },
+    {
+     "code": "SN",
+     "downloads": 1
+    },
+    {
+     "code": "TW",
+     "downloads": 1
+    }
+   ]
+  }
  },
  "milestones": [
   {
