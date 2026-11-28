@@ -34,7 +34,7 @@ a.bubble:hover{background:#fff}.bubbleico{position:absolute;top:-10px;right:-10p
 </style>
 </head>
 <body><main>
-<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="120" height="120" alt=""></a><a class="bubble" id="bubble" href="https://www.instagram.com/p/DfbsqWkgXgo/"><span id="bubbletext">Score and you're out. Four v three until you're back.</span><span class="bubbleico" id="bubbleico"><svg role="img" aria-label="Instagram" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="#fff" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.2" fill="#fff" stroke="none"/></svg></span></a></div>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="120" height="120" alt=""></a><a class="bubble" id="bubble" href="https://www.instagram.com/reel/DgRq0ANh5wN/"><span id="bubbletext">This rondo is your build-up in disguise.</span><span class="bubbleico" id="bubbleico"><svg role="img" aria-label="Instagram" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="#fff" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.2" fill="#fff" stroke="none"/></svg></span></a></div>
 <h1>Pitch <span class="lime">Instincts</span></h1>
 <p class="tag" id="tag">Fant ikke sida.</p>
 <div class="card" id="storecard"><a class="badge" id="appstore" href="https://apps.apple.com/app/id6818114354"><img src="/badges/app-store-no.png" width="144" height="48" alt="Last ned fra App Store"></a><a class="badge" id="play" hidden><img width="161" height="48" alt=""></a><p class="soon" id="soon">Android-utgaven kommer.</p></div>
@@ -96,24 +96,26 @@ function stores(){
 }
 // Snakkeboblen ved logoen: roterer mellom siste innlegg og de forrige, høyst 60 tegn per krok, lik på alle språk (settes med verktøyet for boblen)
 /*bubble*/
-const BUBBLES=[{"h":"Score and you're out. Four v three until you're back.","u":"https://www.instagram.com/p/DfbsqWkgXgo/"},{"h":"Two touches. Seven on four. Mini goals angled inwards.","u":"https://www.instagram.com/reel/Dfgh_o6BmeA/"},{"h":"Three players. One triangle. Who moves first?","u":"https://www.instagram.com/reel/DfeSSN2A6Iq/"},{"h":"Lost it? You have eight seconds to win it back.","u":"https://www.instagram.com/reel/DflqPOygjHQ/"},{"h":"Four balls on four cones. Guard all four.","u":"https://www.instagram.com/reel/Dftg3ochG9u/"},{"h":"A man down? The block shifts together, not forward.","u":"https://www.instagram.com/reel/DfsQPVuAtLA/"},{"h":"The third man runs before the ball arrives.","u":"https://www.instagram.com/reel/DfsDYDiAQ2d/"},{"h":"Android coaches: we're on Google Play now 🤖","u":"/android/"}];
+const BUBBLES=[{"h":"This rondo is your build-up in disguise.","u":"https://www.instagram.com/reel/DgRq0ANh5wN/"},{"h":"The best pass in the box is backwards.","u":"https://www.instagram.com/reel/DgO8dx8AaQX/"},{"h":"He never touched the ball. His run made the goal.","u":"https://www.instagram.com/reel/DgMiGA2A5b0/"},{"h":"Triangles keep the ball. Lines lose it.","u":"https://www.instagram.com/reel/DgLYi8TgN4P/"},{"h":"Every answer they pick leaves a man free.","u":"https://www.instagram.com/reel/DgHLBprAfpl/"},{"h":"The futsal high press has one weak spot: the pivot.","u":"https://www.instagram.com/reel/DgEnkhKg0dc/"},{"h":"Futsal is coming to Pitch Instincts.","u":"https://www.instagram.com/reel/DgCvsOKg_1z/"},{"h":"Go when the ball goes in. Not when it comes out.","u":"https://www.instagram.com/reel/DgCckkxAfJC/"},{"h":"Stop chasing the ball.","u":"https://www.instagram.com/reel/DgAObp1ANYI/"},{"h":"Pass wide = press. Win it. Go wide.","u":"https://www.instagram.com/reel/Df_0c4mgWZd/"}];
 (function(){
-  // Snakkeboblen roterer mellom nyeste innlegg og de forrige (BUBBLES, nyeste først). Ren HTML/CSS/JS: lenkene er vanlige lenker, ingenting lastes fra Meta.
-  // Uten JavaScript og ved redusert bevegelse står den nyeste. Pause ved hover, fokus, trykk og når fanen er skjult.
+  // Snakkeboblen roterer mellom nyeste Reel og de forrige (nyeste først). Ren HTML/CSS/JS: lenkene er vanlige lenker, ingenting lastes fra Meta.
+  // Lista henter siden fra sin egen /stats.json (feltet bubbles, fornyet hver uke); feiler det, eller er det under to gyldige, brukes den innebygde BUBBLES.
+  // Uten JavaScript og ved redusert bevegelse står den nyeste stille. Pause ved hover, fokus, trykk og når fanen er skjult.
   var bb=document.getElementById("bubble"),tx=document.getElementById("bubbletext"),ic=document.getElementById("bubbleico");
-  if(!bb||!tx||BUBBLES.length<2)return;
-  var INTERVAL=7000,FADE=350,cur=0,tick=null,swap=null,hover=false,focus=false,press=false;
+  if(!bb||!tx)return;
+  var L=BUBBLES,INTERVAL=7000,FADE=350,MAXN=10,cur=0,tick=null,swap=null,hover=false,focus=false,press=false;
+  var URLRE=/^https:\/\/www\.instagram\.com\/(reel|p)\/[A-Za-z0-9_-]+\/$/;
   var mq=window.matchMedia?window.matchMedia("(prefers-reduced-motion: reduce)"):null;
   bb.setAttribute("aria-live","off");
   function reduced(){return !!(mq&&mq.matches)}
   function held(){return hover||focus||press||document.hidden||reduced()}
-  function paint(k){var b=BUBBLES[k];tx.textContent=b.h;bb.setAttribute("href",b.u);if(ic)ic.hidden=b.u.indexOf("https://www.instagram.com/")!==0}
+  function paint(k){var b=L[k];tx.textContent=b.h;bb.setAttribute("href",b.u);if(ic)ic.hidden=b.u.indexOf("https://www.instagram.com/")!==0}
   function stop(){clearTimeout(tick);tick=null;if(swap){clearTimeout(swap);swap=null;tx.style.opacity=""}}
-  function schedule(){stop();if(!held())tick=setTimeout(next,INTERVAL)}
+  function schedule(){stop();if(L.length>=2&&!held())tick=setTimeout(next,INTERVAL)}
   function next(){
     tick=null;if(held())return;
     tx.style.transition="opacity "+FADE+"ms ease";tx.style.opacity="0";
-    swap=setTimeout(function(){swap=null;cur=(cur+1)%BUBBLES.length;paint(cur);tx.style.opacity="1";schedule()},FADE);
+    swap=setTimeout(function(){swap=null;cur=(cur+1)%L.length;paint(cur);tx.style.opacity="1";schedule()},FADE);
   }
   function mouse(e){return !e.pointerType||e.pointerType==="mouse"}
   bb.addEventListener("pointerenter",function(e){if(mouse(e)){hover=true;stop()}});
@@ -125,6 +127,22 @@ const BUBBLES=[{"h":"Score and you're out. Four v three until you're back.","u":
   document.addEventListener("visibilitychange",schedule);
   function motion(){if(reduced()&&cur!==0){stop();cur=0;paint(0)}schedule()}
   if(mq){if(mq.addEventListener)mq.addEventListener("change",motion);else if(mq.addListener)mq.addListener(motion)}
+  // Streng kontroll av hver oppføring fra stats.json: lenka må være en Instagram-Reel eller et innlegg, teksten 1-60 tegn (settes bare med textContent)
+  function valid(x){return !!x&&typeof x.h==="string"&&typeof x.u==="string"&&URLRE.test(x.u)&&x.h.trim()===x.h&&x.h.length>0&&Array.from(x.h).length<=60}
+  function adopt(d){
+    var a=d&&d.bubbles;if(!Array.isArray(a))return;
+    var good=[],seen={};
+    for(var i=0;i<a.length&&good.length<MAXN;i++){var x=a[i];if(valid(x)&&!seen[x.u]){seen[x.u]=1;good.push({h:x.h,u:x.u})}}
+    if(good.length<2)return;
+    L=good;
+    if(hover||focus||press){cur=-1}else{stop();cur=0;paint(0)}
+    schedule();
+  }
+  function load(){
+    if(!window.fetch)return;
+    fetch("/stats.json",{cache:"no-cache",credentials:"omit"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(adopt).catch(function(){/* beholder den innebygde lista */});
+  }
+  if(document.readyState==="complete")load();else window.addEventListener("load",load);
   schedule();
 })();
 /*end-bubble*/
