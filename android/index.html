@@ -2,12 +2,14 @@
 <html lang="nb">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="Pitch Instincts er nå i Google Play / Pitch Instincts is now on Google Play / O Pitch Instincts já está no Google Play">
 <title>Pitch Instincts på Android / on Android / no Android</title>
 <link rel="canonical" href="https://pitchinstincts.no/android/">
-<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#090a0d" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -21,57 +23,29 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The Pitch Instincts logo">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/hjem.css">
+<script src="/hjem.js" defer></script>
 <style>
-:root{--bg:#000000;--card:#151515;--line:#2e2e2e;--chip:#232323;--text:#f5f5f5;--muted:#a8a8a8;--accent:#9be21c;--btn:#ffffff;--btntext:#000000}
-*{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-main{max-width:640px;margin:0 auto;padding:20px 20px 56px}
-a{color:var(--accent)}
-a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:10px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:0 0 30px;font-size:15px}
-.top a{color:var(--muted);text-decoration:none}
-.top a.brand{display:inline-flex;align-items:center;gap:10px;color:var(--text);font-weight:700;font-size:17px}
-.top a.brand img{width:36px;height:auto;display:block}
-h1{font-size:30px;line-height:1.15;margin:0 0 8px;text-wrap:balance}
-.lead{color:var(--muted);margin:0 0 20px;max-width:34em}
-a.btn{display:block;text-align:center;text-decoration:none;font-weight:600;background:var(--btn);color:var(--btntext);border-radius:12px;padding:15px 16px}
-.addr{color:var(--muted);font-size:15px;margin:10px 0 0}
-.addr span{user-select:all}
-h2{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:38px 0 10px}
-.list{background:var(--card);border-radius:16px;padding:0 4px}
-details{border-top:1px solid var(--line)}
-details:first-child{border-top:0}
-summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;padding:14px 16px;font-size:18px;font-weight:600}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"";flex:none;width:9px;height:9px;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(45deg) translate(-2px,-2px)}
-details[open]>summary{color:var(--accent)}
-details[open]>summary::after{transform:rotate(-135deg) translate(-2px,-2px)}
-.ans{padding:0 16px 18px}
-.ans p{margin:0 0 12px}
-.ans ol{margin:0 0 14px;padding-left:22px}
-.ans li{margin:0 0 6px}
-.ans li::marker{color:var(--accent);font-weight:700}
-.ans p:last-child,.ans ol:last-child{margin-bottom:0}
-.ui{background:var(--chip);border-radius:6px;padding:.05em .34em;font-weight:600;font-size:.94em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.card{background:var(--card);border-radius:16px;padding:22px 20px;margin:38px 0 0}
-.card h2{font-size:21px;letter-spacing:0;text-transform:none;color:var(--text);margin:0 0 8px}
-.card p{margin:0 0 14px}
-.who{color:var(--muted);font-size:15px;margin:12px 0 0!important}
-footer{color:var(--muted);font-size:14px;margin-top:28px}
-footer a{color:var(--muted)}
-html:not(.js) .L+.L{margin-top:56px;padding-top:40px;border-top:1px solid var(--line)}
+/* Uten JavaScript står alle språkene under hverandre; med JavaScript vises ett */
+html:not(.js) .L+.L{margin-top:48px;padding-top:32px;border-top:1px solid var(--rule)}
 html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) #en,html[data-lang]:not([data-lang="pt"]) #pt,html[data-lang]:not([data-lang="it"]) #it,html[data-lang]:not([data-lang="es"]) #es,html[data-lang]:not([data-lang="fr"]) #fr{display:none}
-@media (prefers-reduced-motion:no-preference){summary::after{transition:transform .15s}}
-</style>
-<style>
-.steps{list-style:none;margin:0;padding:0;counter-reset:s}
-.steps li{background:var(--card);border-radius:16px;padding:18px 18px 20px;margin:0 0 12px;counter-increment:s}
-.steps h3{display:flex;align-items:center;gap:12px;font-size:19px;margin:0 0 6px}
-.steps h3::before{content:counter(s);flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--btntext);font-size:17px;font-weight:800}
-.steps p{margin:0 0 14px;color:var(--muted)}
-.steps p:last-child{margin-bottom:0}
-.note{color:var(--muted);font-size:15px;margin:18px 0 0}
-.steps li.wait{counter-increment:none;background:transparent;border:1.5px solid var(--accent);padding:16px 18px 18px}.steps li.wait h3::before{display:none}.steps li.wait p{color:var(--text)}
+main{max-width:680px}
+.L>h1{margin-top:12px}
+.L>.lead{margin:0 0 4px}
+.L>h2{font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:30px 6px 10px}
+.L>.card.pad{margin:24px 0 0}
+.pad>p{margin:0 0 4px}
+.addr{color:var(--muted);font-size:15px;margin:10px 0 0;text-align:center}.addr span{user-select:all;-webkit-user-select:all}
+.who{color:var(--muted);font-size:15px;margin:10px 0 0!important;text-align:center}
+footer{margin-top:24px}
+ol.steps{margin:12px 0 0}
+ol.steps li{padding:18px;margin:0 0 12px;min-height:0;background:var(--card);border-radius:22px;box-shadow:var(--cardshadow),inset 0 0 0 1px var(--cardline)}
+ol.steps li::before{display:none}
+ol.steps h3{display:flex;align-items:center;gap:12px;font-size:18px;line-height:1.25;margin:0 0 8px}
+ol.steps h3::before{content:counter(s);flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--iconbg);color:var(--accent);font-size:15px;font-weight:700}
+ol.steps p{color:var(--muted);font-size:16px;line-height:1.45;margin:0}
+ol.steps li.wait{counter-increment:none;background:transparent;box-shadow:inset 0 0 0 1.5px var(--glod)}ol.steps li.wait h3::before{display:none}ol.steps li.wait p{color:var(--text)}
+.note{color:var(--muted);font-size:15px;line-height:1.45;margin:14px 6px 0}
 </style>
 <script>
 // Språk: hvor besøkende er fra (norsk når noe i språklista er norsk eller har region Norge, ellers portugisisk når noe er portugisisk, ellers italiensk, ellers spansk, ellers fransk, ellers engelsk), eller #nb / #en / #pt / #it / #es / #fr (?lang=nb / ?lang=en / ?lang=pt / ?lang=it / ?lang=es / ?lang=fr) i lenka. #nb-share, #en-share osv. åpner det svaret.
@@ -116,7 +90,7 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 <body><main>
 
 <div class="L" id="nb" lang="nb">
-<p class="top"><a class="brand" href="/"><img src="/logo.png" width="36" height="36" alt="">Pitch Instincts</a><span><a href="#en">English</a> · <a href="#pt">Português</a> · <a href="#it">Italiano</a> · <a href="#es">Español</a> · <a href="#fr">Français</a></span></p>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Språk"><div class="seg"><span class="on" aria-current="true" lang="nb"><span>NO</span></span><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="pt" lang="pt-BR" aria-label="Português" href="#pt"><span>PT</span></a><a data-l="it" lang="it" aria-label="Italiano" href="#it"><span>IT</span></a><a data-l="es" lang="es" aria-label="Español" href="#es"><span>ES</span></a><a data-l="fr" lang="fr" aria-label="Français" href="#fr"><span>FR</span></a></div><details class="langmenu"><summary aria-label="Språk: Norsk"><span class="cur"><span>NO</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><span class="on" aria-current="true" lang="nb">Norsk</span><a data-l="en" lang="en" href="#en">English</a><a data-l="pt" lang="pt-BR" href="#pt">Português</a><a data-l="it" lang="it" href="#it">Italiano</a><a data-l="es" lang="es" href="#es">Español</a><a data-l="fr" lang="fr" href="#fr">Français</a></p></div></details></nav></div>
 <h1>Pitch Instincts på Android</h1>
 <p class="lead">Pitch Instincts er nå i Google Play. Gratis, uten registrering og uten reklame. Takk til alle som testet den først.</p>
 <a class="btn" href="https://play.google.com/store/apps/details?id=no.hoff.treningsapp">Last ned i Google Play</a>
@@ -128,7 +102,7 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 </ol>
 <p class="note">Gruppa brukes bare til testen. Bare jeg ser hvem som er med, og appen samler ikke inn noe om deg. Les mer under <a href="/privacy/">personvern</a>.</p>
 <p class="note">Har du iPhone? <a href="/app">Last ned Pitch Instincts fra App Store</a>.</p>
-<section class="card">
+<section class="card pad">
 <h2>Fant du noe rart?</h2>
 <p>Skriv til meg, eller trykk <span class="ui">Send tilbakemelding</span> i appen. Alt hjelper.</p>
 <a class="btn" href="/support/#nb">Skriv til meg</a>
@@ -137,7 +111,7 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 </div>
 
 <div class="L" id="en" lang="en">
-<p class="top"><a class="brand" href="/"><img src="/logo.png" width="36" height="36" alt="">Pitch Instincts</a><span><a href="#nb">Norsk</a> · <a href="#pt">Português</a> · <a href="#it">Italiano</a> · <a href="#es">Español</a> · <a href="#fr">Français</a></span></p>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Language"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><span class="on" aria-current="true" lang="en"><span>EN</span></span><a data-l="pt" lang="pt-BR" aria-label="Português" href="#pt"><span>PT</span></a><a data-l="it" lang="it" aria-label="Italiano" href="#it"><span>IT</span></a><a data-l="es" lang="es" aria-label="Español" href="#es"><span>ES</span></a><a data-l="fr" lang="fr" aria-label="Français" href="#fr"><span>FR</span></a></div><details class="langmenu"><summary aria-label="Language: English"><span class="cur"><span>EN</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><span class="on" aria-current="true" lang="en">English</span><a data-l="pt" lang="pt-BR" href="#pt">Português</a><a data-l="it" lang="it" href="#it">Italiano</a><a data-l="es" lang="es" href="#es">Español</a><a data-l="fr" lang="fr" href="#fr">Français</a></p></div></details></nav></div>
 <h1>Pitch Instincts on Android</h1>
 <p class="lead">Pitch Instincts is now on Google Play. Free, no sign-up and no ads. Thank you to everyone who tested it first.</p>
 <a class="btn" href="https://play.google.com/store/apps/details?id=no.hoff.treningsapp">Get it on Google Play</a>
@@ -149,7 +123,7 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 </ol>
 <p class="note">The group is only used for the test. Only I can see who is in it, and the app collects nothing about you. Read more under <a href="/privacy/">privacy</a>.</p>
 <p class="note">On iPhone? <a href="/app">Get Pitch Instincts from the App Store</a>.</p>
-<section class="card">
+<section class="card pad">
 <h2>Found something odd?</h2>
 <p>Write to me, or tap <span class="ui">Send feedback</span> in the app. Everything helps.</p>
 <a class="btn" href="/support/#en">Email me</a>
@@ -158,7 +132,7 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 </div>
 
 <div class="L" id="pt" lang="pt-BR">
-<p class="top"><a class="brand" href="/"><img src="/logo.png" width="36" height="36" alt="">Pitch Instincts</a><span><a href="#nb">Norsk</a> · <a href="#en">English</a> · <a href="#it">Italiano</a> · <a href="#es">Español</a> · <a href="#fr">Français</a></span></p>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Idioma"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><span class="on" aria-current="true" lang="pt-BR"><span>PT</span></span><a data-l="it" lang="it" aria-label="Italiano" href="#it"><span>IT</span></a><a data-l="es" lang="es" aria-label="Español" href="#es"><span>ES</span></a><a data-l="fr" lang="fr" aria-label="Français" href="#fr"><span>FR</span></a></div><details class="langmenu"><summary aria-label="Idioma: Português"><span class="cur"><span>PT</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><span class="on" aria-current="true" lang="pt-BR">Português</span><a data-l="it" lang="it" href="#it">Italiano</a><a data-l="es" lang="es" href="#es">Español</a><a data-l="fr" lang="fr" href="#fr">Français</a></p></div></details></nav></div>
 <h1>Pitch Instincts no Android</h1>
 <p class="lead">O Pitch Instincts já está no Google Play. Grátis, sem cadastro e sem anúncios. Obrigado a todos que testaram primeiro.</p>
 <a class="btn" href="https://play.google.com/store/apps/details?id=no.hoff.treningsapp">Baixar no Google Play</a>
@@ -170,7 +144,7 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 </ol>
 <p class="note">O grupo é usado só para o teste. Só eu vejo quem participa, e o app não coleta nada sobre você. Leia mais em <a href="/privacy/">privacidade</a>.</p>
 <p class="note">Tem iPhone? <a href="/app">Baixe o Pitch Instincts na App Store</a>.</p>
-<section class="card">
+<section class="card pad">
 <h2>Encontrou algo estranho?</h2>
 <p>Escreva para mim, ou toque em <span class="ui">Enviar feedback</span> no app. Tudo ajuda.</p>
 <a class="btn" href="/support/#pt">Escreva para mim</a>
@@ -178,7 +152,7 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 <footer><a href="/">Pitch Instincts</a> · <a href="/support/#pt">Suporte</a> · <a href="/privacy/">Privacidade</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
 </div>
 <div class="L" id="it" lang="it">
-<p class="top"><a class="brand" href="/"><img src="/logo.png" width="36" height="36" alt="">Pitch Instincts</a><span><a href="#nb">Norsk</a> · <a href="#en">English</a> · <a href="#pt">Português</a> · <a href="#es">Español</a> · <a href="#fr">Français</a></span></p>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Lingua"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="pt" lang="pt-BR" aria-label="Português" href="#pt"><span>PT</span></a><span class="on" aria-current="true" lang="it"><span>IT</span></span><a data-l="es" lang="es" aria-label="Español" href="#es"><span>ES</span></a><a data-l="fr" lang="fr" aria-label="Français" href="#fr"><span>FR</span></a></div><details class="langmenu"><summary aria-label="Lingua: Italiano"><span class="cur"><span>IT</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><a data-l="pt" lang="pt-BR" href="#pt">Português</a><span class="on" aria-current="true" lang="it">Italiano</span><a data-l="es" lang="es" href="#es">Español</a><a data-l="fr" lang="fr" href="#fr">Français</a></p></div></details></nav></div>
 <h1>Pitch Instincts su Android</h1>
 <p class="lead">Pitch Instincts è ora su Google Play. Gratis, senza registrazione e senza pubblicità. Grazie a tutti quelli che l'hanno testata per primi.</p>
 <a class="btn" href="https://play.google.com/store/apps/details?id=no.hoff.treningsapp">Scarica su Google Play</a>
@@ -190,7 +164,7 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 </ol>
 <p class="note">Il gruppo serve solo per il test. Solo io posso vedere chi ne fa parte, e l'app non raccoglie niente su di te. Leggi di più nella pagina sulla <a href="/privacy/">privacy</a>.</p>
 <p class="note">Hai un iPhone? <a href="/app">Scarica Pitch Instincts dall'App Store</a>.</p>
-<section class="card">
+<section class="card pad">
 <h2>Hai trovato qualcosa di strano?</h2>
 <p>Scrivimi, oppure tocca <span class="ui">Invia feedback</span> nell'app. Ogni cosa aiuta.</p>
 <a class="btn" href="/support/#it">Scrivimi</a>
@@ -198,7 +172,7 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 <footer><a href="/">Pitch Instincts</a> · <a href="/support/#it">Supporto</a> · <a href="/privacy/">Privacy</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
 </div>
 <div class="L" id="es" lang="es">
-<p class="top"><a class="brand" href="/"><img src="/logo.png" width="36" height="36" alt="">Pitch Instincts</a><span><a href="#nb">Norsk</a> · <a href="#en">English</a> · <a href="#pt">Português</a> · <a href="#it">Italiano</a> · <a href="#fr">Français</a></span></p>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Idioma"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="pt" lang="pt-BR" aria-label="Português" href="#pt"><span>PT</span></a><a data-l="it" lang="it" aria-label="Italiano" href="#it"><span>IT</span></a><span class="on" aria-current="true" lang="es"><span>ES</span></span><a data-l="fr" lang="fr" aria-label="Français" href="#fr"><span>FR</span></a></div><details class="langmenu"><summary aria-label="Idioma: Español"><span class="cur"><span>ES</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><a data-l="pt" lang="pt-BR" href="#pt">Português</a><a data-l="it" lang="it" href="#it">Italiano</a><span class="on" aria-current="true" lang="es">Español</span><a data-l="fr" lang="fr" href="#fr">Français</a></p></div></details></nav></div>
 <h1>Pitch Instincts en Android</h1>
 <p class="lead">Pitch Instincts ya está en Google Play. Gratis, sin registro y sin anuncios. Gracias a todos los que la probaron primero.</p>
 <a class="btn" href="https://play.google.com/store/apps/details?id=no.hoff.treningsapp">Descargar en Google Play</a>
@@ -210,7 +184,7 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 </ol>
 <p class="note">El grupo solo se usa para la prueba. Solo yo veo quién está en él, y la app no recoge nada sobre ti. Más información en <a href="/privacy/">privacidad</a>.</p>
 <p class="note">¿Tienes iPhone? <a href="/app">Descarga Pitch Instincts en el App Store</a>.</p>
-<section class="card">
+<section class="card pad">
 <h2>¿Has encontrado algo raro?</h2>
 <p>Escríbeme, o toca <span class="ui">Enviar comentarios</span> en la app. Todo ayuda.</p>
 <a class="btn" href="/support/#es">Escríbeme</a>
@@ -218,7 +192,7 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 <footer><a href="/">Pitch Instincts</a> · <a href="/support/#es">Ayuda</a> · <a href="/privacy/">Privacidad</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
 </div>
 <div class="L" id="fr" lang="fr">
-<p class="top"><a class="brand" href="/"><img src="/logo.png" width="36" height="36" alt="">Pitch Instincts</a><span><a href="#nb">Norsk</a> · <a href="#en">English</a> · <a href="#pt">Português</a> · <a href="#it">Italiano</a> · <a href="#es">Español</a></span></p>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Langue"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="pt" lang="pt-BR" aria-label="Português" href="#pt"><span>PT</span></a><a data-l="it" lang="it" aria-label="Italiano" href="#it"><span>IT</span></a><a data-l="es" lang="es" aria-label="Español" href="#es"><span>ES</span></a><span class="on" aria-current="true" lang="fr"><span>FR</span></span></div><details class="langmenu"><summary aria-label="Langue: Français"><span class="cur"><span>FR</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><a data-l="pt" lang="pt-BR" href="#pt">Português</a><a data-l="it" lang="it" href="#it">Italiano</a><a data-l="es" lang="es" href="#es">Español</a><span class="on" aria-current="true" lang="fr">Français</span></p></div></details></nav></div>
 <h1>Pitch Instincts sur Android</h1>
 <p class="lead">Pitch Instincts est maintenant sur Google Play. Gratuit, sans inscription et sans publicité. Merci à tous ceux qui l'ont testée en premier.</p>
 <a class="btn" href="https://play.google.com/store/apps/details?id=no.hoff.treningsapp">Télécharger sur Google Play</a>
@@ -230,7 +204,7 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 </ol>
 <p class="note">Le groupe sert uniquement au test. Je suis le seul à voir qui en fait partie, et l'app ne collecte rien sur toi. Plus d'infos dans la page <a href="/privacy/">confidentialité</a>.</p>
 <p class="note">Tu as un iPhone ? <a href="/app">Télécharge Pitch Instincts sur l'App Store</a>.</p>
-<section class="card">
+<section class="card pad">
 <h2>Tu as trouvé quelque chose de bizarre ?</h2>
 <p>Écris-moi, ou touche <span class="ui">Envoyer un avis</span> dans l'app. Tout aide.</p>
 <a class="btn" href="/support/#fr">Écris-moi</a>

@@ -2,13 +2,14 @@
 <html lang="nb">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
 <title>Tall · Pitch Instincts</title>
 <link rel="canonical" href="https://pitchinstincts.no/statistikk/">
 <meta name="description" content="Åpne tall fra Pitch Instincts: nedlastinger, Instagram og de mest sette Reels. / Open numbers from Pitch Instincts: downloads, Instagram and the most viewed Reels. / Números abertos do Pitch Instincts: downloads, Instagram e os Reels mais vistos.">
-<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#090a0d" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -23,91 +24,228 @@
 <meta property="og:image:alt" content="The Pitch Instincts logo">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-:root{color-scheme:dark light;--bg:#000000;--card:#151515;--line:#2e2e2e;--text:#f5f5f5;--muted:#a8a8a8;--accent:#9be21c;--c1:#9be21c;--c2:#6cb7ff;--btn:#ffffff;--btntext:#000000;--warn:#ffd24a;--warnbg:#2a2300}
-@media (prefers-color-scheme:light){:root{--bg:#ffffff;--card:#f3f3ef;--line:#d4d4cc;--text:#111111;--muted:#505050;--accent:#3d6f00;--c1:#4f8a00;--c2:#1f6fb5;--btn:#111111;--btntext:#ffffff;--warn:#6b4a00;--warnbg:#fff3c4}}
+/* Felles stil for pitchinstincts.no, samme som Hjem i appen (1.29): lys, svakt grønn bakgrunn, hvite kort med runde hjørner,
+   heltekort i mørk grønn, språket i en pille som Fotball | Futsal. Mørk utgave som appens mørke Hjem (prefers-color-scheme).
+   Systemskrift, ingenting hentes fra andre nettsteder. Statistikksiden har en kopi av denne fila lagt inn i selve sida (bygges på nytt hver uke). */
+:root{color-scheme:light dark;
+--bg:#f2f2f7;--glow:rgba(56,168,115,.10);--card:#fff;--cardline:rgba(0,0,0,.05);--cardshadow:0 4px 20px rgba(0,0,0,.06);--sheen:rgba(255,255,255,0);
+--text:#000;--muted:#6c6c70;--accent:#1f734a;--glod:#38a873;--iconbg:rgba(56,168,115,.14);--track:rgba(0,0,0,.06);--trackline:rgba(0,0,0,.08);--segtext:rgba(0,0,0,.72);
+--rule:rgba(0,0,0,.07);--focus:#1f734a;--heroshadow:rgba(26,153,89,.22);--menu:#fff;--btnbg:#1f734a;--btntext:#fff}
+@media (prefers-color-scheme:dark){:root{
+--bg:#090a0d;--glow:rgba(56,168,115,.14);--card:#1a1c1f;--cardline:rgba(255,255,255,.07);--cardshadow:0 0 0 rgba(0,0,0,0);--sheen:rgba(255,255,255,.05);
+--text:#fff;--muted:#a1a1a8;--accent:#38a873;--iconbg:rgba(56,168,115,.16);--track:rgba(255,255,255,.08);--trackline:rgba(255,255,255,.08);--segtext:rgba(255,255,255,.72);
+--rule:rgba(255,255,255,.08);--focus:#64bb92;--heroshadow:rgba(26,153,89,.28);--menu:#26282c;--btnbg:#38a873;--btntext:#000}}
 *{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--text);font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-main{max-width:720px;margin:0 auto;padding:20px 16px 56px}
-a{color:var(--accent)}
-a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:0 0 26px;font-size:15px}
-.top a{color:var(--muted);text-decoration:none}
-.top a.brand{display:inline-flex;align-items:center;gap:10px;color:var(--text);font-weight:700;font-size:17px}
-.top a.brand img{width:36px;height:auto;display:block}
-h1{font-size:32px;line-height:1.12;margin:0 0 8px;text-wrap:balance}
-h2{font-size:21px;line-height:1.25;margin:40px 0 6px}
-h3{font-size:16px;margin:22px 0 6px}
-.lead{color:var(--muted);margin:0 0 14px;max-width:36em}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html,body{margin:0}
+body{color:var(--text);background:radial-gradient(circle 520px at 100% 0,var(--glow),rgba(56,168,115,0)) no-repeat,var(--bg);font:17px/1.47 -apple-system,BlinkMacSystemFont,system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+main{max-width:600px;margin:0 auto;padding:10px max(16px,env(safe-area-inset-right)) 40px max(16px,env(safe-area-inset-left))}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+p{margin:0}
+h1,h2,h3{margin:0}
+.card{background:var(--card) linear-gradient(var(--sheen),rgba(255,255,255,0) 50%);border-radius:22px;box-shadow:var(--cardshadow),inset 0 0 0 1px var(--cardline)}
+.lime{color:var(--accent)}
+[hidden]{display:none!important}
+svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ico{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--iconbg);color:var(--accent)}
+
+/* Toppen: merket, språket i en pille som Fotball | Futsal, boblen med siste Reel */
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:2px 0 8px}
+a.home{display:flex;align-items:center;gap:9px;min-height:44px;text-decoration:none;flex:1 1 auto;min-width:0;border-radius:12px}
+.logo{display:block;width:32px;height:32px;border-radius:9px;flex:none}
+.brand{font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);white-space:nowrap}
+.langs{flex:none;position:relative}
+.seg{display:none}
+.seg,.langmenu summary{align-items:center;border-radius:999px;background:var(--track);box-shadow:inset 0 0 0 1px var(--trackline)}
+.seg a,.seg>span{position:relative;display:grid;place-items:center;min-width:44px;min-height:44px;padding:0 4px;text-decoration:none;font-size:14px;font-weight:600;color:var(--segtext);border-radius:999px}
+.seg a span,.seg>span span,.langmenu summary span{position:relative}
+.seg a.on,.seg>span.on,.langmenu summary .cur{color:#000}
+.seg a.on::before,.seg>span.on::before,.langmenu summary .cur::before{content:"";position:absolute;inset:4px 2px;border-radius:999px;background:var(--glod);box-shadow:0 2px 12px rgba(56,168,115,.45)}
+.langmenu{position:relative}
+.langmenu summary{display:flex;list-style:none;cursor:pointer;min-height:44px;padding:0 10px 0 0;gap:2px;font-size:14px;font-weight:600}
+.langmenu summary::-webkit-details-marker{display:none}
+.langmenu summary .cur{position:relative;display:grid;place-items:center;min-width:48px;min-height:44px}
+.langmenu summary svg{width:14px;height:14px;color:var(--segtext);transition:transform .25s}
+.langmenu[open] summary svg{transform:rotate(180deg)}
+.menu{position:absolute;right:0;top:calc(100% + 8px);z-index:20;min-width:200px;padding:6px;border-radius:18px;background:var(--menu);box-shadow:0 14px 44px rgba(0,0,0,.20),inset 0 0 0 1px var(--cardline)}
+.menu a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:0 12px;border-radius:12px;text-decoration:none;font-size:16px}
+.menu a:hover{background:var(--track)}
+.menu a.on{color:var(--accent);font-weight:600}
+.menu a svg{width:18px;height:18px;opacity:0}
+.menu a.on svg{opacity:1}
+/* Menyen på sidene med en tekstblokk per språk: lista står i <p class="top">, haken tegnes med CSS */
+.menu .top{margin:0}
+.menu .top>span{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:0 12px;border-radius:12px;font-size:16px}
+.menu .top>.on{color:var(--accent);font-weight:600}
+.menu .top>.on::after,.menu.chk a.on::after{content:"";width:11px;height:6px;margin:0 3px 4px 0;border-left:2.2px solid currentColor;border-bottom:2.2px solid currentColor;transform:rotate(-45deg)}
+a.bubble{flex:1 1 100%;order:3;display:flex;background:var(--card);box-shadow:var(--cardshadow),inset 0 0 0 1px var(--cardline);align-items:center;gap:10px;min-height:56px;padding:6px 14px 6px 6px;border-radius:24px;text-decoration:none;font-weight:600;font-size:15px;line-height:1.25;color:var(--text)}
+a.bubble .chev{width:16px;height:16px;color:var(--muted);margin-left:auto}
+#bubbletext{text-wrap:balance}
+.bubbleico{flex:none;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285aeb 90%)}
+.bubbleico[hidden]{display:none}
+@media (max-width:359px){a.bubble{min-height:64px;font-size:14px}}
+
+/* Overskrift og ingress */
+h1{font-size:28px;line-height:1.15;font-weight:700;letter-spacing:-.012em;margin:8px 0 10px;text-wrap:balance}
+.tag{color:var(--muted);font-size:16px;line-height:1.45;margin:0 0 18px}.tag b{font-weight:700}
+@media (max-width:359px){h1{font-size:25px}}
+h2{font-size:21px;line-height:1.25;font-weight:700;letter-spacing:-.01em;margin:0 0 8px;text-wrap:balance}
+.lead{color:var(--muted);font-size:16px;line-height:1.45}.lead b{color:var(--text);font-weight:600}
+.block{padding:18px;margin:0 0 12px}
+
+/* Heltekortet (alltid mørkt, som i appen) og butikkmerkene */
+.helt{position:relative;overflow:hidden;border-radius:28px;color:#fff;background:linear-gradient(#12402a,#040f0a);box-shadow:0 12px 40px var(--heroshadow),inset 0 0 0 1px rgba(255,255,255,.09);--focus:#8fd6b2;margin:0 0 16px}
+/* Butikkmerkene står uendret (Apples og Googles regler) */
+.store{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}
+a.badge{display:block;border-radius:10px;transition:transform .28s cubic-bezier(.3,1.6,.5,1)}
+a.badge:active{transform:scale(.95)}
+a.badge img{display:block;height:48px;width:auto;max-width:100%}
+
+/* Nummererte steg */
+ol.steps{list-style:none;padding:0;margin:12px 0 0;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 16px 46px;min-height:44px;font-size:16px;line-height:1.4}
+ol.steps li:last-child{padding-bottom:0}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:-3px;width:32px;height:32px;border-radius:50%;background:var(--iconbg);color:var(--accent);font-weight:700;font-size:15px;display:grid;place-items:center}
+ol.steps .sub{display:block;color:var(--muted);font-size:15px;margin-top:4px}
+.fine{color:var(--muted);text-align:center;font-size:15px;margin:22px 0 0}
+footer{color:var(--muted);font-size:14px;line-height:1.5;margin-top:14px;text-align:center}
+footer a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;color:var(--muted);text-underline-offset:3px}
+
+/* Inngangen: kortene glir på plass ett for ett (bare transform og opacity) */
+@media (prefers-reduced-motion:no-preference){
+.rise{animation:rise .6s cubic-bezier(.2,.9,.25,1.12) both;animation-delay:calc(var(--i,0)*60ms)}
+@keyframes rise{from{opacity:0;transform:translateY(22px) scale(.97)}}}
+
+/* Bredere skjermer */
+@media (min-width:600px){
+main{max-width:720px;padding-top:18px}
+h1{font-size:36px}
+.seg{display:flex}.langmenu{display:none}
+.langs{margin-left:auto}
+a.home{flex:0 0 auto}}
+@media (min-width:960px){
+a.bubble{flex:0 1 auto;order:0;max-width:440px}}
+
+/* ---- Det under brukes av de andre sidene (ikke forsiden) ---- */
+
+/* Knapper: kapsler som i appen */
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:50px;padding:12px 20px;margin:14px 0 0;border:0;border-radius:999px;background:var(--btnbg);color:var(--btntext);font:inherit;font-size:17px;font-weight:600;line-height:1.25;text-align:center;text-decoration:none;cursor:pointer;transition:transform .2s cubic-bezier(.3,1.6,.5,1)}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:var(--track);color:var(--text);box-shadow:inset 0 0 0 1px var(--trackline)}
+.helt .btn{background:#38a873;color:#000}
+/* Lenker i løpende tekst: aksentfarge og strek under */
+.lead a,.note a,.ans a,.txt a{color:var(--accent);font-weight:600;text-underline-offset:3px;text-decoration-thickness:1px}
+/* Kort med innhold */
+.pad{padding:18px;margin:0 0 12px}
+.pad>h2+p,.pad>h2+ol{margin-top:2px}
+.pad>p+p,.pad>p+ul,.pad>ul+p{margin-top:10px}
+.helt.pad{padding:20px 18px}
+.helt h2{color:#fff}
+.helt .soon,.helt .hsub{color:rgba(255,255,255,.82);font-size:15px;line-height:1.4}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:26px 4px 10px}
+/* Knappenavn fra appen */
+.ui{background:var(--track);border-radius:7px;padding:.05em .36em;font-weight:600;font-size:.94em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* Spørsmål og svar som rader i et kort (støtte) */
+.list{padding:2px 0;margin:0 0 12px;overflow:hidden}
+.list details+details{border-top:1px solid var(--rule)}
+.list summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:12px 16px;font-size:17px;line-height:1.3;font-weight:600;border-radius:14px}
+.list summary::-webkit-details-marker{display:none}
+.list summary::after{content:"";flex:none;width:8px;height:8px;margin-right:4px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg) translate(-2px,-2px)}
+.list details[open]>summary{color:var(--accent)}
+.list details[open]>summary::after{border-color:var(--accent);transform:rotate(-135deg) translate(-2px,-2px)}
+.list .ans{padding:0 16px 18px;font-size:16px;line-height:1.5}
+.ans p{margin:0 0 12px}
+.ans ol,.ans ul{margin:0 0 14px;padding-left:22px}
+.ans li{margin:0 0 6px}
+.ans li::marker{color:var(--accent);font-weight:700}
+.ans>:last-child{margin-bottom:0}
+@media (prefers-reduced-motion:no-preference){.list summary::after,.langmenu summary svg{transition:transform .2s}}
+.muted{color:var(--muted)}
+@media (min-width:600px){.pad{padding:22px 24px}.helt.pad{padding:24px}}
+</style>
+<style>
+/* Bare statistikksiden: tallkort, grafer og tabeller i samme kortstil som forsiden. Fargene til grafene og eksempelmerket (mørk først, lys under). */
+:root{--c1:#38a873;--c2:#6cb7ff;--line:#2c2e33;--warn:#ffd24a;--warnbg:#2a2300}
+@media (prefers-color-scheme:light){:root{--c1:#1f734a;--c2:#1d6fd6;--line:#e2e2e7;--warn:#6b4a00;--warnbg:#fff3c4}}
+h1{margin-top:12px}
+h2{margin:36px 4px 6px}
+h3{font-size:16px;font-weight:600;margin:20px 4px 6px}
+.lead{margin:0 0 10px;max-width:36em}
 .upd{color:var(--muted);font-size:14px;margin:0}
-.sample{background:var(--warnbg);color:var(--warn);border:1.5px solid var(--warn);border-radius:12px;padding:10px 14px;margin:14px 0 0;font-size:15px}
+.sample{background:var(--warnbg);color:var(--warn);box-shadow:inset 0 0 0 1.5px var(--warn);border-radius:16px;padding:10px 14px;margin:14px 0 0;font-size:15px}
 .sample b{display:block;font-size:16px;letter-spacing:.02em}
-.figs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0 0;padding:0}
-.own{margin:10px 0 0;background:var(--card);border-radius:16px;padding:14px 16px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px}
-.ownbig{font-size:32px;line-height:1.15;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+.fig,.own,figure.chart,.note,ol.reels li,ul.facts li,ul.how,.ctwrap>section{background:var(--card) linear-gradient(var(--sheen),rgba(255,255,255,0) 50%);border-radius:22px;box-shadow:var(--cardshadow),inset 0 0 0 1px var(--cardline)}
+.figs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0 0;padding:0}
+.fig{display:flex;flex-direction:column;padding:12px 14px 14px;margin:0}
+.fig dt{color:var(--muted);font-size:14px;line-height:1.3;order:2;margin-top:2px}
+.fig dd{margin:0;font-size:30px;line-height:1.1;font-weight:700;font-variant-numeric:tabular-nums;color:var(--accent)}
+@media (min-width:640px){.figs{grid-template-columns:repeat(4,1fr)}}
+.own{margin:12px 0 0;padding:14px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px}
+.ownbig{font-size:30px;line-height:1.1;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
 .ownlab{color:var(--text);font-size:17px}
 .ownsub{width:100%;color:var(--muted);font-size:14px;line-height:1.3}
-.fig{background:var(--card);border-radius:16px;padding:14px 16px;margin:0}
-.fig dt{color:var(--muted);font-size:14px;line-height:1.3;order:2}
-.fig dd{margin:0;font-size:32px;line-height:1.15;font-weight:700;font-variant-numeric:tabular-nums;color:var(--text)}
-.fig{display:flex;flex-direction:column}
-@media (min-width:640px){.figs{grid-template-columns:repeat(4,1fr)}}
-.range{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:26px 0 0}
-.range span{color:var(--muted);font-size:14px;margin-right:2px}
-.range button{font:inherit;font-size:15px;font-weight:600;min-height:44px;min-width:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--text);cursor:pointer}
-.range button[aria-pressed="true"]{background:var(--btn);color:var(--btntext);border-color:var(--btn)}
-.sub{color:var(--muted);margin:0 0 10px;font-size:15px}
-figure.chart{margin:12px 0 0;background:var(--card);border-radius:16px;padding:14px 12px 10px}
-figure.chart figcaption{font-size:15px;font-weight:600;margin:0 4px 6px}
+.range{display:flex;gap:4px;align-items:center;flex-wrap:wrap;margin:26px 0 0}
+.range span{color:var(--muted);font-size:14px;margin-right:8px}
+.range button{font:inherit;font-size:15px;font-weight:600;min-height:44px;min-width:44px;padding:0 16px;border-radius:999px;border:0;background:var(--track);box-shadow:inset 0 0 0 1px var(--trackline);color:var(--segtext);cursor:pointer}
+.range button[aria-pressed="true"]{background:var(--glod);color:#000;box-shadow:0 2px 12px rgba(56,168,115,.45)}
+.sub{color:var(--muted);margin:0 4px 10px;font-size:15px;line-height:1.45}
+figure.chart{margin:12px 0 0;padding:14px 12px 10px}
+.blk h3{margin:4px 4px 6px;font-size:15px}
+.blk+.blk{margin-top:14px}
 .plot{width:100%;min-height:210px}
 .plot svg{display:block;width:100%;height:auto;overflow:visible}
-.plot text{font:12px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;fill:var(--muted)}
+.plot text{font:12px -apple-system,BlinkMacSystemFont,system-ui,"Segoe UI",Roboto,sans-serif;fill:var(--muted)}
 .plot .grid{stroke:var(--line);stroke-width:1}
 .plot .c1{fill:var(--c1);stroke:none}.plot .c2{fill:var(--c2);stroke:none}
 .plot .l1{fill:none;stroke:var(--c1);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}.plot .d1{fill:var(--c1)}
 .plot .part{opacity:.5}
-.plot .sel{fill:var(--text);opacity:.12}
+.plot .sel{fill:var(--text);opacity:.10}
 .plot .hit{fill:transparent;cursor:crosshair}
 .legend{display:flex;gap:16px;flex-wrap:wrap;margin:2px 4px 0;font-size:14px;color:var(--muted)}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
 .legend .k1{background:var(--c1)}.legend .k2{background:var(--c2)}
 .read{min-height:1.5em;margin:6px 4px 0;font-size:14px;color:var(--text);font-variant-numeric:tabular-nums}
 details.tab{margin:6px 4px 0}
-details.tab summary{cursor:pointer;color:var(--accent);font-size:15px;font-weight:600;padding:8px 0;min-height:44px;display:flex;align-items:center}
-.tablewrap{overflow-x:auto;max-height:340px;overflow-y:auto}
+details.tab summary,details.more summary{cursor:pointer;color:var(--accent);font-size:15px;font-weight:600;padding:8px 0;min-height:44px;display:flex;align-items:center;border-radius:10px}
+.tablewrap{overflow-x:auto;max-height:340px;overflow-y:auto;border-radius:12px}
 table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
 caption{text-align:left;color:var(--muted);font-size:14px;padding:0 0 6px}
-th,td{padding:7px 8px;border-top:1px solid var(--line);text-align:right;white-space:nowrap}
+th,td{padding:8px;border-top:1px solid var(--rule);text-align:right;white-space:nowrap}
 th:first-child,td:first-child{text-align:left}
-thead th{color:var(--muted);font-weight:600;font-size:13px;position:sticky;top:0;background:var(--card)}
+thead th{color:var(--muted);font-weight:700;font-size:12px;letter-spacing:.05em;text-transform:uppercase;position:sticky;top:0;background:var(--card);border-top:0}
 tbody th{font-weight:400}
-.note{color:var(--muted);font-size:15px;background:var(--card);border-radius:16px;padding:14px 16px;margin:12px 0 0}
+.note{color:var(--muted);font-size:15px;padding:14px 16px;margin:12px 0 0}
 ol.reels{list-style:none;margin:12px 0 0;padding:0;counter-reset:r}
-ol.reels li{counter-increment:r;position:relative;background:var(--card);border-radius:16px;padding:12px 14px 12px 54px;margin:0 0 8px;min-height:64px}
-ol.reels li::before{content:counter(r);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--bg);font-weight:700;display:grid;place-items:center;font-size:15px}
-ol.reels a.hook{display:block;color:var(--text);font-weight:600;line-height:1.3;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px;overflow-wrap:anywhere}
-ol.reels a.hook::after{content:"";position:absolute;inset:0;border-radius:16px}ol.reels a.hook:hover{text-decoration-color:var(--accent)}ol.reels li:focus-within{outline:2px solid var(--accent);outline-offset:2px}ol.reels a.hook:focus-visible{outline:none}ol.reels li{min-height:72px}.chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:0 8px;font-size:12px;font-weight:600;color:var(--text)}
-.rd{color:var(--muted);font-size:13px;margin:2px 0 6px}
+ol.reels li{counter-increment:r;position:relative;padding:12px 14px 12px 56px;margin:0 0 10px;min-height:72px}
+ol.reels li::before{content:counter(r);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:50%;background:var(--iconbg);color:var(--accent);font-weight:700;display:grid;place-items:center;font-size:15px}
+ol.reels a.hook{display:block;color:var(--text);font-weight:600;line-height:1.3;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px;overflow-wrap:anywhere}
+ol.reels a.hook::after{content:"";position:absolute;inset:0;border-radius:22px}ol.reels a.hook:hover{text-decoration-color:var(--accent)}ol.reels li:focus-within{outline:3px solid var(--focus);outline-offset:3px}ol.reels a.hook:focus-visible{outline:none}
+.chip{display:inline-block;background:var(--track);border-radius:999px;padding:0 8px;font-size:12px;font-weight:600;color:var(--text)}
+.rd{color:var(--muted);font-size:13px;margin:4px 0 6px}
 .nums{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0;font-size:15px;font-variant-numeric:tabular-nums}
 .nums div{display:flex;gap:6px;align-items:baseline}.nums dt{color:var(--muted);font-size:13px;order:2}.nums dd{margin:0;font-weight:700}
-.bars{list-style:none;margin:10px 0 0;padding:0}
+.ctwrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(18em,100%),1fr));gap:12px;align-items:start}
+.ctwrap>section{padding:14px 16px 8px}
+.ctwrap h3{margin:0 0 4px}.ctwrap p.sub{grid-column:1/-1;margin:0 4px}
+.bars{list-style:none;margin:8px 0 0;padding:0}
 .bars li{display:grid;grid-template-columns:7.5em 1fr 4em;align-items:center;gap:10px;margin:0 0 6px;font-size:15px}
-.bars .bar{height:12px;border-radius:6px;background:var(--line);position:relative;overflow:hidden}.bars .bar i{display:block;height:100%;background:var(--c1);border-radius:6px}
+.bars .bar{height:10px;border-radius:5px;background:var(--track);position:relative;overflow:hidden}.bars .bar i{display:block;height:100%;background:var(--c1);border-radius:5px}
 .bars .n{text-align:right;font-variant-numeric:tabular-nums}
-.ctwrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(18em,1fr));gap:0 32px;align-items:start}.ctwrap h3{margin:14px 0 0}.ctwrap p.sub{grid-column:1/-1;margin:12px 0 0}
-details.more{margin:2px 0 0}details.more summary{cursor:pointer;color:var(--accent);font-size:15px;font-weight:600;padding:8px 0;min-height:44px;display:flex;align-items:center}details.more summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
-@media (max-width:420px){.bars li{grid-template-columns:5.5em 1fr 3.4em;gap:8px}}
+details.more{margin:2px 0 0}
+@media (max-width:420px){.bars li{grid-template-columns:7em 1fr 3em;gap:8px;font-size:14px}}
+.bars li>span:first-child{overflow-wrap:anywhere}
 ul.facts{margin:10px 0 0;padding:0;list-style:none}
-ul.facts li{background:var(--card);border-radius:16px;padding:12px 16px;margin:0 0 8px;font-size:16px}
+ul.facts li{padding:12px 16px;margin:0 0 10px;font-size:16px}
 ul.facts b{font-variant-numeric:tabular-nums}
-ul.how{margin:10px 0 0;padding:0 0 0 20px}ul.how li{margin:0 0 8px}
-footer{color:var(--muted);font-size:14px;margin-top:40px}footer a{color:var(--muted)}
+ul.how{margin:10px 0 0;padding:16px 18px 8px 36px;font-size:16px;line-height:1.45}ul.how li{margin:0 0 8px}ul.how li::marker{color:var(--accent)}
+footer{margin-top:32px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-[hidden]{display:none!important}
 @media (prefers-reduced-motion:no-preference){.plot svg .bar-in{animation:grow .4s ease-out backwards}@keyframes grow{from{opacity:0}}}
 </style>
 </head>
 <body data-src="/stats.json"><main>
-<p class="top"><a class="brand" href="/"><img src="/logo.png" width="36" height="36" alt=""><span>Pitch Instincts</span></a></p>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="q" aria-label="Språk"><div class="seg"><a href="?lang=nb" lang="nb" data-l="nb" aria-label="Norsk"><span>NO</span></a><a href="?lang=en" lang="en" data-l="en" aria-label="English"><span>EN</span></a><a href="?lang=pt" lang="pt-BR" data-l="pt" aria-label="Português"><span>PT</span></a><a href="?lang=it" lang="it" data-l="it" aria-label="Italiano"><span>IT</span></a><a href="?lang=es" lang="es" data-l="es" aria-label="Español"><span>ES</span></a><a href="?lang=fr" lang="fr" data-l="fr" aria-label="Français"><span>FR</span></a></div><details class="langmenu"><summary aria-label="Språk: Norsk"><span class="cur"><span>NO</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><a href="?lang=nb" lang="nb" data-l="nb">Norsk<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=en" lang="en" data-l="en">English<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=pt" lang="pt-BR" data-l="pt">Português<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=it" lang="it" data-l="it">Italiano<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=es" lang="es" data-l="es">Español<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=fr" lang="fr" data-l="fr">Français<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a></div></details></nav></div>
 <h1 id="title">Pitch Instincts i tall</h1>
 <p class="lead" id="lead">Så mange laster ned appen, og så mange ser Reelsene våre. Åpne tall, samlet, uten enkeltpersoner.</p>
 <p class="upd" id="upd">Oppdatert 28. november 2026</p>
@@ -372,4 +510,50 @@ document.querySelectorAll("#range button").forEach(function(b){b.addEventListene
   if(window.ResizeObserver)new ResizeObserver(function(){cancelAnimationFrame(last);last=requestAnimationFrame(again)}).observe(document.querySelector("main"));else window.addEventListener("resize",again)})();
 const src=document.body.getAttribute("data-src");
 fetch(src,{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){if(!j||j.schema!==1||!j.channels||!j.app||!j.top_posts)throw 0;DATA=j;render()}).catch(function(){/* beholder tallene fra HTML-en */});
+</script>
+<script>
+/* Felles skript for pitchinstincts.no: språkpillen øverst (samme som Fotball | Futsal i appen). Ingen nettverk, ingen lagring.
+   <nav class="langs" data-mode="...">:
+     q      sider som velger språk med ?lang= (forsiden, /app, 404, /okt, /ovelse, /tavle, /statistikk): lenkene blir sti + ?lang=xx + hashen
+            (en delt økt, øvelse eller tavle står i hashen og følger med), og valgt språk merkes etter <html lang>.
+     hash   sider med én tekstblokk per språk og én topp (/privacy/): lenkene blir #xx, og valgt språk merkes etter data-lang.
+     static sider med en topp i hver språkblokk (/support/, /android/, /guide/): valgt språk står i HTML-en; lenkene får med resten av
+            hashen (#nb-player blir #en-player), så et åpent svar følger med til det andre språket. */
+(function(){
+  var d=document.documentElement;
+  var WORD={nb:"Språk",en:"Language",pt:"Idioma",it:"Lingua",es:"Idioma",fr:"Langue"};
+  function cur(mode){var l=mode==="hash"?d.getAttribute("data-lang"):d.lang;return String(l||"nb").slice(0,2).toLowerCase()}
+  function sync(){
+    var m=/^#(?:nb|en|pt|it|es|fr)(-[a-z]+)$/.exec(location.hash),rest=m?m[1]:"";
+    var navs=document.querySelectorAll("nav.langs");
+    for(var i=0;i<navs.length;i++){
+      var nav=navs[i],mode=nav.getAttribute("data-mode")||"q",l=cur(mode),as=nav.querySelectorAll("a[data-l]");
+      for(var j=0;j<as.length;j++){
+        var a=as[j],x=a.getAttribute("data-l");
+        a.href=mode==="q"?location.pathname+"?lang="+x+location.hash:"#"+x+rest;
+        if(mode==="static")continue;
+        if(x===l){a.classList.add("on");a.setAttribute("aria-current","true")}else{a.classList.remove("on");a.removeAttribute("aria-current")}
+      }
+      if(mode==="static")continue;
+      var word=WORD[l]||WORD.en,on=nav.querySelector(".menu a.on"),code=nav.querySelector('.seg a[data-l="'+l+'"]');
+      var c=nav.querySelector(".cur"),s=nav.querySelector("summary");
+      nav.setAttribute("aria-label",word);
+      if(c&&code)c.firstChild.textContent=code.textContent;
+      if(s&&on)s.setAttribute("aria-label",word+": "+on.textContent);
+    }
+  }
+  function closeAll(except){var ds=document.querySelectorAll("details.langmenu[open]");for(var i=0;i<ds.length;i++)if(ds[i]!==except)ds[i].open=false}
+  sync();
+  window.addEventListener("hashchange",function(){closeAll();sync()});
+  document.addEventListener("click",function(e){
+    var dm=e.target.closest?e.target.closest("details.langmenu"):null;
+    closeAll(dm);
+    if(dm&&e.target.closest(".menu a"))dm.open=false;
+  });
+  document.addEventListener("keydown",function(e){
+    if(e.key!=="Escape")return;
+    var ds=document.querySelectorAll("details.langmenu[open]");
+    for(var i=0;i<ds.length;i++){ds[i].open=false;var s=ds[i].querySelector("summary");if(s)s.focus()}
+  });
+})();
 </script></body></html>

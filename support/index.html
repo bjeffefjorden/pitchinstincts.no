@@ -2,12 +2,14 @@
 <html lang="nb">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="Hjelp og støtte for Pitch Instincts, appen for fotballtrenere / Help and support for Pitch Instincts, the app for football coaches / Ajuda e suporte do Pitch Instincts, o app para treinadores de futebol">
 <title>Støtte / Support / Suporte · Pitch Instincts</title>
 <link rel="canonical" href="https://pitchinstincts.no/support/">
-<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#090a0d" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -21,47 +23,21 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The Pitch Instincts logo">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/hjem.css">
+<script src="/hjem.js" defer></script>
 <style>
-:root{--bg:#000000;--card:#151515;--line:#2e2e2e;--chip:#232323;--text:#f5f5f5;--muted:#a8a8a8;--accent:#9be21c;--btn:#ffffff;--btntext:#000000}
-*{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-main{max-width:640px;margin:0 auto;padding:20px 20px 56px}
-a{color:var(--accent)}
-a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:10px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:0 0 30px;font-size:15px}
-.top a{color:var(--muted);text-decoration:none}
-.top a.brand{display:inline-flex;align-items:center;gap:10px;color:var(--text);font-weight:700;font-size:17px}
-.top a.brand img{width:36px;height:auto;display:block}
-h1{font-size:30px;line-height:1.15;margin:0 0 8px;text-wrap:balance}
-.lead{color:var(--muted);margin:0 0 20px;max-width:34em}
-a.btn{display:block;text-align:center;text-decoration:none;font-weight:600;background:var(--btn);color:var(--btntext);border-radius:12px;padding:15px 16px}
-.addr{color:var(--muted);font-size:15px;margin:10px 0 0}
-.addr span{user-select:all}
-h2{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:38px 0 10px}
-.list{background:var(--card);border-radius:16px;padding:0 4px}
-details{border-top:1px solid var(--line)}
-details:first-child{border-top:0}
-summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;padding:14px 16px;font-size:18px;font-weight:600}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"";flex:none;width:9px;height:9px;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(45deg) translate(-2px,-2px)}
-details[open]>summary{color:var(--accent)}
-details[open]>summary::after{transform:rotate(-135deg) translate(-2px,-2px)}
-.ans{padding:0 16px 18px}
-.ans p{margin:0 0 12px}
-.ans ol{margin:0 0 14px;padding-left:22px}
-.ans li{margin:0 0 6px}
-.ans li::marker{color:var(--accent);font-weight:700}
-.ans p:last-child,.ans ol:last-child{margin-bottom:0}
-.ui{background:var(--chip);border-radius:6px;padding:.05em .34em;font-weight:600;font-size:.94em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.card{background:var(--card);border-radius:16px;padding:22px 20px;margin:38px 0 0}
-.card h2{font-size:21px;letter-spacing:0;text-transform:none;color:var(--text);margin:0 0 8px}
-.card p{margin:0 0 14px}
-.who{color:var(--muted);font-size:15px;margin:12px 0 0!important}
-footer{color:var(--muted);font-size:14px;margin-top:28px}
-footer a{color:var(--muted)}
-html:not(.js) .L+.L{margin-top:56px;padding-top:40px;border-top:1px solid var(--line)}
+/* Uten JavaScript står alle språkene under hverandre; med JavaScript vises ett */
+html:not(.js) .L+.L{margin-top:48px;padding-top:32px;border-top:1px solid var(--rule)}
 html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) #en,html[data-lang]:not([data-lang="pt"]) #pt,html[data-lang]:not([data-lang="it"]) #it,html[data-lang]:not([data-lang="es"]) #es,html[data-lang]:not([data-lang="fr"]) #fr{display:none}
-@media (prefers-reduced-motion:no-preference){summary::after{transition:transform .15s}}
+main{max-width:680px}
+.L>h1{margin-top:12px}
+.L>.lead{margin:0 0 4px}
+.L>h2{font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:30px 6px 10px}
+.L>.card.pad{margin:24px 0 0}
+.pad>p{margin:0 0 4px}
+.addr{color:var(--muted);font-size:15px;margin:10px 0 0;text-align:center}.addr span{user-select:all;-webkit-user-select:all}
+.who{color:var(--muted);font-size:15px;margin:10px 0 0!important;text-align:center}
+footer{margin-top:24px}
 </style>
 <script>
 // Språk: hvor besøkende er fra (norsk når noe i språklista er norsk eller har region Norge, ellers portugisisk når noe er portugisisk, ellers italiensk, ellers spansk, ellers fransk, ellers engelsk), eller #nb / #en / #pt / #it / #es / #fr (?lang=nb / ?lang=en / ?lang=pt / ?lang=it / ?lang=es / ?lang=fr) i lenka. #nb-share, #en-share, #pt-share osv. åpner det svaret.
@@ -106,14 +82,14 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 <body><main>
 
 <div class="L" id="nb" lang="nb">
-<p class="top"><a class="brand" href="/"><img src="/logo.png" width="36" height="36" alt="">Pitch Instincts</a><span><a href="#en">English</a> · <a href="#pt">Português</a> · <a href="#it">Italiano</a> · <a href="#es">Español</a> · <a href="#fr">Français</a></span></p>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Språk"><div class="seg"><span class="on" aria-current="true" lang="nb"><span>NO</span></span><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="pt" lang="pt-BR" aria-label="Português" href="#pt"><span>PT</span></a><a data-l="it" lang="it" aria-label="Italiano" href="#it"><span>IT</span></a><a data-l="es" lang="es" aria-label="Español" href="#es"><span>ES</span></a><a data-l="fr" lang="fr" aria-label="Français" href="#fr"><span>FR</span></a></div><details class="langmenu"><summary aria-label="Språk: Norsk"><span class="cur"><span>NO</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><span class="on" aria-current="true" lang="nb">Norsk</span><a data-l="en" lang="en" href="#en">English</a><a data-l="pt" lang="pt-BR" href="#pt">Português</a><a data-l="it" lang="it" href="#it">Italiano</a><a data-l="es" lang="es" href="#es">Español</a><a data-l="fr" lang="fr" href="#fr">Français</a></p></div></details></nav></div>
 <h1>Hjelp og støtte</h1>
 <p class="lead">Svar på det trenere spør mest om. Finner du ikke ditt, skriv til meg. Jeg svarer selv.</p>
 <a class="btn" href="mailto:pitchinstincts@gmail.com?subject=Pitch%20Instincts%3A%20sp%C3%B8rsm%C3%A5l&amp;body=Hei%21%0A%0A%0A%0A---%0ASkriv%20over%20streken.%20Det%20under%20hjelper%20meg%3A%0ATelefon%3A%20%0AVersjon%20av%20appen%20%28st%C3%A5r%20nederst%20under%20Lagrede%20%C3%B8kter%20og%20i%20Mer%29%3A%20%0A">Skriv til meg</a>
 <p class="addr"><span>pitchinstincts@gmail.com</span></p>
 
 <h2>Hva vil du gjøre?</h2>
-<div class="list">
+<div class="list card">
 
 <details id="nb-home"><summary>Hjem: start her</summary><div class="ans">
 <p><span class="ui">Hjem</span> er den første fanen i appen. Øverst står <span class="ui">Hurtig økt</span>: velg øvelser på sekunder og få en økt med øvelser som bygger seg opp (bare for fotball; med futsal på står det <span class="ui">Bygg futsaløkt</span> i stedet). Under står fire bokser som tar deg til <span class="ui">Øvelser</span>, <span class="ui">Tavle</span>, <span class="ui">Øktplan</span> og <span class="ui">Konsepter</span>.</p>
@@ -282,7 +258,7 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 
 </div>
 
-<section class="card">
+<section class="card pad">
 <h2>Fant du ikke svaret?</h2>
 <p>Skriv til meg, så svarer jeg så fort jeg kan. Fortell gjerne hvilken øvelse det gjelder, og hvilken telefon du har.</p>
 <a class="btn" href="mailto:pitchinstincts@gmail.com?subject=Pitch%20Instincts%3A%20sp%C3%B8rsm%C3%A5l&amp;body=Hei%21%0A%0A%0A%0A---%0ASkriv%20over%20streken.%20Det%20under%20hjelper%20meg%3A%0ATelefon%3A%20%0AVersjon%20av%20appen%20%28st%C3%A5r%20nederst%20under%20Lagrede%20%C3%B8kter%20og%20i%20Mer%29%3A%20%0A">Skriv til meg</a>
@@ -294,14 +270,14 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 </div>
 
 <div class="L" id="en" lang="en">
-<p class="top"><a class="brand" href="/"><img src="/logo.png" width="36" height="36" alt="">Pitch Instincts</a><span><a href="#nb">Norsk</a> · <a href="#pt">Português</a> · <a href="#it">Italiano</a> · <a href="#es">Español</a> · <a href="#fr">Français</a></span></p>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Language"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><span class="on" aria-current="true" lang="en"><span>EN</span></span><a data-l="pt" lang="pt-BR" aria-label="Português" href="#pt"><span>PT</span></a><a data-l="it" lang="it" aria-label="Italiano" href="#it"><span>IT</span></a><a data-l="es" lang="es" aria-label="Español" href="#es"><span>ES</span></a><a data-l="fr" lang="fr" aria-label="Français" href="#fr"><span>FR</span></a></div><details class="langmenu"><summary aria-label="Language: English"><span class="cur"><span>EN</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><span class="on" aria-current="true" lang="en">English</span><a data-l="pt" lang="pt-BR" href="#pt">Português</a><a data-l="it" lang="it" href="#it">Italiano</a><a data-l="es" lang="es" href="#es">Español</a><a data-l="fr" lang="fr" href="#fr">Français</a></p></div></details></nav></div>
 <h1>Help and support</h1>
 <p class="lead">Answers to what coaches ask most. If you can't find yours, write to me. I answer myself.</p>
 <a class="btn" href="mailto:pitchinstincts@gmail.com?subject=Pitch%20Instincts%3A%20question&amp;body=Hi%21%0A%0A%0A%0A---%0AWrite%20above%20the%20line.%20What%20is%20below%20helps%20me%3A%0APhone%3A%20%0AApp%20version%20%28at%20the%20bottom%20of%20Saved%20sessions%20and%20of%20More%29%3A%20%0A">Email me</a>
 <p class="addr"><span>pitchinstincts@gmail.com</span></p>
 
 <h2>What do you want to do?</h2>
-<div class="list">
+<div class="list card">
 
 <details id="en-home"><summary>Home: start here</summary><div class="ans">
 <p><span class="ui">Home</span> is the first tab in the app. At the top is <span class="ui">Quick session</span>: pick exercises in seconds and get a session of exercises that build up (football only; with futsal on, it says <span class="ui">Build futsal session</span> instead). Below are four boxes that take you to <span class="ui">Exercises</span>, <span class="ui">Board</span>, <span class="ui">Session plan</span> and <span class="ui">Concepts</span>.</p>
@@ -470,7 +446,7 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 
 </div>
 
-<section class="card">
+<section class="card pad">
 <h2>Didn't find your answer?</h2>
 <p>Write to me and I'll reply as soon as I can. Tell me which exercise it is about, and which phone you have.</p>
 <a class="btn" href="mailto:pitchinstincts@gmail.com?subject=Pitch%20Instincts%3A%20question&amp;body=Hi%21%0A%0A%0A%0A---%0AWrite%20above%20the%20line.%20What%20is%20below%20helps%20me%3A%0APhone%3A%20%0AApp%20version%20%28at%20the%20bottom%20of%20Saved%20sessions%20and%20of%20More%29%3A%20%0A">Email me</a>
@@ -482,14 +458,14 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 </div>
 
 <div class="L" id="pt" lang="pt-BR">
-<p class="top"><a class="brand" href="/"><img src="/logo.png" width="36" height="36" alt="">Pitch Instincts</a><span><a href="#nb">Norsk</a> · <a href="#en">English</a> · <a href="#it">Italiano</a> · <a href="#es">Español</a> · <a href="#fr">Français</a></span></p>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Idioma"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><span class="on" aria-current="true" lang="pt-BR"><span>PT</span></span><a data-l="it" lang="it" aria-label="Italiano" href="#it"><span>IT</span></a><a data-l="es" lang="es" aria-label="Español" href="#es"><span>ES</span></a><a data-l="fr" lang="fr" aria-label="Français" href="#fr"><span>FR</span></a></div><details class="langmenu"><summary aria-label="Idioma: Português"><span class="cur"><span>PT</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><span class="on" aria-current="true" lang="pt-BR">Português</span><a data-l="it" lang="it" href="#it">Italiano</a><a data-l="es" lang="es" href="#es">Español</a><a data-l="fr" lang="fr" href="#fr">Français</a></p></div></details></nav></div>
 <h1>Ajuda e suporte</h1>
 <p class="lead">Respostas para o que os treinadores mais perguntam. Se você não encontrar a sua, escreva para mim. Eu mesmo respondo.</p>
 <a class="btn" href="mailto:pitchinstincts@gmail.com?subject=Pitch%20Instincts%3A%20pergunta&amp;body=Ol%C3%A1%21%0A%0A%0A%0A---%0AEscreva%20acima%20da%20linha.%20O%20que%20est%C3%A1%20abaixo%20me%20ajuda%3A%0ACelular%3A%20%0AVers%C3%A3o%20do%20app%20%28fica%20no%20final%20de%20Treinos%20salvos%20e%20de%20Mais%29%3A%20%0A">Me mande um e-mail</a>
 <p class="addr"><span>pitchinstincts@gmail.com</span></p>
 
 <h2>O que você quer fazer?</h2>
-<div class="list">
+<div class="list card">
 
 <details id="pt-home"><summary>Início: comece aqui</summary><div class="ans">
 <p><span class="ui">Início</span> é a primeira aba do app. Em cima fica <span class="ui">Treino rápido</span>: escolha exercícios em segundos e receba um treino com exercícios que vão crescendo (só para futebol; com o futsal ligado, aparece <span class="ui">Montar treino de futsal</span>). Abaixo ficam quatro caixas que levam a <span class="ui">Exercícios</span>, <span class="ui">Prancheta</span>, <span class="ui">Plano de treino</span> e <span class="ui">Conceitos</span>.</p>
@@ -658,7 +634,7 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 
 </div>
 
-<section class="card">
+<section class="card pad">
 <h2>Não encontrou a resposta?</h2>
 <p>Escreva para mim e eu respondo assim que puder. Conte de qual exercício se trata e qual celular você tem.</p>
 <a class="btn" href="mailto:pitchinstincts@gmail.com?subject=Pitch%20Instincts%3A%20pergunta&amp;body=Ol%C3%A1%21%0A%0A%0A%0A---%0AEscreva%20acima%20da%20linha.%20O%20que%20est%C3%A1%20abaixo%20me%20ajuda%3A%0ACelular%3A%20%0AVers%C3%A3o%20do%20app%20%28fica%20no%20final%20de%20Treinos%20salvos%20e%20de%20Mais%29%3A%20%0A">Me mande um e-mail</a>
@@ -669,14 +645,14 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 <footer><a href="/">Pitch Instincts</a> · <a href="/privacy/">Privacidade</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
 </div>
 <div class="L" id="it" lang="it">
-<p class="top"><a class="brand" href="/"><img src="/logo.png" width="36" height="36" alt="">Pitch Instincts</a><span><a href="#nb">Norsk</a> · <a href="#en">English</a> · <a href="#pt">Português</a> · <a href="#es">Español</a> · <a href="#fr">Français</a></span></p>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Lingua"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="pt" lang="pt-BR" aria-label="Português" href="#pt"><span>PT</span></a><span class="on" aria-current="true" lang="it"><span>IT</span></span><a data-l="es" lang="es" aria-label="Español" href="#es"><span>ES</span></a><a data-l="fr" lang="fr" aria-label="Français" href="#fr"><span>FR</span></a></div><details class="langmenu"><summary aria-label="Lingua: Italiano"><span class="cur"><span>IT</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><a data-l="pt" lang="pt-BR" href="#pt">Português</a><span class="on" aria-current="true" lang="it">Italiano</span><a data-l="es" lang="es" href="#es">Español</a><a data-l="fr" lang="fr" href="#fr">Français</a></p></div></details></nav></div>
 <h1>Aiuto e supporto</h1>
 <p class="lead">Le risposte a quello che gli allenatori chiedono più spesso. Se non trovi la tua, scrivimi. Rispondo io.</p>
 <a class="btn" href="mailto:pitchinstincts@gmail.com?subject=Pitch%20Instincts%3A%20domanda&amp;body=Ciao%21%0A%0A%0A%0A---%0AScrivi%20sopra%20la%20linea.%20Quello%20che%20c%27%C3%A8%20sotto%20mi%20aiuta%3A%0ATelefono%3A%20%0AVersione%20dell%27app%20%28in%20fondo%20a%20Salvati%20e%20ad%20Altro%29%3A%20%0A">Scrivimi</a>
 <p class="addr"><span>pitchinstincts@gmail.com</span></p>
 
 <h2>Cosa vuoi fare?</h2>
-<div class="list">
+<div class="list card">
 
 <details id="it-home"><summary>Home: parti da qui</summary><div class="ans">
 <p><span class="ui">Home</span> è la prima scheda dell'app. In alto c'è <span class="ui">Allenamento rapido</span>: scegli gli esercizi in pochi secondi e ottieni un allenamento con esercizi che crescono di difficoltà (solo per il calcio; con il futsal attivo compare <span class="ui">Prepara allenamento di futsal</span>). Sotto ci sono quattro riquadri che portano a <span class="ui">Esercizi</span>, <span class="ui">Lavagna</span>, <span class="ui">Piano di allenamento</span> e <span class="ui">Concetti</span>.</p>
@@ -845,7 +821,7 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 
 </div>
 
-<section class="card">
+<section class="card pad">
 <h2>Non hai trovato la risposta?</h2>
 <p>Scrivimi e ti rispondo appena posso. Dimmi di quale esercizio si tratta e che telefono hai.</p>
 <a class="btn" href="mailto:pitchinstincts@gmail.com?subject=Pitch%20Instincts%3A%20domanda&amp;body=Ciao%21%0A%0A%0A%0A---%0AScrivi%20sopra%20la%20linea.%20Quello%20che%20c%27%C3%A8%20sotto%20mi%20aiuta%3A%0ATelefono%3A%20%0AVersione%20dell%27app%20%28in%20fondo%20a%20Salvati%20e%20ad%20Altro%29%3A%20%0A">Scrivimi</a>
@@ -856,14 +832,14 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 <footer><a href="/">Pitch Instincts</a> · <a href="/privacy/">Privacy</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
 </div>
 <div class="L" id="es" lang="es">
-<p class="top"><a class="brand" href="/"><img src="/logo.png" width="36" height="36" alt="">Pitch Instincts</a><span><a href="#nb">Norsk</a> · <a href="#en">English</a> · <a href="#pt">Português</a> · <a href="#it">Italiano</a> · <a href="#fr">Français</a></span></p>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Idioma"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="pt" lang="pt-BR" aria-label="Português" href="#pt"><span>PT</span></a><a data-l="it" lang="it" aria-label="Italiano" href="#it"><span>IT</span></a><span class="on" aria-current="true" lang="es"><span>ES</span></span><a data-l="fr" lang="fr" aria-label="Français" href="#fr"><span>FR</span></a></div><details class="langmenu"><summary aria-label="Idioma: Español"><span class="cur"><span>ES</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><a data-l="pt" lang="pt-BR" href="#pt">Português</a><a data-l="it" lang="it" href="#it">Italiano</a><span class="on" aria-current="true" lang="es">Español</span><a data-l="fr" lang="fr" href="#fr">Français</a></p></div></details></nav></div>
 <h1>Ayuda y soporte</h1>
 <p class="lead">Respuestas a lo que más preguntan los entrenadores. Si no encuentras la tuya, escríbeme. Respondo yo mismo.</p>
 <a class="btn" href="mailto:pitchinstincts@gmail.com?subject=Pitch%20Instincts%3A%20pregunta&amp;body=%C2%A1Hola%21%0A%0A%0A%0A---%0AEscribe%20encima%20de%20la%20l%C3%ADnea.%20Lo%20de%20abajo%20me%20ayuda%3A%0ATel%C3%A9fono%3A%20%0AVersi%C3%B3n%20de%20la%20app%20%28al%20final%20de%20Guardados%20y%20de%20M%C3%A1s%29%3A%20%0A">Escríbeme</a>
 <p class="addr"><span>pitchinstincts@gmail.com</span></p>
 
 <h2>¿Qué quieres hacer?</h2>
-<div class="list">
+<div class="list card">
 
 <details id="es-home"><summary>Inicio: empieza aquí</summary><div class="ans">
 <p><span class="ui">Inicio</span> es la primera pestaña de la app. Arriba está <span class="ui">Entrenamiento rápido</span>: elige ejercicios en segundos y obtén un entrenamiento con ejercicios que van de menos a más (solo para fútbol; con el futsal activado aparece <span class="ui">Preparar entrenamiento de futsal</span>). Debajo hay cuatro cuadros que te llevan a <span class="ui">Ejercicios</span>, <span class="ui">Pizarra</span>, <span class="ui">Plan de entrenamiento</span> y <span class="ui">Conceptos</span>.</p>
@@ -1032,7 +1008,7 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 
 </div>
 
-<section class="card">
+<section class="card pad">
 <h2>¿No has encontrado la respuesta?</h2>
 <p>Escríbeme y te responderé lo antes posible. Dime de qué ejercicio se trata y qué teléfono tienes.</p>
 <a class="btn" href="mailto:pitchinstincts@gmail.com?subject=Pitch%20Instincts%3A%20pregunta&amp;body=%C2%A1Hola%21%0A%0A%0A%0A---%0AEscribe%20encima%20de%20la%20l%C3%ADnea.%20Lo%20de%20abajo%20me%20ayuda%3A%0ATel%C3%A9fono%3A%20%0AVersi%C3%B3n%20de%20la%20app%20%28al%20final%20de%20Guardados%20y%20de%20M%C3%A1s%29%3A%20%0A">Escríbeme</a>
@@ -1043,14 +1019,14 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 <footer><a href="/">Pitch Instincts</a> · <a href="/privacy/">Privacidad</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
 </div>
 <div class="L" id="fr" lang="fr">
-<p class="top"><a class="brand" href="/"><img src="/logo.png" width="36" height="36" alt="">Pitch Instincts</a><span><a href="#nb">Norsk</a> · <a href="#en">English</a> · <a href="#pt">Português</a> · <a href="#it">Italiano</a> · <a href="#es">Español</a></span></p>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Langue"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="pt" lang="pt-BR" aria-label="Português" href="#pt"><span>PT</span></a><a data-l="it" lang="it" aria-label="Italiano" href="#it"><span>IT</span></a><a data-l="es" lang="es" aria-label="Español" href="#es"><span>ES</span></a><span class="on" aria-current="true" lang="fr"><span>FR</span></span></div><details class="langmenu"><summary aria-label="Langue: Français"><span class="cur"><span>FR</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><a data-l="pt" lang="pt-BR" href="#pt">Português</a><a data-l="it" lang="it" href="#it">Italiano</a><a data-l="es" lang="es" href="#es">Español</a><span class="on" aria-current="true" lang="fr">Français</span></p></div></details></nav></div>
 <h1>Aide et assistance</h1>
 <p class="lead">Les réponses aux questions que les entraîneurs posent le plus. Si tu ne trouves pas la tienne, écris-moi. Je réponds moi-même.</p>
 <a class="btn" href="mailto:pitchinstincts@gmail.com?subject=Pitch%20Instincts%20%3A%20question&amp;body=Bonjour%20%21%0A%0A%0A%0A---%0A%C3%89cris%20au-dessus%20de%20la%20ligne.%20Ce%20qui%20est%20en%20dessous%20m%27aide%20%3A%0AT%C3%A9l%C3%A9phone%20%3A%20%0AVersion%20de%20l%27app%20%28en%20bas%20d%27Enregistr%C3%A9es%20et%20de%20Plus%29%20%3A%20%0A">Écris-moi</a>
 <p class="addr"><span>pitchinstincts@gmail.com</span></p>
 
 <h2>Que veux-tu faire ?</h2>
-<div class="list">
+<div class="list card">
 
 <details id="fr-home"><summary>Accueil : commence ici</summary><div class="ans">
 <p><span class="ui">Accueil</span> est le premier onglet de l'app. En haut se trouve <span class="ui">Séance rapide</span> : choisis des exercices en quelques secondes et obtiens une séance d'exercices progressifs (football seulement ; avec le futsal activé, c'est <span class="ui">Préparer une séance de futsal</span> qui s'affiche). En dessous, quatre cases mènent à <span class="ui">Exercices</span>, <span class="ui">Tableau</span>, <span class="ui">Plan de séance</span> et <span class="ui">Concepts</span>.</p>
@@ -1219,7 +1195,7 @@ html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) 
 
 </div>
 
-<section class="card">
+<section class="card pad">
 <h2>Tu n'as pas trouvé ta réponse ?</h2>
 <p>Écris-moi et je te réponds dès que possible. Dis-moi de quel exercice il s'agit et quel téléphone tu as.</p>
 <a class="btn" href="mailto:pitchinstincts@gmail.com?subject=Pitch%20Instincts%20%3A%20question&amp;body=Bonjour%20%21%0A%0A%0A%0A---%0A%C3%89cris%20au-dessus%20de%20la%20ligne.%20Ce%20qui%20est%20en%20dessous%20m%27aide%20%3A%0AT%C3%A9l%C3%A9phone%20%3A%20%0AVersion%20de%20l%27app%20%28en%20bas%20d%27Enregistr%C3%A9es%20et%20de%20Plus%29%20%3A%20%0A">Écris-moi</a>
