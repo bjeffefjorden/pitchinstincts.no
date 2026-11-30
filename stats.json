@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "sample": false,
- "updated": "2026-11-28",
- "data_through": "2026-11-27",
+ "updated": "2026-11-30",
+ "data_through": "2026-11-29",
  "channels": {
   "instagram": {
-   "followers": 311,
+   "followers": 314,
    "followers_weekly": [
     {
      "week_start": "2026-10-19",
@@ -30,11 +30,15 @@
     {
      "week_start": "2026-11-23",
      "followers": 311
+    },
+    {
+     "week_start": "2026-11-30",
+     "followers": 314
     }
    ],
-   "views_total": 57156,
-   "likes_total": 718,
-   "posts_published": 101,
+   "views_total": 57037,
+   "likes_total": 728,
+   "posts_published": 105,
    "weekly": [
     {
      "week_start": "2026-10-26",
@@ -59,13 +63,18 @@
     {
      "week_start": "2026-11-23",
      "views": 2422,
-     "likes": 20,
+     "likes": 20
+    },
+    {
+     "week_start": "2026-11-30",
+     "views": 771,
+     "likes": 11,
      "partial": true
     }
    ]
   },
   "facebook": {
-   "followers": 22,
+   "followers": 24,
    "followers_weekly": [
     {
      "week_start": "2026-10-19",
@@ -90,11 +99,15 @@
     {
      "week_start": "2026-11-23",
      "followers": 22
+    },
+    {
+     "week_start": "2026-11-30",
+     "followers": 24
     }
    ],
-   "views_total": 30219,
-   "likes_total": 73,
-   "posts_published": 115,
+   "views_total": 30386,
+   "likes_total": 74,
+   "posts_published": 120,
    "weekly": [
     {
      "week_start": "2026-10-26",
@@ -119,7 +132,12 @@
     {
      "week_start": "2026-11-23",
      "views": 1827,
-     "likes": 7,
+     "likes": 7
+    },
+    {
+     "week_start": "2026-11-30",
+     "views": 932,
+     "likes": 1,
      "partial": true
     }
    ]
@@ -127,7 +145,7 @@
   "app_store": {
    "downloads_total": 270,
    "last_7d": 8,
-   "last_30d": 36,
+   "last_30d": 35,
    "weekly": [
     {
      "week_start": "2026-10-05",
@@ -159,13 +177,12 @@
     },
     {
      "week_start": "2026-11-23",
-     "downloads": 8,
-     "partial": true
+     "downloads": 8
     }
    ]
   },
   "google_play": {
-   "downloads_total": 40,
+   "downloads_total": 41,
    "last_7d": 4,
    "last_30d": 26,
    "weekly": [
@@ -191,7 +208,7 @@
     },
     {
      "week_start": "2026-11-23",
-     "downloads": 2,
+     "downloads": 3,
      "partial": true
     }
    ],
@@ -206,7 +223,7 @@
    "hook": "Up. Back. Through.",
    "url": "https://www.instagram.com/reel/DfAp41ugm8M/",
    "date": "2026-10-27",
-   "views": 2932,
+   "views": 2934,
    "likes": 30
   },
   {
@@ -224,7 +241,7 @@
    "hook": "Hiding is easy. Hit it long, blame the pitch, go home.",
    "url": "https://www.instagram.com/reel/DeqgmVFAux4/",
    "date": "2026-10-19",
-   "views": 2136,
+   "views": 2137,
    "likes": 32
   },
   {
@@ -233,7 +250,7 @@
    "hook": "The third man runs before the ball arrives. ⚽",
    "url": "https://www.instagram.com/reel/DfsDYDiAQ2d/",
    "date": "2026-11-13",
-   "views": 1785,
+   "views": 1791,
    "likes": 27
   },
   {
@@ -251,8 +268,8 @@
    "hook": "7v4. Two touches. Seven passes before you’re allowed to…",
    "url": "https://www.instagram.com/reel/DerfRdci7O4/",
    "date": "2026-10-19",
-   "views": 1499,
-   "likes": 28
+   "views": 1500,
+   "likes": 27
   },
   {
    "rank": 7,
@@ -293,6 +310,22 @@
  ],
  "bubbles": [
   {
+   "h": "Standing still gets you marked.",
+   "u": "https://www.instagram.com/reel/DgVF0vfgB3O/"
+  },
+  {
+   "h": "Six players can press a whole team.",
+   "u": "https://www.instagram.com/reel/DgUPn4Zh7qX/"
+  },
+  {
+   "h": "Your keeper is your first playmaker.",
+   "u": "https://www.instagram.com/reel/DgTIAATAFjq/"
+  },
+  {
+   "h": "A man down is fine. A gap is not.",
+   "u": "https://www.instagram.com/reel/DgSvfvTB00o/"
+  },
+  {
    "h": "This rondo is your build-up in disguise.",
    "u": "https://www.instagram.com/reel/DgRq0ANh5wN/"
   },
@@ -315,22 +348,6 @@
   {
    "h": "The futsal high press has one weak spot: the pivot.",
    "u": "https://www.instagram.com/reel/DgEnkhKg0dc/"
-  },
-  {
-   "h": "Futsal is coming to Pitch Instincts.",
-   "u": "https://www.instagram.com/reel/DgCvsOKg_1z/"
-  },
-  {
-   "h": "Go when the ball goes in. Not when it comes out.",
-   "u": "https://www.instagram.com/reel/DgCckkxAfJC/"
-  },
-  {
-   "h": "Stop chasing the ball.",
-   "u": "https://www.instagram.com/reel/DgAObp1ANYI/"
-  },
-  {
-   "h": "Pass wide = press. Win it. Go wide.",
-   "u": "https://www.instagram.com/reel/Df_0c4mgWZd/"
   }
  ],
  "countries": {
@@ -357,6 +374,10 @@
     "downloads": 2
    },
    {
+    "code": "FI",
+    "downloads": 2
+   },
+   {
     "code": "CD",
     "downloads": 1
    },
@@ -366,10 +387,6 @@
    },
    {
     "code": "DK",
-    "downloads": 1
-   },
-   {
-    "code": "FI",
     "downloads": 1
    },
    {
@@ -443,6 +460,10 @@
      "downloads": 31
     },
     {
+     "code": "FI",
+     "downloads": 2
+    },
+    {
      "code": "IT",
      "downloads": 2
     },
@@ -452,10 +473,6 @@
     },
     {
      "code": "CD",
-     "downloads": 1
-    },
-    {
-     "code": "FI",
      "downloads": 1
     },
     {
@@ -488,7 +505,7 @@
   }
  ],
  "app": {
-  "latest_version": "1.28",
+  "latest_version": "1.29",
   "exercises": 244
  }
 }
