@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "sample": false,
- "updated": "2026-11-30",
- "data_through": "2026-11-29",
+ "updated": "2026-12-07",
+ "data_through": "2026-12-06",
  "channels": {
   "instagram": {
-   "followers": 314,
+   "followers": 326,
    "followers_weekly": [
     {
      "week_start": "2026-10-19",
@@ -33,12 +33,16 @@
     },
     {
      "week_start": "2026-11-30",
-     "followers": 314
+     "followers": 315
+    },
+    {
+     "week_start": "2026-12-07",
+     "followers": 326
     }
    ],
-   "views_total": 57037,
-   "likes_total": 728,
-   "posts_published": 105,
+   "views_total": 60478,
+   "likes_total": 762,
+   "posts_published": 115,
    "weekly": [
     {
      "week_start": "2026-10-26",
@@ -67,14 +71,19 @@
     },
     {
      "week_start": "2026-11-30",
-     "views": 771,
-     "likes": 11,
+     "views": 836,
+     "likes": 11
+    },
+    {
+     "week_start": "2026-12-07",
+     "views": 2486,
+     "likes": 34,
      "partial": true
     }
    ]
   },
   "facebook": {
-   "followers": 24,
+   "followers": 28,
    "followers_weekly": [
     {
      "week_start": "2026-10-19",
@@ -103,11 +112,15 @@
     {
      "week_start": "2026-11-30",
      "followers": 24
+    },
+    {
+     "week_start": "2026-12-07",
+     "followers": 28
     }
    ],
-   "views_total": 30386,
-   "likes_total": 74,
-   "posts_published": 120,
+   "views_total": 33371,
+   "likes_total": 80,
+   "posts_published": 130,
    "weekly": [
     {
      "week_start": "2026-10-26",
@@ -136,16 +149,21 @@
     },
     {
      "week_start": "2026-11-30",
-     "views": 932,
-     "likes": 1,
+     "views": 972,
+     "likes": 1
+    },
+    {
+     "week_start": "2026-12-07",
+     "views": 2180,
+     "likes": 6,
      "partial": true
     }
    ]
   },
   "app_store": {
-   "downloads_total": 270,
-   "last_7d": 8,
-   "last_30d": 35,
+   "downloads_total": 275,
+   "last_7d": 5,
+   "last_30d": 27,
    "weekly": [
     {
      "week_start": "2026-10-05",
@@ -178,13 +196,17 @@
     {
      "week_start": "2026-11-23",
      "downloads": 8
+    },
+    {
+     "week_start": "2026-11-30",
+     "downloads": 5
     }
    ]
   },
   "google_play": {
-   "downloads_total": 41,
-   "last_7d": 4,
-   "last_30d": 26,
+   "downloads_total": 44,
+   "last_7d": 3,
+   "last_30d": 25,
    "weekly": [
     {
      "week_start": "2026-10-19",
@@ -208,7 +230,11 @@
     },
     {
      "week_start": "2026-11-23",
-     "downloads": 3,
+     "downloads": 4
+    },
+    {
+     "week_start": "2026-11-30",
+     "downloads": 2,
      "partial": true
     }
    ],
@@ -223,7 +249,7 @@
    "hook": "Up. Back. Through.",
    "url": "https://www.instagram.com/reel/DfAp41ugm8M/",
    "date": "2026-10-27",
-   "views": 2934,
+   "views": 2946,
    "likes": 30
   },
   {
@@ -250,7 +276,7 @@
    "hook": "The third man runs before the ball arrives. ⚽",
    "url": "https://www.instagram.com/reel/DfsDYDiAQ2d/",
    "date": "2026-11-13",
-   "views": 1791,
+   "views": 1811,
    "likes": 27
   },
   {
@@ -259,7 +285,7 @@
    "hook": "Unpopular opinion: crossing is the laziest way to attack. 🐺",
    "url": "https://www.instagram.com/reel/DfJXqz0N4vZ/",
    "date": "2026-10-31",
-   "views": 1506,
+   "views": 1507,
    "likes": 20
   },
   {
@@ -274,6 +300,15 @@
   {
    "rank": 7,
    "channel": "instagram",
+   "hook": "The third man is the one nobody is watching.",
+   "url": "https://www.instagram.com/reel/DfeMrH9AZw8/",
+   "date": "2026-11-08",
+   "views": 1461,
+   "likes": 9
+  },
+  {
+   "rank": 8,
+   "channel": "instagram",
    "hook": "Lose it. Win it back. Before they look up. 🔁",
    "url": "https://www.instagram.com/reel/DfVL2upAUyC/",
    "date": "2026-11-04",
@@ -281,21 +316,12 @@
    "likes": 14
   },
   {
-   "rank": 8,
-   "channel": "instagram",
-   "hook": "The third man is the one nobody is watching.",
-   "url": "https://www.instagram.com/reel/DfeMrH9AZw8/",
-   "date": "2026-11-08",
-   "views": 1454,
-   "likes": 9
-  },
-  {
    "rank": 9,
    "channel": "instagram",
    "hook": "Apoyo. Descarga. Tercer hombre. 🐺",
    "url": "https://www.instagram.com/reel/DfQXpRyA7c_/",
    "date": "2026-11-02",
-   "views": 1442,
+   "views": 1444,
    "likes": 25
   },
   {
@@ -310,44 +336,44 @@
  ],
  "bubbles": [
   {
+   "h": "Don’t watch the ball. Watch the defender.",
+   "u": "https://www.instagram.com/reel/DgmeSUHO5rl/"
+  },
+  {
+   "h": "This is not a drill. It’s your centre-backs stepping in.",
+   "u": "https://www.instagram.com/reel/DgmRIF-htN-/"
+  },
+  {
+   "h": "Not just a rondo. It’s your way through the middle.",
+   "u": "https://www.instagram.com/reel/DgkLfc4OWKb/"
+  },
+  {
+   "h": "This is not a drill. It’s your third man.",
+   "u": "https://www.instagram.com/reel/Dgj1gJAI0i1/"
+  },
+  {
+   "h": "This is not a drill. It’s your press trigger.",
+   "u": "https://www.instagram.com/reel/DgjhLbVIIwi/"
+  },
+  {
+   "h": "Looks like a drill. Plays like your match.",
+   "u": "https://www.instagram.com/reel/Dgg6hl7olXg/"
+  },
+  {
+   "h": "This is not a drill. It’s your counter-press.",
+   "u": "https://www.instagram.com/reel/Dgg5K9zIrqk/"
+  },
+  {
+   "h": "This is not a drill. It’s your build-up.",
+   "u": "https://www.instagram.com/reel/DgeVVUbIYcS/"
+  },
+  {
+   "h": "This is not a drill. It’s your mid block.",
+   "u": "https://www.instagram.com/reel/Dgdc7Bruo70/"
+  },
+  {
    "h": "Standing still gets you marked.",
    "u": "https://www.instagram.com/reel/DgVF0vfgB3O/"
-  },
-  {
-   "h": "Six players can press a whole team.",
-   "u": "https://www.instagram.com/reel/DgUPn4Zh7qX/"
-  },
-  {
-   "h": "Your keeper is your first playmaker.",
-   "u": "https://www.instagram.com/reel/DgTIAATAFjq/"
-  },
-  {
-   "h": "A man down is fine. A gap is not.",
-   "u": "https://www.instagram.com/reel/DgSvfvTB00o/"
-  },
-  {
-   "h": "This rondo is your build-up in disguise.",
-   "u": "https://www.instagram.com/reel/DgRq0ANh5wN/"
-  },
-  {
-   "h": "The best pass in the box is backwards.",
-   "u": "https://www.instagram.com/reel/DgO8dx8AaQX/"
-  },
-  {
-   "h": "He never touched the ball. His run made the goal.",
-   "u": "https://www.instagram.com/reel/DgMiGA2A5b0/"
-  },
-  {
-   "h": "Triangles keep the ball. Lines lose it.",
-   "u": "https://www.instagram.com/reel/DgLYi8TgN4P/"
-  },
-  {
-   "h": "Every answer they pick leaves a man free.",
-   "u": "https://www.instagram.com/reel/DgHLBprAfpl/"
-  },
-  {
-   "h": "The futsal high press has one weak spot: the pivot.",
-   "u": "https://www.instagram.com/reel/DgEnkhKg0dc/"
   }
  ],
  "countries": {
@@ -355,11 +381,11 @@
   "rows": [
    {
     "code": "NO",
-    "downloads": 282
+    "downloads": 283
    },
    {
     "code": "US",
-    "downloads": 9
+    "downloads": 11
    },
    {
     "code": "BR",
@@ -367,6 +393,10 @@
    },
    {
     "code": "IT",
+    "downloads": 3
+   },
+   {
+    "code": "QA",
     "downloads": 3
    },
    {
@@ -394,11 +424,19 @@
     "downloads": 1
    },
    {
-    "code": "MX",
+    "code": "GR",
     "downloads": 1
    },
    {
-    "code": "QA",
+    "code": "IN",
+    "downloads": 1
+   },
+   {
+    "code": "MT",
+    "downloads": 1
+   },
+   {
+    "code": "MX",
     "downloads": 1
    },
    {
@@ -423,7 +461,7 @@
     },
     {
      "code": "US",
-     "downloads": 9
+     "downloads": 11
     },
     {
      "code": "BR",
@@ -431,6 +469,10 @@
     },
     {
      "code": "AU",
+     "downloads": 2
+    },
+    {
+     "code": "QA",
      "downloads": 2
     },
     {
@@ -442,22 +484,26 @@
      "downloads": 1
     },
     {
+     "code": "GR",
+     "downloads": 1
+    },
+    {
      "code": "IT",
      "downloads": 1
     },
     {
-     "code": "MX",
+     "code": "MT",
      "downloads": 1
     },
     {
-     "code": "QA",
+     "code": "MX",
      "downloads": 1
     }
    ],
    "google_play": [
     {
      "code": "NO",
-     "downloads": 31
+     "downloads": 32
     },
     {
      "code": "FI",
@@ -477,6 +523,14 @@
     },
     {
      "code": "GB",
+     "downloads": 1
+    },
+    {
+     "code": "IN",
+     "downloads": 1
+    },
+    {
+     "code": "QA",
      "downloads": 1
     },
     {
@@ -505,7 +559,7 @@
   }
  ],
  "app": {
-  "latest_version": "1.29",
-  "exercises": 244
+  "latest_version": "1.30",
+  "exercises": 256
  }
 }
