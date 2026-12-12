@@ -37,15 +37,22 @@ h1{overflow-wrap:anywhere}
 .iab .btn~.btn{background:var(--track);color:var(--text);box-shadow:inset 0 0 0 1px var(--trackline)}
 .iab .iabfield{display:block;width:100%;margin:12px 0 0;padding:12px;font:14px/1.3 ui-monospace,Menlo,monospace;color:var(--text);background:var(--bg);border:1px solid var(--trackline);border-radius:12px}
 .iab .iabhint{color:var(--muted);font-size:15px;margin:6px 0 0}
+/* Startoppstillingen: en liten bane med spillerne i lagfargene, tegnet av JavaScript fra data/bane.json (ingenting hentes utenfra) */
+.drill{margin:0 0 12px;padding:0;overflow:hidden}
+.pit{padding:14px;background:radial-gradient(ellipse at 50% 42%,rgba(255,255,255,.07),rgba(0,0,0,.2)),#2f7a4b}
+.pit.fut{background:radial-gradient(ellipse at 50% 42%,rgba(255,255,255,.07),rgba(0,0,0,.22)),#2b384d}
+.pit svg{display:block;width:100%;height:auto;max-height:340px;margin:0 auto}
+.drill figcaption{padding:12px 16px 14px;color:var(--muted);font-size:14px;line-height:1.4}
 </style>
 </head>
 <body><main>
 <div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="q" aria-label="Språk"><div class="seg"><a href="?lang=nb" lang="nb" data-l="nb" aria-label="Norsk"><span>NO</span></a><a href="?lang=en" lang="en" data-l="en" aria-label="English"><span>EN</span></a><a href="?lang=pt" lang="pt-BR" data-l="pt" aria-label="Português"><span>PT</span></a><a href="?lang=it" lang="it" data-l="it" aria-label="Italiano"><span>IT</span></a><a href="?lang=es" lang="es" data-l="es" aria-label="Español"><span>ES</span></a><a href="?lang=fr" lang="fr" data-l="fr" aria-label="Français"><span>FR</span></a><a href="?lang=sv" lang="sv" data-l="sv" aria-label="Svenska"><span>SV</span></a><a href="?lang=da" lang="da" data-l="da" aria-label="Dansk"><span>DA</span></a><a href="?lang=de" lang="de" data-l="de" aria-label="Deutsch"><span>DE</span></a><a href="?lang=fi" lang="fi" data-l="fi" aria-label="Suomi"><span>FI</span></a><a href="?lang=ja" lang="ja" data-l="ja" aria-label="日本語"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Språk: Norsk"><span class="cur"><span>NO</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><a href="?lang=nb" lang="nb" data-l="nb">Norsk<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=en" lang="en" data-l="en">English<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=pt" lang="pt-BR" data-l="pt">Português<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=it" lang="it" data-l="it">Italiano<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=es" lang="es" data-l="es">Español<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=fr" lang="fr" data-l="fr">Français<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=sv" lang="sv" data-l="sv">Svenska<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=da" lang="da" data-l="da">Dansk<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=de" lang="de" data-l="de">Deutsch<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=fi" lang="fi" data-l="fi">Suomi<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=ja" lang="ja" data-l="ja">日本語<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a></div></details></nav></div>
 <h1 id="title">Delt øvelse</h1>
 <p class="tag" id="sub"></p>
+<figure class="drill card" id="drill" hidden><div class="pit" id="pit"></div><figcaption id="drillcap"></figcaption></figure>
 <div class="card pad" id="share"><a class="btn" id="open" href="#">Åpne i Pitch Instincts</a></div>
 <div class="helt pad"><h2 id="noapp">Har du ikke appen?</h2><div class="store"><a class="badge" id="appstore" href="https://apps.apple.com/app/apple-store/id6818114354?pt=129520659&amp;ct=delt_ovelse&amp;mt=8"><img src="/badges/app-store-no.png" width="144" height="48" alt="Last ned fra App Store"></a><a class="badge" id="play" hidden><img width="161" height="48" alt=""></a></div><p class="soon" id="soon">Android-utgaven kommer.</p></div>
-<footer><span id="by"></span><br><a id="support" href="/support/"></a> · <a id="privacy" href="/privacy/"></a> · <span id="langswitch"></span><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
+<footer><span id="by"></span><br><a id="guidefoot" href="/guide/"></a> · <a id="support" href="/support/"></a> · <a id="privacy" href="/privacy/"></a> · <span id="langswitch"></span><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
 </main>
 <script>
 // Kampanjenavn (Ørjan 2026-11-08): App Store Connect og Play Console viser nedlastinger som kom via en delt lenke.
@@ -145,7 +152,88 @@ setText("sub",t({nb:"En trener har delt en øvelse fra Pitch Instincts med deg."
 setText("noapp",t({nb:"Har du ikke appen?",en:"Don't have the app?",pt:"Ainda não tem o app?",it:"Non hai l'app?",es:"¿No tienes la app?",fr:"Tu n'as pas l'app ?",sv:"Har du inte appen?",da:"Har du ikke appen?",de:"Du hast die App noch nicht?",fi:"Eikö sinulla ole sovellusta?",ja:"アプリをお持ちでないですか？"}));
 const o=document.getElementById("open");
 if(/^[a-z0-9_]+$/.test(id)){o.textContent=t({nb:"Åpne i Pitch Instincts",en:"Open in Pitch Instincts",pt:"Abrir no Pitch Instincts",it:"Apri in Pitch Instincts",es:"Abrir en Pitch Instincts",fr:"Ouvrir dans Pitch Instincts",sv:"Öppna i Pitch Instincts",da:"Åbn i Pitch Instincts",de:"In Pitch Instincts öffnen",fi:"Avaa Pitch Instinctsissa",ja:"Pitch Instinctsで開く"});o.href="treningsapp://ovelse?id="+id;inAppBox({href:o.href})}else{o.hidden=true;inAppBox({cut:true})}
-stores();setText("by",t({nb:"Gratis app for fotballtrenere, laget av en trener.",en:"A free app for football coaches, made by a coach.",pt:"App gratuito para treinadores de futebol, feito por um treinador.",it:"App gratuita per allenatori di calcio, fatta da un allenatore.",es:"App gratuita para entrenadores de fútbol, hecha por un entrenador.",fr:"App gratuite pour les entraîneurs de football, faite par un entraîneur.",sv:"En gratis app för fotbollstränare, gjord av en tränare.",da:"En gratis app til fodboldtrænere, lavet af en træner.",de:"Eine kostenlose App für Fußballtrainer, von einem Trainer gemacht.",fi:"Ilmainen sovellus jalkapallovalmentajille, valmentajan tekemä.",ja:"サッカーコーチのための無料アプリ。コーチが作りました。"}));setText("support",t({nb:"Støtte",en:"Support",pt:"Suporte",it:"Supporto",es:"Ayuda",fr:"Assistance",sv:"Support",da:"Support",de:"Support",fi:"Tuki",ja:"サポート"}));setText("privacy",t({nb:"Personvern",en:"Privacy",pt:"Privacidade",it:"Privacy",es:"Privacidad",fr:"Confidentialité",sv:"Integritet",da:"Privatliv",de:"Datenschutz",fi:"Tietosuoja",ja:"プライバシー"}));
+stores();setText("by",t({nb:"Gratis app for fotballtrenere, laget av en trener.",en:"A free app for football coaches, made by a coach.",pt:"App gratuito para treinadores de futebol, feito por um treinador.",it:"App gratuita per allenatori di calcio, fatta da un allenatore.",es:"App gratuita para entrenadores de fútbol, hecha por un entrenador.",fr:"App gratuite pour les entraîneurs de football, faite par un entraîneur.",sv:"En gratis app för fotbollstränare, gjord av en tränare.",da:"En gratis app til fodboldtrænere, lavet af en træner.",de:"Eine kostenlose App für Fußballtrainer, von einem Trainer gemacht.",fi:"Ilmainen sovellus jalkapallovalmentajille, valmentajan tekemä.",ja:"サッカーコーチのための無料アプリ。コーチが作りました。"}));setText("support",t({nb:"Støtte",en:"Support",pt:"Suporte",it:"Supporto",es:"Ayuda",fr:"Assistance",sv:"Support",da:"Support",de:"Support",fi:"Tuki",ja:"サポート"}));setText("guidefoot",t({nb:"Slik bruker du appen",en:"How to use the app",pt:"Como usar o app",it:"Come usare l'app",es:"Cómo usar la app",fr:"Comment utiliser l'appli",sv:"Så använder du appen",da:"Sådan bruger du appen",de:"So benutzt du die App",fi:"Näin käytät sovellusta",ja:"アプリの使い方"}));setText("privacy",t({nb:"Personvern",en:"Privacy",pt:"Privacidade",it:"Privacy",es:"Privacidad",fr:"Confidentialité",sv:"Integritet",da:"Privatliv",de:"Datenschutz",fi:"Tietosuoja",ja:"プライバシー"}));
+// Navnet på øvelsen og startoppstillingen. Id-en står etter # og sendes aldri til serveren: datafilene hentes uten id i adressen (navn.<språk>.json og bane.json,
+// bygget fra øvelsene som er i butikkene), og oppslaget skjer her i nettleseren. Finnes ikke id-en, eller feiler noe,
+// står siden som før. Ingenting hentes utenfra, ingenting lagres, ingen sporing.
+const has=function(o,k){return !!o&&typeof o==="object"&&Object.prototype.hasOwnProperty.call(o,k)};
+function getJson(u){return fetch(u,{credentials:"omit",referrerPolicy:"no-referrer"}).then(function(r){if(!r.ok)throw new Error("http");return r.json()})}
+function nameFrom(m,k){return has(m,k)&&typeof m[k]==="string"&&m[k].length>0&&m[k].length<=200?m[k]:""}
+function showName(id){
+  const k=String(parseInt(id.slice(1),16));          // nøkkelen i datafilene: id-ens hex-tegn som desimaltall
+  return getJson("/ovelse/data/navn."+LANG+".json").then(function(m){return nameFrom(m,k)||(LANG==="en"?"":getJson("/ovelse/data/navn.en.json").then(function(e){return nameFrom(e,k)}))}).then(function(name){
+    if(!name)return;
+    setText("title",name);document.title=name+" · Pitch Instincts";
+    setText("sub",t({nb:"En trener har delt denne øvelsen med deg.",en:"A coach has shared this exercise with you.",pt:"Este exercício foi compartilhado com você.",it:"Questo esercizio è stato condiviso con te.",es:"Este ejercicio se ha compartido contigo.",fr:"Cet exercice a été partagé avec toi.",sv:"En tränare har delat den här övningen med dig.",da:"En træner har delt denne øvelse med dig.",de:"Diese Übung wurde mit dir geteilt.",fi:"Valmentaja on jakanut tämän harjoitteen kanssasi.",ja:"コーチがこの練習メニューを共有しました。"}));
+    return getJson("/ovelse/data/bane.json").then(function(g){
+      const key=has(g.a,k)&&typeof g.a[k]==="string"?g.a[k]:k;
+      if(has(g.d,key))drawDrill(g.d[key],name);
+    }).catch(function(){});
+  }).catch(function(){});
+}
+// Startoppstillingen som SVG, i samme stil som banen på forsiden og appens egen tegning (x mot høyre, y oppover, meter, midt på ruta). Bare tall som er sjekket
+// og createElementNS: ingen innerHTML. Går noe galt, fjernes tegningen og siden viser bare navnet.
+function drawDrill(d,name){
+  const box=document.getElementById("drill"),pit=document.getElementById("pit");
+  try{
+    const NS="http://www.w3.org/2000/svg";
+    function N(v){if(typeof v!=="number"||!isFinite(v)||Math.abs(v)>500)throw new Error("tall");return v}
+    function list(a,n){if(a===undefined)return [];if(!Array.isArray(a)||a.length>400)throw new Error("liste");a.forEach(function(q){if(!Array.isArray(q)||q.length<n)throw new Error("punkt");for(let i=0;i<n;i++)N(q[i])});return a}
+    const w=N(d.w),h=N(d.h);if(w<1||h<1)throw new Error("rute");
+    const P=list(d.p,2),B=list(d.b,2),Z=list(d.z,4),C=list(d.c,2),PO=list(d.po,2),MQ=list(d.mq,2),HU=list(d.hu,2),BL=list(d.bl,2),GB=list(d.gb,5),GM=list(d.gm,3);
+    if(!P.length)throw new Error("ingen spillere");P.forEach(function(q){if(typeof q[2]!=="string")throw new Error("spiller")});
+    const rot=h>1.6*w;                        // en smal, høy rute legges liggende
+    const R=Math.max(0.55,0.03*Math.max(w,h));
+    // Utstrekningen: ruta og alt som står på eller ved den, i skjermkoordinater (y nedover); dreid et kvarttrinn hvis ruta legges liggende
+    let x0=-w/2,x1=w/2,y0=-h/2,y1=h/2;
+    function grow(x,y,r){const a=rot?-(-y):x,b=rot?x:-y;x0=Math.min(x0,a-r);x1=Math.max(x1,a+r);y0=Math.min(y0,b-r);y1=Math.max(y1,b+r)}
+    if(rot){x0=-h/2;x1=h/2;y0=-w/2;y1=w/2}
+    P.forEach(function(q){grow(q[0],q[1],R*1.3)});[C,PO,MQ,HU,BL].forEach(function(a){a.forEach(function(q){grow(q[0],q[1],R)})});
+    GB.forEach(function(q){grow(q[0],q[1],2.2)});GM.forEach(function(q){grow(q[0],q[1],1.2)});
+    const m=Math.max(1.2,0.045*Math.max(x1-x0,y1-y0));
+    x0-=m;y0-=m;x1+=m;y1+=m;
+    const svg=document.createElementNS(NS,"svg");
+    svg.setAttribute("viewBox",x0.toFixed(2)+" "+y0.toFixed(2)+" "+(x1-x0).toFixed(2)+" "+(y1-y0).toFixed(2));
+    svg.setAttribute("role","img");svg.setAttribute("aria-label",name);
+    const g=document.createElementNS(NS,"g");if(rot)g.setAttribute("transform","rotate(90)");svg.appendChild(g);
+    function el(tag,at,parent){const e=document.createElementNS(NS,tag);for(const k in at)e.setAttribute(k,String(at[k]));(parent||g).appendChild(e);return e}
+    const line={fill:"none",stroke:"#fff","stroke-opacity":0.92,"stroke-width":2,"vector-effect":"non-scaling-stroke","stroke-linejoin":"round"};
+    // Ruta: rektangel, diamant, sirkel eller sekskant
+    const base=Object.assign({},line,{fill:"#fff","fill-opacity":0.08});
+    if(d.s==="c")el("ellipse",Object.assign({cx:0,cy:0,rx:w/2,ry:h/2},base));
+    else if(d.s==="d")el("polygon",Object.assign({points:[0,-h/2,w/2,0,0,h/2,-w/2,0].join(" ")},base));
+    else if(d.s==="h"){const dx=w/2*Math.sqrt(3)/2;el("polygon",Object.assign({points:[0,-h/2,dx,-h/4,dx,h/4,0,h/2,-dx,h/4,-dx,-h/4].join(" ")},base))}
+    else el("rect",Object.assign({x:-w/2,y:-h/2,width:w,height:h},base));
+    // Soner
+    const zone={fill:"#ffeb4f","fill-opacity":0.1,stroke:"#ffeb4f","stroke-opacity":0.75,"stroke-width":1.6,"stroke-dasharray":"6 4","vector-effect":"non-scaling-stroke"};
+    Z.forEach(function(z){if(Math.abs(z[0]+w/2)<0.3&&Math.abs(z[1]-h/2)<0.3&&Math.abs(z[2]-w)<0.3&&Math.abs(z[3]-h)<0.3)return;          // en sone som er hele ruta tegnes ikke to ganger
+      if(z[4]===1)el("ellipse",Object.assign({cx:z[0]+z[2]/2,cy:-z[1]+z[3]/2,rx:z[2]/2,ry:z[3]/2},zone));else el("rect",Object.assign({x:z[0],y:-z[1],width:z[2],height:z[3]},zone))});
+    // Mål: en firkant ut fra mållinja, dreid som i appen (rotasjon med klokka, «opp» er ut av banen)
+    function goal(q,gw,gd){const e=el("g",{transform:"translate("+q[0]+","+(-q[1])+") rotate("+q[2]+")"});el("rect",{x:-gw/2,y:-gd,width:gw,height:gd,fill:"#fff","fill-opacity":0.3,stroke:"#fff","stroke-width":1.8,"vector-effect":"non-scaling-stroke"},e)}
+    GB.forEach(function(q){goal(q,N(q[3]),N(q[4]))});GM.forEach(function(q){goal(q,2,0.8)});
+    // Utstyr
+    HU.forEach(function(q){el("line",{x1:q[0]-R*0.6,x2:q[0]+R*0.6,y1:-q[1],y2:-q[1],stroke:"#ff9f1a","stroke-width":3,"stroke-linecap":"round","vector-effect":"non-scaling-stroke"})});
+    PO.forEach(function(q){el("rect",{x:q[0]-R*0.2,y:-q[1]-R*0.6,width:R*0.4,height:R*1.2,rx:R*0.2,fill:"#ffeb4f",stroke:"#262626","stroke-width":0.8,"vector-effect":"non-scaling-stroke"})});
+    MQ.forEach(function(q){el("circle",{cx:q[0],cy:-q[1],r:R*0.55,fill:"#404040",stroke:"#fff","stroke-opacity":0.6,"stroke-width":1,"vector-effect":"non-scaling-stroke"})});
+    C.forEach(function(q){const c=R*0.55;el("polygon",{points:[q[0],-q[1]-c,q[0]+c*0.85,-q[1]+c*0.6,q[0]-c*0.85,-q[1]+c*0.6].join(" "),fill:"#ff9f1a"})});
+    BL.forEach(function(q){el("circle",{cx:q[0],cy:-q[1],r:R*0.38,fill:"#fff",stroke:"#262626","stroke-width":0.8,"vector-effect":"non-scaling-stroke"})});
+    // Spillerne: blått, rødt og oransje lag, grønn nøytral, gul keeper (med lagets farge som ring), dukke
+    const col={b:"#1d6fd6",r:"#d63b3b",o:"#e08a2e",g:"#2fa35a",y:"#e6c02e",m:"#404040"};
+    P.forEach(function(q){
+      const c=String(q[2]),x=q[0],y=-q[1];
+      if(c==="m"){el("circle",{cx:x,cy:y,r:R*0.8,fill:col.m,stroke:"#fff","stroke-opacity":0.6,"stroke-width":1,"vector-effect":"non-scaling-stroke"});return}
+      if(c.length===2&&c[0]==="y"&&has(col,c[1])){el("circle",{cx:x,cy:y,r:R,fill:col[c[1]],stroke:"#fff","stroke-width":1.5,"vector-effect":"non-scaling-stroke"});el("circle",{cx:x,cy:y,r:R*0.62,fill:col.y});return}
+      if(!has(col,c))throw new Error("farge");
+      el("circle",{cx:x,cy:y,r:R,fill:col[c],stroke:"#fff","stroke-width":1.5,"vector-effect":"non-scaling-stroke"});
+    });
+    // Ballen ligger ved den som har den
+    B.forEach(function(q){el("circle",{cx:q[0]+R*0.85,cy:-q[1]-R*0.85,r:R*0.46,fill:"#fff",stroke:"#262626","stroke-width":1,"vector-effect":"non-scaling-stroke"})});
+    pit.textContent="";pit.className=d.f===1?"pit fut":"pit";pit.appendChild(svg);
+    setText("drillcap",t({nb:"Startoppstillingen. I appen ser du øvelsen spilt av steg for steg.",en:"The starting setup. In the app you see the exercise played out step by step.",pt:"A posição inicial. No app, você vê o exercício passo a passo.",it:"La disposizione iniziale. Nell'app vedi l'esercizio svolgersi passo dopo passo.",es:"La disposición inicial. En la app ves el ejercicio paso a paso.",fr:"La disposition de départ. Dans l'app, tu vois l'exercice se dérouler pas à pas.",sv:"Startuppställningen. I appen ser du övningen spelas upp steg för steg.",da:"Startopstillingen. I appen ser du øvelsen spilles af trin for trin.",de:"Die Startaufstellung. In der App siehst du die Übung Schritt für Schritt.",fi:"Aloitusasettelu. Sovelluksessa näet harjoitteen vaihe vaiheelta.",ja:"開始時の配置です。アプリでは、練習メニューをステップごとに再生して見られます。"}));
+    box.hidden=false;
+  }catch(e){box.hidden=true;pit.textContent=""}
+}
+if(/^f[0-9a-f]{10}$/.test(id)&&window.fetch)showName(id);
 // Språkvalg i bunnlinja: det andre språket. Hashen følger med (en delt økt eller øvelse står der).
 (function(){const w=document.getElementById("langswitch");if(w){const names={nb:["Norsk","nb"],en:["English","en"],pt:["Português","pt-BR"],it:["Italiano","it"],es:["Español","es"],fr:["Français","fr"],sv:["Svenska","sv"],da:["Dansk","da"],de:["Deutsch","de"],fi:["Suomi","fi"],ja:["日本語","ja"]};const cur=LANG;w.textContent="";["nb","en","pt","it","es","fr","sv","da","de","fi","ja"].filter(function(x){return x!==cur}).forEach(function(x,i){if(i)w.appendChild(document.createTextNode(" · "));const a=document.createElement("a");a.textContent=names[x][0];a.lang=names[x][1];a.href=location.pathname+"?lang="+x+location.hash;w.appendChild(a)})}})();
 </script></body></html>
