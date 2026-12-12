@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "sample": false,
- "updated": "2026-12-07",
- "data_through": "2026-12-06",
+ "updated": "2026-12-12",
+ "data_through": "2026-12-11",
  "channels": {
   "instagram": {
-   "followers": 326,
+   "followers": 327,
    "followers_weekly": [
     {
      "week_start": "2026-10-19",
@@ -37,12 +37,12 @@
     },
     {
      "week_start": "2026-12-07",
-     "followers": 326
+     "followers": 327
     }
    ],
-   "views_total": 60478,
-   "likes_total": 762,
-   "posts_published": 115,
+   "views_total": 61231,
+   "likes_total": 769,
+   "posts_published": 124,
    "weekly": [
     {
      "week_start": "2026-10-26",
@@ -76,14 +76,14 @@
     },
     {
      "week_start": "2026-12-07",
-     "views": 2486,
-     "likes": 34,
+     "views": 3239,
+     "likes": 41,
      "partial": true
     }
    ]
   },
   "facebook": {
-   "followers": 28,
+   "followers": 29,
    "followers_weekly": [
     {
      "week_start": "2026-10-19",
@@ -115,12 +115,12 @@
     },
     {
      "week_start": "2026-12-07",
-     "followers": 28
+     "followers": 29
     }
    ],
-   "views_total": 33371,
-   "likes_total": 80,
-   "posts_published": 130,
+   "views_total": 34686,
+   "likes_total": 88,
+   "posts_published": 136,
    "weekly": [
     {
      "week_start": "2026-10-26",
@@ -154,16 +154,16 @@
     },
     {
      "week_start": "2026-12-07",
-     "views": 2180,
-     "likes": 6,
+     "views": 3495,
+     "likes": 14,
      "partial": true
     }
    ]
   },
   "app_store": {
    "downloads_total": 275,
-   "last_7d": 5,
-   "last_30d": 27,
+   "last_7d": 2,
+   "last_30d": 21,
    "weekly": [
     {
      "week_start": "2026-10-05",
@@ -200,11 +200,16 @@
     {
      "week_start": "2026-11-30",
      "downloads": 5
+    },
+    {
+     "week_start": "2026-12-07",
+     "downloads": 0,
+     "partial": true
     }
    ]
   },
   "google_play": {
-   "downloads_total": 44,
+   "downloads_total": 45,
    "last_7d": 3,
    "last_30d": 25,
    "weekly": [
@@ -234,7 +239,11 @@
     },
     {
      "week_start": "2026-11-30",
-     "downloads": 2,
+     "downloads": 3
+    },
+    {
+     "week_start": "2026-12-07",
+     "downloads": 0,
      "partial": true
     }
    ],
@@ -249,7 +258,7 @@
    "hook": "Up. Back. Through.",
    "url": "https://www.instagram.com/reel/DfAp41ugm8M/",
    "date": "2026-10-27",
-   "views": 2946,
+   "views": 2959,
    "likes": 30
   },
   {
@@ -276,7 +285,7 @@
    "hook": "The third man runs before the ball arrives. ⚽",
    "url": "https://www.instagram.com/reel/DfsDYDiAQ2d/",
    "date": "2026-11-13",
-   "views": 1811,
+   "views": 1815,
    "likes": 27
   },
   {
@@ -285,7 +294,7 @@
    "hook": "Unpopular opinion: crossing is the laziest way to attack. 🐺",
    "url": "https://www.instagram.com/reel/DfJXqz0N4vZ/",
    "date": "2026-10-31",
-   "views": 1507,
+   "views": 1508,
    "likes": 20
   },
   {
@@ -294,7 +303,7 @@
    "hook": "7v4. Two touches. Seven passes before you’re allowed to…",
    "url": "https://www.instagram.com/reel/DerfRdci7O4/",
    "date": "2026-10-19",
-   "views": 1500,
+   "views": 1501,
    "likes": 27
   },
   {
@@ -303,7 +312,7 @@
    "hook": "The third man is the one nobody is watching.",
    "url": "https://www.instagram.com/reel/DfeMrH9AZw8/",
    "date": "2026-11-08",
-   "views": 1461,
+   "views": 1463,
    "likes": 9
   },
   {
@@ -321,7 +330,7 @@
    "hook": "Apoyo. Descarga. Tercer hombre. 🐺",
    "url": "https://www.instagram.com/reel/DfQXpRyA7c_/",
    "date": "2026-11-02",
-   "views": 1444,
+   "views": 1452,
    "likes": 25
   },
   {
@@ -335,6 +344,30 @@
   }
  ],
  "bubbles": [
+  {
+   "h": "あえて言う。3人目が走らないパス回しは、ただの時間つぶしだ。",
+   "u": "https://www.instagram.com/reel/Dg2D_iugA5D/"
+  },
+  {
+   "h": "Hot take: pressing without a trigger is just running.",
+   "u": "https://www.instagram.com/reel/Dg1_bP-gRwH/"
+  },
+  {
+   "h": "Hot take: dropping off after you lose it is hiding.",
+   "u": "https://www.instagram.com/reel/Dg0I54XAR7-/"
+  },
+  {
+   "h": "Three passes beat four defenders.",
+   "u": "https://www.instagram.com/reel/DgzHCr0AXlq/"
+  },
+  {
+   "h": "It’s not just a rondo. It’s your midfield.",
+   "u": "https://www.instagram.com/reel/DgxbS2ah7ZF/"
+  },
+  {
+   "h": "The best pass starts before the ball arrives.",
+   "u": "https://www.instagram.com/reel/Dgwd06-AlE_/"
+  },
   {
    "h": "Don’t watch the ball. Watch the defender.",
    "u": "https://www.instagram.com/reel/DgmeSUHO5rl/"
@@ -350,30 +383,6 @@
   {
    "h": "This is not a drill. It’s your third man.",
    "u": "https://www.instagram.com/reel/Dgj1gJAI0i1/"
-  },
-  {
-   "h": "This is not a drill. It’s your press trigger.",
-   "u": "https://www.instagram.com/reel/DgjhLbVIIwi/"
-  },
-  {
-   "h": "Looks like a drill. Plays like your match.",
-   "u": "https://www.instagram.com/reel/Dgg6hl7olXg/"
-  },
-  {
-   "h": "This is not a drill. It’s your counter-press.",
-   "u": "https://www.instagram.com/reel/Dgg5K9zIrqk/"
-  },
-  {
-   "h": "This is not a drill. It’s your build-up.",
-   "u": "https://www.instagram.com/reel/DgeVVUbIYcS/"
-  },
-  {
-   "h": "This is not a drill. It’s your mid block.",
-   "u": "https://www.instagram.com/reel/Dgdc7Bruo70/"
-  },
-  {
-   "h": "Standing still gets you marked.",
-   "u": "https://www.instagram.com/reel/DgVF0vfgB3O/"
   }
  ],
  "countries": {
@@ -417,6 +426,10 @@
    },
    {
     "code": "DK",
+    "downloads": 1
+   },
+   {
+    "code": "FR",
     "downloads": 1
    },
    {
@@ -522,6 +535,10 @@
      "downloads": 1
     },
     {
+     "code": "FR",
+     "downloads": 1
+    },
+    {
      "code": "GB",
      "downloads": 1
     },
@@ -560,6 +577,6 @@
  ],
  "app": {
   "latest_version": "1.30",
-  "exercises": 256
+  "exercises": 247
  }
 }
