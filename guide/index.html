@@ -27,7 +27,7 @@
 <script src="/hjem.js" defer></script>
 <style>
 html:not(.js) .L+.L{margin-top:48px;padding-top:32px;border-top:1px solid var(--rule)}
-html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) #en{display:none}
+html[data-lang]:not([data-lang="nb"]) #nb,html[data-lang]:not([data-lang="en"]) #en,html[data-lang]:not([data-lang="sv"]) #sv,html[data-lang]:not([data-lang="da"]) #da,html[data-lang]:not([data-lang="de"]) #de,html[data-lang]:not([data-lang="fi"]) #fi,html[data-lang]:not([data-lang="ja"]) #ja{display:none}
 main{max-width:760px}
 .L>h1{margin-top:12px}
 .L>.lead{margin:0 0 8px;max-width:36em}
@@ -70,15 +70,15 @@ footer{margin-top:24px}
 @media (max-width:600px){.toc ol{columns:1}section.g h2{font-size:21px}}
 </style>
 <script>
-// Språk: det samme som på de andre sidene (pickLang, lik på alle sider). Denne sida har tekst på nb og en; et annet språk viser engelsk.
+// Språk: det samme som på de andre sidene (pickLang, lik på alle sider). Denne sida har tekst på nb og en og sv og da og de og fi og ja; et annet språk viser engelsk.
 // #nb / #en (?lang=nb / ?lang=en) velger selv; #nb-finn osv. hopper til et avsnitt. Uten JavaScript står alle språkene under hverandre.
 (function(){
-  var d=document.documentElement,HAVE=["nb", "en"],TITLES={"nb": "Slik bruker du appen · Pitch Instincts", "en": "How to use the app · Pitch Instincts"};
+  var d=document.documentElement,HAVE=["nb", "en", "sv", "da", "de", "fi", "ja"],TITLES={"nb": "Slik bruker du appen · Pitch Instincts", "en": "How to use the app · Pitch Instincts", "sv": "Så använder du appen · Pitch Instincts", "da": "Sådan bruger du appen · Pitch Instincts", "de": "So benutzt du die App · Pitch Instincts", "fi": "Näin käytät sovellusta · Pitch Instincts", "ja": "アプリの使い方 · Pitch Instincts"};
   /*pickLang*/
   function pickLang(langs,search,hash){
-    var o=/^#(nb|en|pt|it|es|fr)(?:-[a-z]+)?$/.exec(hash||"")||/[?&]lang=(nb|en|pt|it|es|fr)(?![a-z])/.exec(search||"");
+    var o=/^#(nb|en|pt|it|es|fr|sv|da|de|fi|ja)(?:-[a-z]+)?$/.exec(hash||"")||/[?&]lang=(nb|en|pt|it|es|fr|sv|da|de|fi|ja)(?![a-z])/.exec(search||"");
     if(o)return o[1];
-    var known=false,port=false,ital=false,span=false,fren=false;
+    var known=false,port=false,ital=false,span=false,fren=false,nw="";
     for(var i=0;langs&&i<langs.length;i++){
       var m=/^([a-z]{2,3})(?:-[a-z]{4})?(?:-([a-z]{2}|\d{3}))?(?![a-z0-9])/i.exec(langs[i]||"");
       if(!m)continue;
@@ -88,8 +88,9 @@ footer{margin-top:24px}
       if(/^it$/i.test(m[1]))ital=true;
       if(/^es$/i.test(m[1]))span=true;
       if(/^fr$/i.test(m[1]))fren=true;
+      if(!nw&&/^(sv|da|de|fi|ja)$/i.test(m[1]))nw=m[1].toLowerCase();
     }
-    return port?"pt":ital?"it":span?"es":fren?"fr":known?"en":"nb";
+    return port?"pt":ital?"it":span?"es":fren?"fr":nw?nw:known?"en":"nb";
   }
   /*end*/
   function lang(){
@@ -122,7 +123,7 @@ footer{margin-top:24px}
 </head>
 <body><main>
 <div class="L" id="nb" lang="nb">
-<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Språk"><div class="seg"><span class="on" aria-current="true" lang="nb"><span>NO</span></span><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a></div><details class="langmenu"><summary aria-label="Språk: Norsk"><span class="cur"><span>NO</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><span class="on" aria-current="true" lang="nb">Norsk</span><a data-l="en" lang="en" href="#en">English</a></p></div></details></nav></div>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Språk"><div class="seg"><span class="on" aria-current="true" lang="nb"><span>NO</span></span><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="sv" lang="sv" aria-label="Svenska" href="#sv"><span>SV</span></a><a data-l="da" lang="da" aria-label="Dansk" href="#da"><span>DA</span></a><a data-l="de" lang="de" aria-label="Deutsch" href="#de"><span>DE</span></a><a data-l="fi" lang="fi" aria-label="Suomi" href="#fi"><span>FI</span></a><a data-l="ja" lang="ja" aria-label="日本語" href="#ja"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Språk: Norsk"><span class="cur"><span>NO</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><span class="on" aria-current="true" lang="nb">Norsk</span><a data-l="en" lang="en" href="#en">English</a><a data-l="sv" lang="sv" href="#sv">Svenska</a><a data-l="da" lang="da" href="#da">Dansk</a><a data-l="de" lang="de" href="#de">Deutsch</a><a data-l="fi" lang="fi" href="#fi">Suomi</a><a data-l="ja" lang="ja" href="#ja">日本語</a></p></div></details></nav></div>
 <h1>Slik bruker du appen</h1>
 <p class="lead">En kort veiledning for deg som er trener. Hver funksjon har en forklaring, noen trinn, et eksempel og et bilde. Gjelder versjon 1.28.</p>
 <p class="note">Bildene er fra iPhone. Appen finnes også til Android.</p>
@@ -236,7 +237,7 @@ footer{margin-top:24px}
 <div class="figs p"><figure><img src="/guide/img/send-nb.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Send til Pitch Instincts: to avkrysninger, valgfritt navn og e-post"></figure></div>
 </section>
 <section class="g card" id="nb-sprak"><h2><span class="n">15.</span>Språk</h2>
-<p>Appen følger språket på telefonen. Den finnes på norsk, engelsk, portugisisk (Brasil), italiensk, spansk, fransk og nordsamisk. Du kan også velge selv.</p>
+<p>Appen følger språket på telefonen. Den finnes på norsk, engelsk, portugisisk (Brasil), italiensk, spansk, fransk, svensk, dansk, tysk, finsk, japansk og nordsamisk. Du kan også velge selv.</p>
 <h3>Slik gjør du</h3><ol><li>Trykk <span class="ui">⋯</span> øverst til høyre i Øvelser. Det åpner <span class="ui">Mer</span>.</li><li>Trykk <span class="ui">Språk</span> og velg språket.</li><li>Lukk appen helt og åpne den på nytt, så er språket byttet.</li><li>I <span class="ui">Mer</span> finner du også <span class="ui">Lagfarger</span>, <span class="ui">Les prinsippene</span>, <span class="ui">Send tilbakemelding</span> og <span class="ui">Foreslå en øvelse</span>.</li></ol>
 <div class="ex"><b>Eksempel</b><p>Du coacher et lag med spillere som snakker engelsk. Velg <span class="ui">English</span> under <span class="ui">Språk</span>, og alle tekster, coaching-punkter og knapper står på engelsk.</p></div>
 <div class="figs p"><figure><img src="/guide/img/more-nb.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Mer: språk, lagfarger, prinsippene og tilbakemelding"></figure></div>
@@ -251,7 +252,7 @@ footer{margin-top:24px}
 </div>
 
 <div class="L" id="en" lang="en">
-<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Language"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><span class="on" aria-current="true" lang="en"><span>EN</span></span></div><details class="langmenu"><summary aria-label="Language: English"><span class="cur"><span>EN</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><span class="on" aria-current="true" lang="en">English</span></p></div></details></nav></div>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Language"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><span class="on" aria-current="true" lang="en"><span>EN</span></span><a data-l="sv" lang="sv" aria-label="Svenska" href="#sv"><span>SV</span></a><a data-l="da" lang="da" aria-label="Dansk" href="#da"><span>DA</span></a><a data-l="de" lang="de" aria-label="Deutsch" href="#de"><span>DE</span></a><a data-l="fi" lang="fi" aria-label="Suomi" href="#fi"><span>FI</span></a><a data-l="ja" lang="ja" aria-label="日本語" href="#ja"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Language: English"><span class="cur"><span>EN</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><span class="on" aria-current="true" lang="en">English</span><a data-l="sv" lang="sv" href="#sv">Svenska</a><a data-l="da" lang="da" href="#da">Dansk</a><a data-l="de" lang="de" href="#de">Deutsch</a><a data-l="fi" lang="fi" href="#fi">Suomi</a><a data-l="ja" lang="ja" href="#ja">日本語</a></p></div></details></nav></div>
 <h1>How to use the app</h1>
 <p class="lead">A short guide for coaches. Every feature has an explanation, a few steps, an example and a picture. For version 1.28.</p>
 <p class="note">The pictures are from iPhone. The app is also available for Android.</p>
@@ -365,7 +366,7 @@ footer{margin-top:24px}
 <div class="figs p"><figure><img src="/guide/img/send-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Send to Pitch Instincts: two tick boxes, optional name and email"></figure></div>
 </section>
 <section class="g card" id="en-sprak"><h2><span class="n">15.</span>Language</h2>
-<p>The app follows the language of the phone. It comes in Norwegian, English, Portuguese (Brazil), Italian, Spanish, French and Northern Sami. You can also choose yourself.</p>
+<p>The app follows the language of the phone. It comes in Norwegian, English, Portuguese (Brazil), Italian, Spanish, French, Swedish, Danish, German, Finnish, Japanese and Northern Sami. You can also choose yourself.</p>
 <h3>How to</h3><ol><li>Tap <span class="ui">⋯</span> at the top right of Exercises. It opens <span class="ui">More</span>.</li><li>Tap <span class="ui">Language</span> and pick the language.</li><li>Close the app completely and open it again, and the language has changed.</li><li>In <span class="ui">More</span> you also find <span class="ui">Team colours</span>, <span class="ui">Read the principles</span>, <span class="ui">Send feedback</span> and <span class="ui">Suggest an exercise</span>.</li></ol>
 <div class="ex"><b>Example</b><p>You coach a team whose players speak English. Pick <span class="ui">English</span> under <span class="ui">Language</span>, and all texts, coaching points and buttons are in English.</p></div>
 <div class="figs p"><figure><img src="/guide/img/more-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="More: language, team colours, the principles and feedback"></figure></div>
@@ -377,5 +378,650 @@ footer{margin-top:24px}
 </section>
 <div class="card pad"><h2>Need help?</h2><p>If you cannot find the answer here, there is more on the support page. You can also write to us from there.</p><a class="btn" href="/support/#en">Go to support</a></div>
 <footer><a href="/">Pitch Instincts</a> · <a href="/support/">Support</a> · <a href="/privacy/">Privacy</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
+</div>
+
+<div class="L" id="sv" lang="sv">
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Språk"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><span class="on" aria-current="true" lang="sv"><span>SV</span></span><a data-l="da" lang="da" aria-label="Dansk" href="#da"><span>DA</span></a><a data-l="de" lang="de" aria-label="Deutsch" href="#de"><span>DE</span></a><a data-l="fi" lang="fi" aria-label="Suomi" href="#fi"><span>FI</span></a><a data-l="ja" lang="ja" aria-label="日本語" href="#ja"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Språk: Svenska"><span class="cur"><span>SV</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><span class="on" aria-current="true" lang="sv">Svenska</span><a data-l="da" lang="da" href="#da">Dansk</a><a data-l="de" lang="de" href="#de">Deutsch</a><a data-l="fi" lang="fi" href="#fi">Suomi</a><a data-l="ja" lang="ja" href="#ja">日本語</a></p></div></details></nav></div>
+<h1>Så använder du appen</h1>
+<p class="lead">En kort guide för dig som är tränare. Varje funktion har en förklaring, några steg, ett exempel och en bild. Gäller version 1.28.</p>
+<p class="note">Bilderna är från iPhone och visar appen på engelska. Appen finns också för Android.</p>
+<nav class="toc card" aria-label="Innehåll"><h2>Innehåll</h2><ol>
+<li><a href="#sv-start">Kom igång</a></li>
+<li><a href="#sv-finn">Hitta övningar som passar</a></li>
+<li><a href="#sv-se">Titta på en övning</a></li>
+<li><a href="#sv-spiller">Se vad en spelare ser</a></li>
+<li><a href="#sv-knapper">Tränaren och de andra knapparna</a></li>
+<li><a href="#sv-hvaom">Vad händer om? Flytta en spelare</a></li>
+<li><a href="#sv-tredd">Titta på övningen i 3D</a></li>
+<li><a href="#sv-undervis">Undervisa: flytta spelare och bollen</a></li>
+<li><a href="#sv-okt">Färdigt träningspass</a></li>
+<li><a href="#sv-utkast">Utkast och sparade träningspass</a></li>
+<li><a href="#sv-tavle">Gör din egen tavla</a></li>
+<li><a href="#sv-delt">Dela en tavla</a></li>
+<li><a href="#sv-motta">Få en tavla från en annan tränare</a></li>
+<li><a href="#sv-send">Skicka en tavla till Pitch Instincts</a></li>
+<li><a href="#sv-sprak">Språk</a></li>
+<li><a href="#sv-tips">Tips för planen</a></li>
+</ol></nav>
+<section class="g card" id="sv-start"><h2><span class="n">1.</span>Kom igång</h2>
+<p>Appen har fem flikar längst ned. <b>Övningar</b> är där du hittar och tittar på övningar. <b>Färdigt träningspass</b> sätter ihop ett träningspass åt dig. <b>Utkast</b> är passet du bygger just nu, och <b>Sparade träningspass</b> är de du har sparat. <b>Tavla</b> är där du gör egna tavlor.</p>
+<h3>Så gör du</h3><ol><li>Första gången du öppnar appen får du en rundtur på en minut.</li><li>Vill du se den igen trycker du på <span class="ui">⋯</span> uppe till höger i Övningar och sedan på <span class="ui">Visa rundturen</span>.</li><li>Allt finns i appen. Du behöver inget konto, och den fungerar utan internet.</li></ol>
+<div class="ex"><b>Exempel</b><p>Du står på planen en timme före träningen. Öppna <span class="ui">Övningar</span>, hitta en övning och tryck på <span class="ui">Lägg till</span>. Den ligger nu i <span class="ui">Utkast</span>, redo att sparas.</p></div>
+<div class="figs p"><figure><img src="/guide/img/tour-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Rundturen i appen: en pratbubbla med ”Flikarna längst ned” och de fem flikarna"></figure></div>
+</section>
+<section class="g card" id="sv-finn"><h2><span class="n">2.</span>Hitta övningar som passar</h2>
+<p>Listan visar bara det som passar dig. Välj tema högst upp och öppna <span class="ui">Filter</span> för att snäva in.</p>
+<h3>Så gör du</h3><ol><li>Välj ett tema: <span class="ui">Anfall</span>, <span class="ui">Försvar</span>, <span class="ui">Omställning</span> eller <span class="ui">Individuellt</span>.</li><li>Tryck på <span class="ui">Filter</span>. Välj en princip, hur många <span class="ui">Spelare</span> du har och hur stor <span class="ui">Plan</span> du har.</li><li><span class="ui">Rekommenderad ålder</span> är ett förslag, inte en gräns. En tränare kan gott använda en övning för äldre spelare.</li><li>Under <span class="ui">Visa</span> kan du till exempel välja bara övningar med spel och motspel. Skriv i sökfältet för att söka bland namn och upplägg.</li><li>Tryck på <span class="ui">Bara favoriter</span> för att se bara de du har satt stjärna på.</li></ol>
+<div class="ex"><b>Exempel</b><p>Du har 8 spelare i en grupp på 12–13 år och vill öva försvarsspel. Välj <span class="ui">Försvar</span>, sätt <span class="ui">Spelare</span> till 8 och <span class="ui">Rekommenderad ålder</span> till 12–13 år. Då står det ”7 av 168 övningar”, och du går igenom de sju.</p></div>
+<div class="figs p"><figure><img src="/guide/img/filter-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Filtren i Övningar: tema, princip, spelare, plan och rekommenderad ålder"></figure></div>
+</section>
+<section class="g card" id="sv-se"><h2><span class="n">3.</span>Titta på en övning</h2>
+<p>Tryck på en övning. Under ritningen spelar du upp, pausar och går steg för steg. Längre ned står upplägget, coachingpunkterna och principerna som övningen tränar.</p>
+<h3>Så gör du</h3><ol><li>Tryck på play för att titta på övningen. <span class="ui">1×</span> ändrar farten.</li><li>Tryck på pilarna bredvid siffran för att gå ett steg i taget, eller dra i linjen för att spola.</li><li>Svep åt vänster eller höger för att gå till nästa övning i listan.</li><li>Tryck på stjärnan högst upp för att göra den till favorit. <span class="ui">Lägg till</span> lägger den i ditt träningspass.</li><li>Under <span class="ui">Dela övningen</span> skickar du en länk. Den som får den öppnar övningen i sin app.</li></ol>
+<div class="ex"><b>Exempel</b><p>I ”5v2 rondo – skydda konen” spelar blå runt en ring, och de två röda ska hålla linjen mellan bollen och konen stängd. Läs coachingpunkter som ”Stå på linjen” och ”Titta innan bollen kommer”, och spela upp en gång till medan du letar efter just dem.</p></div>
+<div class="figs p"><figure><img src="/guide/img/exercise-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="En övning öppnad: ritning, text och uppspelning"></figure><figure><img src="/guide/img/points-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Coachingpunkter och principerna som övningen tränar"></figure></div>
+<div class="vid"><h3>Se en övning med passningsräknare</h3><video controls playsinline preload="none" poster="video/se-en-ovelse.jpg" src="video/se-en-ovelse.mp4" width="720" height="1600" aria-label="Se en övning med passningsräknare"></video><p class="soon">Videon kommer snart.</p><p class="vdesc">Video, 34 sekunder, utan ljud, text på norska: en övning öppnas och spelas upp. Räknaren i hörnet av planen räknar passningarna till tre och blir gul. Till sist visas coachingpunkterna.</p></div>
+</section>
+<section class="g card" id="sv-spiller"><h2><span class="n">4.</span>Se vad en spelare ser</h2>
+<p>Lägg telefonen på sidan, så fyller övningen skärmen. Tryck på en spelare. Du ser vart kroppen pekar, vad han ser och vilket löp som passar.</p>
+<h3>Så gör du</h3><ol><li>Lägg telefonen på sidan.</li><li>Tryck på en spelare. Synfältet visas som en kil, och en text förklarar vad han bör titta efter.</li><li>Till höger slår du på och av visningarna: <span class="ui">Blick och kropp</span>, <span class="ui">Rörelse</span>, <span class="ui">Avstånd till motståndare</span> och <span class="ui">Avstånd till bollen</span>.</li><li>Tryck på <span class="ui">Förklaring</span> om du undrar vad en färg eller en linje betyder.</li></ol>
+<div class="ex"><b>Exempel</b><p>I rondon trycker du på blå 2. Synfältet visar hur mycket av rutan han ser nu, och texten säger vilket håll han bör vända sig åt för att se mer innan bollen kommer.</p></div>
+<div class="figs l"><figure><img src="/guide/img/player-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="En spelare är vald: synfältet och texten om vad han ser"></figure></div>
+</section>
+<section class="g card" id="sv-knapper"><h2><span class="n">5.</span>Tränaren och de andra knapparna</h2>
+<p>Knapparna till höger visar mer av det som händer. Du väljer själv vilka som ska finnas där: tryck på kugghjulet (<span class="ui">Inställningar</span>) och välj knappar.</p>
+<h3>Så gör du</h3><ol><li><span class="ui">Tränare</span>: övningen stannar strax innan något lyckas, och ett kort säger vad du ska titta efter. Medan den går säger tränaren till när spelarna gör något rätt.</li><li><span class="ui">Boll vunnen</span>: en ring visar vem som vinner bollen när ett lag förlorar den.</li><li><span class="ui">Passningsskuggor</span>: en mörk kil bakom pressaren visar vem som inte går att nå med en passning just nu.</li><li><span class="ui">Numerärt överläge</span> och <span class="ui">Runt bollen</span> visar hur många varje lag har runt bollen, i övningar som liknar match.</li><li>I kugghjulet kan du också slå på och av ljud och vibration.</li></ol>
+<div class="ex"><b>Exempel</b><p>Slå på <span class="ui">Tränare</span> och tryck på play. Övningen stannar precis innan blå 3 slår passningen, och kortet frågar: är linjen fri? Tryck på play igen och se vad som händer.</p></div>
+<div class="figs l"><figure><img src="/guide/img/coach-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Tränar-knappen är på: ett meddelande bekräftar att bollen kom till en spelare som var spelbar"></figure></div>
+</section>
+<section class="g card" id="sv-hvaom"><h2><span class="n">6.</span>Vad händer om? Flytta en spelare</h2>
+<p>Övningen kan frysas medan du flyttar en spelare och ser vad som förändras. Då förstår du yta och tid bättre.</p>
+<h3>Så gör du</h3><ol><li>Lägg telefonen på sidan och tryck på en spelare.</li><li>Dra spelaren till en annan plats.</li><li>Panelen säger hur långt du flyttade honom, hur nära närmaste motspelare står nu och hur mycket han ser.</li><li>Tryck på <span class="ui">Sätt tillbaka</span> för att sätta tillbaka alla.</li></ol>
+<div class="ex"><b>Exempel</b><p>Dra blå 2 in mot mitten. Panelen visar att närmaste motspelare går från 11 m till 5,3 m, och att han bara ser 51 % av rutan mot 88 % förut. Där är det inte smart att stå.</p></div>
+<div class="figs l"><figure><img src="/guide/img/whatif-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Vad händer om?: en spelare har flyttats, och panelen visar avstånd och hur mycket han ser"></figure></div>
+</section>
+<section class="g card" id="sv-tredd"><h2><span class="n">7.</span>Titta på övningen i 3D</h2>
+<p>På telefoner med 3D visas planen i 3D när du lägger telefonen på sidan. Spelarna springer och tittar sig omkring som i 2D, och råden och reglerna är desamma.</p>
+<h3>Så gör du</h3><ol><li>Lägg telefonen på sidan. Planen visas i 3D av sig själv.</li><li>Tryck på <span class="ui">3D</span> uppe till vänster för att byta till 2D, och igen för att få tillbaka 3D.</li><li>Tryck på <span class="ui">Knappar</span> längst ned för att välja kamera: <span class="ui">TV</span> följer bollen, och du kan också titta från sidlinjen eller genom en spelares ögon.</li><li>Nyp för att zooma och dra för att flytta utsnittet. Dubbeltryck för att se hela planen igen.</li></ol>
+<div class="ex"><b>Exempel</b><p>Välj kameran <span class="ui">Spelare</span> och välj blå 6. Nu ser du rondon så som han ser den, och kan se om han har tid och yta innan bollen kommer.</p></div>
+<p>Är inte 3D på har telefonen ingen 3D-visning, och då använder du 2D som förut. Hållen stående är det alltid 2D.</p>
+<div class="figs l"><figure><img src="/guide/img/threed-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="En övning i 3D med TV-kamera"></figure><figure><img src="/guide/img/threedcam-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Kameraval i 3D: TV, sidlinje, spelare och zoom"></figure></div>
+</section>
+<section class="g card" id="sv-undervis"><h2><span class="n">8.</span>Undervisa: flytta spelare och bollen</h2>
+<p>Vill du visa spelarna något kan du flytta dem själv. Övningen fryser, och du flyttar spelare och boll dit du vill.</p>
+<h3>Så gör du</h3><ol><li>Lägg telefonen på sidan och tryck på hand-knappen (<span class="ui">Undervisa</span>) längst ned. Planen får en gul ram.</li><li>Dra en spelare dit du vill ha honom. Dra bollen till en annan spelare, eller låt den ligga fri.</li><li><span class="ui">Ångra</span> och <span class="ui">Gör om</span> tar dig ett steg bakåt och framåt. <span class="ui">Sätt tillbaka</span> sätter allt som i ritningen.</li><li>Tryck på <span class="ui">Klar</span> när du är klar.</li></ol>
+<div class="ex"><b>Exempel</b><p>Du vill visa vad som händer om bollen lobbas bakom försvaret: sätt bollen hos en annan spelare och tryck på en ytterspelare för att se vad han ser från den nya platsen.</p></div>
+<p>Ingenting sparas: läget försvinner när du slår av Undervisa eller byter övning.</p>
+<div class="figs l"><figure><img src="/guide/img/teach-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Undervisa är på: gul ram, Klar-knapp och ångra-knappar"></figure></div>
+</section>
+<section class="g card" id="sv-okt"><h2><span class="n">9.</span>Färdigt träningspass</h2>
+<p>Behöver du ett träningspass fort? Välj tema och tid, så sätter appen ihop ett pass som byggs upp.</p>
+<h3>Så gör du</h3><ol><li>Öppna <span class="ui">Färdigt träningspass</span>.</li><li>Välj <span class="ui">Tema</span>, hur många minuter du har, hur många <span class="ui">Spelare</span> och hur stor <span class="ui">Plan</span>.</li><li>Du får några övningar som byggs upp, och fritt spel till sist. Tryck på en övning för att se den.</li><li>Under <span class="ui">Fokus</span> finns frågor och meningar du kan använda som tränare.</li><li>Vill du ha något annat trycker du på <span class="ui">Ett annat förslag</span>. Tryck på <span class="ui">Använd som utkast</span> för att jobba vidare med passet.</li></ol>
+<div class="ex"><b>Exempel</b><p>Temat ”Spelvändning: till svag sida”, 60 minuter och 8 spelare ger 15 minuters aktivering, 25 minuters principdel och 20 minuters fritt spel 4 mot 4.</p></div>
+<div class="figs p"><figure><img src="/guide/img/ready-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Färdigt träningspass: tema, tid, spelare och ett pass som byggs upp"></figure></div>
+</section>
+<section class="g card" id="sv-utkast"><h2><span class="n">10.</span>Utkast och sparade träningspass</h2>
+<p>Det du lägger till med <span class="ui">Lägg till</span> hamnar i <span class="ui">Utkast</span>. Där sätter du ihop passet och sparar det.</p>
+<h3>Så gör du</h3><ol><li>Lägg till upp till sex övningar från Övningar.</li><li>I <span class="ui">Utkast</span> trycker du på <span class="ui">Föreslå ordning</span>: den minsta övningen först och spelet sist. Dra övningarna dit du vill ha dem.</li><li><span class="ui">Spara träningspass</span> sparar det under <span class="ui">Sparade träningspass</span>.</li><li><span class="ui">Dela med tränare (länk)</span> skickar hela passet. Mottagaren öppnar det i sin app.</li></ol>
+<div class="ex"><b>Exempel</b><p>Du har lagt in två övningar och trycker på <span class="ui">Föreslå ordning</span>. Appen sätter den minsta först. Sedan trycker du på <span class="ui">Dela med tränare (länk)</span> och skickar passet till din tränarkollega.</p></div>
+<div class="figs p"><figure><img src="/guide/img/draft-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Utkast: övningarna i ordning, föreslå ordning och dela med tränare"></figure></div>
+</section>
+<section class="g card" id="sv-tavle"><h2><span class="n">11.</span>Gör din egen tavla</h2>
+<p>I fliken <b>Tavla</b> gör du egna taktiker och övningar. Du flyttar spelare och boll, steg för steg, och spelar upp det som en animation.</p>
+<h3>Så gör du</h3><ol><li>Öppna <span class="ui">Tavla</span> och tryck på <span class="ui">Ny tavla</span>.</li><li>Välj <span class="ui">7-mannaspel</span>, <span class="ui">9-mannaspel</span> eller <span class="ui">11-mannaspel</span>, eller <span class="ui">Egen</span> om du vill välja plan, mål och antal spelare själv.</li><li>Dra en spelare eller bollen dit du vill. <span class="ui">+ Steg</span> gör nästa steg, och där flyttar du det som ska ändras. Appen ritar pilarna för löp och passningar.</li><li>Med <span class="ui">Pil</span>, <span class="ui">Ring</span> och <span class="ui">Utrustning</span> ritar du löp, pekar ut yta och sätter ut koner, mål och zoner.</li><li>Tryck på <span class="ui">Spela upp</span> för att se stegen som en animation. Allt sparas av sig självt på telefonen.</li><li>Knappen med reglage högst upp (<span class="ui">Upplägg</span>) har bland annat <span class="ui">Text och poäng</span>, <span class="ui">Lag, färger och brickor</span> och <span class="ui">Mål, räknare och klocka</span>.</li></ol>
+<div class="ex"><b>Exempel</b><p>Du vill visa överläge på kanten i en 7-mannaspel. Steg 1: startuppställningen. Steg 2: flytta upp backen och låt ytterspelaren gå in i ytan. Tryck på <span class="ui">Spela upp</span>, och skriv en kort text till steget: ”Två mot en på kanten.”</p></div>
+<p>Från en övning kan du trycka på <span class="ui">Skapa en tavla av övningen</span>. Du får en egen kopia under <span class="ui">Mina tavlor</span> som du kan ändra fritt. Övningen själv ändras inte. Har du glömt hur, tryck på frågetecknet högst upp i tavlan.</p>
+<div class="figs p"><figure><img src="/guide/img/newboard-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Ny tavla: 7-mannaspel, 9-mannaspel, 11-mannaspel eller Egen"></figure><figure><img src="/guide/img/boardedit-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="En tavla med två steg och en pil"></figure><figure><img src="/guide/img/boardmenu-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Menyn Upplägg i en tavla"></figure></div>
+<div class="vid"><h3>Se hur du bygger en övning</h3><video controls playsinline preload="none" poster="video/bygg-en-ovelse.jpg" src="video/bygg-en-ovelse.mp4" width="720" height="1600" aria-label="Se hur du bygger en övning"></video><p class="soon">Videon kommer snart.</p><p class="vdesc">Video, 57 sekunder, utan ljud, text på norska: en ny tavla med en 4 mot 2 i en fyrkant. Spelarna placeras ut, rörelsen ritas i fem steg, tavlan visas i 3D och spelas upp, och till sist delas den som en länk.</p></div>
+</section>
+<section class="g card" id="sv-delt"><h2><span class="n">12.</span>Dela en tavla</h2>
+<p>Du delar en tavla som en länk. Hela tavlan ligger i länken, så ingenting sparas hos oss, och du behöver inget konto.</p>
+<h3>Så gör du</h3><ol><li>Öppna tavlan, tryck på <span class="ui">Upplägg</span> och sedan på <span class="ui">Dela tavla …</span>. Du hittar den också på raden under <span class="ui">Mina tavlor</span>.</li><li>Vill du att mottagaren ska se ditt namn slår du på <span class="ui">Visa mitt namn</span>. Den står av varje gång.</li><li>Tryck på <span class="ui">Dela länken</span> och välj vem du vill skicka den till.</li><li>Alla som har länken kan se tavlan. Dela bara tavlor du har gjort själv, och skriv inte personuppgifter om spelarna.</li></ol>
+<div class="ex"><b>Exempel</b><p>Du har gjort en tavla för lördagens match. Tryck på <span class="ui">Dela länken</span> och skicka den i lagets meddelandegrupp. Alla som har appen trycker på länken och ser tavlan.</p></div>
+<div class="figs p"><figure><img src="/guide/img/share-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Dela tavla: Visa mitt namn, Skicka till Pitch Instincts och Dela länken"></figure></div>
+</section>
+<section class="g card" id="sv-motta"><h2><span class="n">13.</span>Få en tavla från en annan tränare</h2>
+<p>Tryck på länken. Har du appen öppnas den direkt i appen, och du ser en bild av startuppställningen.</p>
+<h3>Så gör du</h3><ol><li>Tryck på länken du fått.</li><li>Du ser <span class="ui">En ny tavla från en tränare</span>. Ingenting är sparat än.</li><li>Tryck på <span class="ui">Spara i Mina tavlor</span> för att spara den. Då är den din egen kopia, och du kan ändra den och dela den vidare.</li><li>Har du tavlan sedan tidigare kan du öppna den eller trycka på <span class="ui">Spara en kopia till</span>.</li><li>Tycker du att en tavla inte bör delas trycker du på <span class="ui">Rapportera tavlan</span>. Då öppnas supportsidan.</li></ol>
+<div class="ex"><b>Exempel</b><p>Din tränarkollega skickar en länk i ett meddelande. Du trycker på den, ser startuppställningen och trycker på <span class="ui">Spara i Mina tavlor</span>. Tavlan ligger under <span class="ui">Mina tavlor</span> med märket ”Från en annan tränare”.</p></div>
+<p>Har du inte appen öppnas en sida som visar startuppställningen och länkar till App Store och Google Play.</p>
+
+</section>
+<section class="g card" id="sv-send"><h2><span class="n">14.</span>Skicka en tavla till Pitch Instincts</h2>
+<p>Har du gjort en tavla som du tycker att andra tränare bör få kan du skicka den till oss. Det är helt frivilligt, och du behöver inget konto.</p>
+<h3>Så gör du</h3><ol><li>Öppna tavlan, tryck på <span class="ui">Upplägg</span>, <span class="ui">Dela tavla …</span> och sedan på <span class="ui">Skicka till Pitch Instincts …</span>.</li><li>Kryssa i att du har gjort tavlan själv och att Pitch Instincts får visa den offentligt, låta andra använda den och anpassa den. Du måste vara över 18 år.</li><li>Vill du bli nämnd skriver du ditt namn i <span class="ui">Namn för kreditering (valfritt)</span>. Är fältet tomt är du anonym.</li><li>Appen öppnar din e-postapp med ett färdigt e-postmeddelande. Du ser det och skickar det själv. Appen skickar ingenting.</li><li>Läs <span class="ui">Villkor för inskick</span> innan du skickar. Vi går igenom tavlorna, och alla tas inte med.</li></ol>
+<div class="ex"><b>Exempel</b><p>Du har gjort en fin tavla för utspel från målvakt. Du kryssar i rutorna, skriver ”Kari, Exempel IF” i namnfältet och skickar e-postmeddelandet. Är den med står ditt namn bredvid tavlan.</p></div>
+<p><a href="/support/#sv-terms">Läs villkoren för inskick</a></p>
+<div class="figs p"><figure><img src="/guide/img/send-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Skicka till Pitch Instincts: två rutor att kryssa i, valfritt namn och e-post"></figure></div>
+</section>
+<section class="g card" id="sv-sprak"><h2><span class="n">15.</span>Språk</h2>
+<p>Appen följer språket på telefonen. Den finns på norska, engelska, portugisiska (Brasilien), italienska, spanska, franska, svenska, danska, tyska, finska, japanska och nordsamiska. Du kan också välja själv.</p>
+<h3>Så gör du</h3><ol><li>Tryck på <span class="ui">⋯</span> uppe till höger i Övningar. Då öppnas <span class="ui">Mer</span>.</li><li>Tryck på <span class="ui">Språk</span> och välj språket.</li><li>Stäng appen helt och öppna den på nytt, så är språket bytt.</li><li>I <span class="ui">Mer</span> hittar du också <span class="ui">Lagfärger</span>, <span class="ui">Läs principerna</span>, <span class="ui">Skicka feedback</span> och <span class="ui">Föreslå en övning</span>.</li></ol>
+<div class="ex"><b>Exempel</b><p>Du tränar ett lag med spelare som pratar engelska. Välj <span class="ui">English</span> under <span class="ui">Språk</span>, och alla texter, coachingpunkter och knappar står på engelska.</p></div>
+<div class="figs p"><figure><img src="/guide/img/more-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Mer: språk, lagfärger, principerna och feedback"></figure></div>
+</section>
+<section class="g card" id="sv-tips"><h2><span class="n">16.</span>Tips för planen</h2>
+<p>Några vanor som gör appen enkel att använda på träning.</p>
+<h3>Tips</h3><ul><li>Ladda ner och gör passet hemma. Appen fungerar utan internet, också på planen.</li><li>Lägg telefonen på sidan när du vill använda det mesta: spelarna, knapparna, 3D och Undervisa.</li><li>Skicka övningen till spelarna före träningen med <span class="ui">Dela övningen</span>, så kommer de förberedda.</li><li>Sätt stjärna på övningarna du använder ofta, och slå på <span class="ui">Bara favoriter</span>.</li><li>Använd <span class="ui">Undervisa</span> i pausen för att visa vad du menar i stället för att förklara.</li><li>Åldern är ett förslag. Se vad övningen lär spelarna, och välj efter det.</li></ul>
+
+</section>
+<div class="card pad"><h2>Behöver du hjälp?</h2><p>Hittar du inte svaret här finns det mer på supportsidan. Du kan också skriva till oss därifrån.</p><a class="btn" href="/support/#sv">Gå till support</a></div>
+<footer><a href="/">Pitch Instincts</a> · <a href="/support/">Support</a> · <a href="/privacy/">Integritet</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
+</div>
+
+<div class="L" id="da" lang="da">
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Sprog"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="sv" lang="sv" aria-label="Svenska" href="#sv"><span>SV</span></a><span class="on" aria-current="true" lang="da"><span>DA</span></span><a data-l="de" lang="de" aria-label="Deutsch" href="#de"><span>DE</span></a><a data-l="fi" lang="fi" aria-label="Suomi" href="#fi"><span>FI</span></a><a data-l="ja" lang="ja" aria-label="日本語" href="#ja"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Sprog: Dansk"><span class="cur"><span>DA</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><a data-l="sv" lang="sv" href="#sv">Svenska</a><span class="on" aria-current="true" lang="da">Dansk</span><a data-l="de" lang="de" href="#de">Deutsch</a><a data-l="fi" lang="fi" href="#fi">Suomi</a><a data-l="ja" lang="ja" href="#ja">日本語</a></p></div></details></nav></div>
+<h1>Sådan bruger du appen</h1>
+<p class="lead">En kort vejledning til dig, der er træner. Hver funktion har en forklaring, nogle trin, et eksempel og et billede. Gælder version 1.28.</p>
+<p class="note">Billederne er fra iPhone og viser appen på engelsk. Appen findes også til Android.</p>
+<nav class="toc card" aria-label="Indhold"><h2>Indhold</h2><ol>
+<li><a href="#da-start">Kom i gang</a></li>
+<li><a href="#da-finn">Find øvelser, der passer</a></li>
+<li><a href="#da-se">Se en øvelse</a></li>
+<li><a href="#da-spiller">Se hvad en spiller ser</a></li>
+<li><a href="#da-knapper">Træneren og de andre knapper</a></li>
+<li><a href="#da-hvaom">Hvad hvis? Flyt en spiller</a></li>
+<li><a href="#da-tredd">Se øvelsen i 3D</a></li>
+<li><a href="#da-undervis">Undervis: flyt spillere og bolden</a></li>
+<li><a href="#da-okt">Færdig træning</a></li>
+<li><a href="#da-utkast">Kladde og gemte træninger</a></li>
+<li><a href="#da-tavle">Lav din egen tavle</a></li>
+<li><a href="#da-delt">Del en tavle</a></li>
+<li><a href="#da-motta">Få en tavle fra en anden træner</a></li>
+<li><a href="#da-send">Send en tavle til Pitch Instincts</a></li>
+<li><a href="#da-sprak">Sprog</a></li>
+<li><a href="#da-tips">Tips til banen</a></li>
+</ol></nav>
+<section class="g card" id="da-start"><h2><span class="n">1.</span>Kom i gang</h2>
+<p>Appen har fem faner nederst. <b>Øvelser</b> er der, hvor du finder og ser øvelser. <b>Færdig træning</b> sætter en træning sammen til dig. <b>Kladde</b> er den træning, du bygger nu, og <b>Gemte</b> er dem, du har gemt. <b>Tavle</b> er der, hvor du laver egne tavler.</p>
+<h3>Sådan gør du</h3><ol><li>Første gang du åbner appen, får du en rundvisning på ét minut.</li><li>Vil du se den igen, trykker du på <span class="ui">⋯</span> øverst til højre i Øvelser og så på <span class="ui">Vis rundvisningen</span>.</li><li>Alt ligger i appen. Du behøver ingen konto, og den virker uden net.</li></ol>
+<div class="ex"><b>Eksempel</b><p>Du står på banen en time før træning. Åbn <span class="ui">Øvelser</span>, find en øvelse og tryk på <span class="ui">Tilføj</span>. Den ligger nu i <span class="ui">Kladde</span>, klar til at blive gemt.</p></div>
+<div class="figs p"><figure><img src="/guide/img/tour-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Rundvisningen i appen: en taleboble med ”Fanerne nederst” og de fem faner"></figure></div>
+</section>
+<section class="g card" id="da-finn"><h2><span class="n">2.</span>Find øvelser, der passer</h2>
+<p>Listen viser kun det, der passer til dig. Vælg tema øverst, og åbn <span class="ui">Filtre</span> for at indsnævre.</p>
+<h3>Sådan gør du</h3><ol><li>Vælg et tema: <span class="ui">Angreb</span>, <span class="ui">Forsvar</span>, <span class="ui">Omstilling</span> eller <span class="ui">Individuel</span>.</li><li>Tryk på <span class="ui">Filtre</span>. Vælg et princip, hvor mange <span class="ui">Spillere</span> du har, og hvor stor en <span class="ui">Bane</span> du har.</li><li><span class="ui">Anbefalet alder</span> er et forslag, ikke en grænse. En træner kan godt bruge en øvelse til ældre spillere.</li><li>Under <span class="ui">Vis</span> kan du for eksempel vælge kun øvelser med spil og modspil. Skriv i søgefeltet for at søge i navne og opsætninger.</li><li>Tryk på <span class="ui">Kun favoritter</span> for kun at se dem, du har sat en stjerne på.</li></ol>
+<div class="ex"><b>Eksempel</b><p>Du har 8 spillere i en gruppe på 12–13 år og vil øve forsvarsspil. Vælg <span class="ui">Forsvar</span>, sæt <span class="ui">Spillere</span> til 8 og <span class="ui">Anbefalet alder</span> til 12–13 år. Så står der ”7 af 168 øvelser”, og du går de syv igennem.</p></div>
+<div class="figs p"><figure><img src="/guide/img/filter-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Filtrene i Øvelser: tema, princip, spillere, bane og anbefalet alder"></figure></div>
+</section>
+<section class="g card" id="da-se"><h2><span class="n">3.</span>Se en øvelse</h2>
+<p>Tryk på en øvelse. Under tegningen afspiller du, sætter på pause og går trin for trin. Længere nede står opsætningen, coachingpunkterne og de principper, øvelsen træner.</p>
+<h3>Sådan gør du</h3><ol><li>Tryk på play for at se øvelsen. <span class="ui">1×</span> ændrer farten.</li><li>Tryk på pilene ved siden af tallet for at gå ét trin ad gangen, eller træk i linjen for at spole.</li><li>Stryg til venstre eller højre for at gå til den næste øvelse på listen.</li><li>Tryk på stjernen øverst for at gøre den til favorit. <span class="ui">Tilføj</span> lægger den i din træning.</li><li>Under <span class="ui">Del øvelsen</span> sender du et link. Den, der får det, åbner øvelsen i sin app.</li></ol>
+<div class="ex"><b>Eksempel</b><p>I ”5v2 rondo – beskyt keglen” spiller blå rundt om en ring, og de to røde skal holde linjen mellem bolden og keglen lukket. Læs coachingpunkter som ”Stå på linjen” og ”Se dig for, før bolden kommer”, og afspil igen, mens du kigger efter netop dem.</p></div>
+<div class="figs p"><figure><img src="/guide/img/exercise-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="En øvelse åbnet: tegning, tekst og afspilning"></figure><figure><img src="/guide/img/points-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Coachingpunkter og de principper, øvelsen træner"></figure></div>
+<div class="vid"><h3>Se en øvelse med afleveringstæller</h3><video controls playsinline preload="none" poster="video/se-en-ovelse.jpg" src="video/se-en-ovelse.mp4" width="720" height="1600" aria-label="Se en øvelse med afleveringstæller"></video><p class="soon">Videoen kommer snart.</p><p class="vdesc">Video, 34 sekunder, uden lyd, tekst på norsk: en øvelse åbnes og afspilles. Tælleren i hjørnet af banen tæller afleveringerne til tre og bliver gul. Til sidst vises coachingpunkterne.</p></div>
+</section>
+<section class="g card" id="da-spiller"><h2><span class="n">4.</span>Se hvad en spiller ser</h2>
+<p>Læg telefonen på siden, så fylder øvelsen skærmen. Tryk på en spiller. Du ser, hvor kroppen peger hen, hvad han ser, og hvilket løb der passer.</p>
+<h3>Sådan gør du</h3><ol><li>Læg telefonen på siden.</li><li>Tryk på en spiller. Synsfeltet vises som en kile, og en tekst forklarer, hvad han bør kigge efter.</li><li>Til højre slår du visningerne til og fra: <span class="ui">Blik og krop</span>, <span class="ui">Bevægelse</span>, <span class="ui">Afstand til modstanderne</span> og <span class="ui">Afstand til bolden</span>.</li><li>Tryk på <span class="ui">Forklaring</span>, hvis du undrer dig over, hvad en farve eller en streg betyder.</li></ol>
+<div class="ex"><b>Eksempel</b><p>I rondoen trykker du på blå 2. Synsfeltet viser, hvor meget af ruden han ser nu, og teksten siger, hvilken vej han bør dreje sig for at se mere, før bolden kommer.</p></div>
+<div class="figs l"><figure><img src="/guide/img/player-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="En spiller er valgt: synsfeltet og teksten om, hvad han ser"></figure></div>
+</section>
+<section class="g card" id="da-knapper"><h2><span class="n">5.</span>Træneren og de andre knapper</h2>
+<p>Knapperne til højre viser mere af det, der sker. Du vælger selv, hvilke der skal stå der: tryk på tandhjulet (<span class="ui">Indstillinger</span>) og vælg knapper.</p>
+<h3>Sådan gør du</h3><ol><li><span class="ui">Træner</span>: øvelsen stopper lige før noget lykkes, og et kort siger, hvad du skal kigge efter. Mens den kører, siger træneren til, når spillerne gør noget rigtigt.</li><li><span class="ui">Bold erobret</span>: en ring viser, hvem der vinder bolden, når et hold mister den.</li><li><span class="ui">Afleveringsskygger</span>: en mørk kile bag presseren viser, hvem der ikke kan nås med en aflevering lige nu.</li><li><span class="ui">Overtal</span> og <span class="ui">Rundt om bolden</span> viser, hvor mange hvert hold har omkring bolden, i øvelser der ligner kamp.</li><li>I tandhjulet kan du også slå lyd og vibration til og fra.</li></ol>
+<div class="ex"><b>Eksempel</b><p>Slå <span class="ui">Træner</span> til og tryk på play. Øvelsen stopper lige før blå 3 spiller afleveringen, og kortet spørger: er linjen fri? Tryk på play igen og se, hvad der sker.</p></div>
+<div class="figs l"><figure><img src="/guide/img/coach-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Træner-knappen er slået til: en besked bekræfter, at bolden kom til en spiller, der stod spilbar"></figure></div>
+</section>
+<section class="g card" id="da-hvaom"><h2><span class="n">6.</span>Hvad hvis? Flyt en spiller</h2>
+<p>Øvelsen kan fryses, mens du flytter en spiller og ser, hvad der ændrer sig. På den måde forstår du rum og tid bedre.</p>
+<h3>Sådan gør du</h3><ol><li>Læg telefonen på siden og tryk på en spiller.</li><li>Træk spilleren hen et andet sted.</li><li>Panelet siger, hvor langt du flyttede ham, hvor tæt den nærmeste modspiller står nu, og hvor meget han ser.</li><li>Tryk på <span class="ui">Sæt tilbage</span> for at sætte alle på plads igen.</li></ol>
+<div class="ex"><b>Eksempel</b><p>Træk blå 2 ind mod midten. Panelet viser, at den nærmeste modspiller går fra 11 m til 5,3 m, og at han kun ser 51 % af ruden mod 88 % før. Der er det ikke smart at stå.</p></div>
+<div class="figs l"><figure><img src="/guide/img/whatif-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Hvad hvis?: en spiller er flyttet, og panelet viser afstand og hvor meget han ser"></figure></div>
+</section>
+<section class="g card" id="da-tredd"><h2><span class="n">7.</span>Se øvelsen i 3D</h2>
+<p>På telefoner med 3D vises banen i 3D, når du lægger telefonen på siden. Spillerne løber og ser sig omkring som i 2D, og rådene og reglerne er de samme.</p>
+<h3>Sådan gør du</h3><ol><li>Læg telefonen på siden. Banen vises i 3D af sig selv.</li><li>Tryk på <span class="ui">3D</span> øverst til venstre for at skifte til 2D, og igen for at få 3D tilbage.</li><li>Tryk på <span class="ui">Knapper</span> nederst for at vælge kamera: <span class="ui">TV</span> følger bolden, og du kan også se fra sidelinjen eller gennem en spillers øjne.</li><li>Knib for at zoome og træk for at flytte udsnittet. Dobbelttryk for at se hele banen igen.</li></ol>
+<div class="ex"><b>Eksempel</b><p>Vælg kameraet <span class="ui">Spiller</span> og vælg blå 6. Nu ser du rondoen, som han ser den, og kan se, om han har tid og plads, før bolden kommer.</p></div>
+<p>Er 3D ikke slået til, har telefonen ikke 3D-visning, og du bruger 2D som før. Holdt oprejst er det altid 2D.</p>
+<div class="figs l"><figure><img src="/guide/img/threed-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="En øvelse i 3D med TV-kamera"></figure><figure><img src="/guide/img/threedcam-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Kameravalg i 3D: TV, sidelinje, spiller og zoom"></figure></div>
+</section>
+<section class="g card" id="da-undervis"><h2><span class="n">8.</span>Undervis: flyt spillere og bolden</h2>
+<p>Vil du vise spillerne noget, kan du selv flytte dem. Øvelsen fryser, og du flytter spillere og bold derhen, hvor du vil.</p>
+<h3>Sådan gør du</h3><ol><li>Læg telefonen på siden og tryk på hånd-knappen (<span class="ui">Undervis</span>) nederst. Banen får en gul ramme.</li><li>Træk en spiller derhen, hvor du vil have ham. Træk bolden hen til en anden spiller, eller lad den ligge fri.</li><li><span class="ui">Fortryd</span> og <span class="ui">Gentag</span> tager dig et trin tilbage og frem. <span class="ui">Sæt tilbage</span> sætter alt som i tegningen.</li><li>Tryk på <span class="ui">Færdig</span>, når du er færdig.</li></ol>
+<div class="ex"><b>Eksempel</b><p>Du vil vise, hvad der sker, hvis bolden chippes bag forsvaret: sæt bolden hos en anden spiller, og tryk på en kantspiller for at se, hvad han ser fra den nye plads.</p></div>
+<p>Intet gemmes: stillingen forsvinder, når du slår Undervis fra eller skifter øvelse.</p>
+<div class="figs l"><figure><img src="/guide/img/teach-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Undervis er slået til: gul ramme, Færdig-knap og fortryd-knapper"></figure></div>
+</section>
+<section class="g card" id="da-okt"><h2><span class="n">9.</span>Færdig træning</h2>
+<p>Har du brug for en træning hurtigt? Vælg tema og tid, så sætter appen en træning sammen, der bygger sig op.</p>
+<h3>Sådan gør du</h3><ol><li>Åbn <span class="ui">Færdig træning</span>.</li><li>Vælg <span class="ui">Tema</span>, hvor mange minutter du har, hvor mange <span class="ui">Spillere</span> og hvor stor en <span class="ui">Bane</span>.</li><li>Du får nogle øvelser, der bygger sig op, og fri leg til sidst. Tryk på en øvelse for at se den.</li><li>Under <span class="ui">Fokus</span> står spørgsmål og sætninger, du kan bruge som træner.</li><li>Vil du have noget andet, trykker du på <span class="ui">Et andet forslag</span>. Tryk på <span class="ui">Brug som kladde</span> for at arbejde videre med træningen.</li></ol>
+<div class="ex"><b>Eksempel</b><p>Temaet ”Spilvending: til svag side”, 60 minutter og 8 spillere giver 15 minutters aktivering, 25 minutters principdel og 20 minutters fri leg 4 mod 4.</p></div>
+<div class="figs p"><figure><img src="/guide/img/ready-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Færdig træning: tema, tid, spillere og en træning, der bygger sig op"></figure></div>
+</section>
+<section class="g card" id="da-utkast"><h2><span class="n">10.</span>Kladde og gemte træninger</h2>
+<p>Det, du lægger til med <span class="ui">Tilføj</span>, havner i <span class="ui">Kladde</span>. Der sætter du træningen sammen og gemmer den.</p>
+<h3>Sådan gør du</h3><ol><li>Læg op til seks øvelser til fra Øvelser.</li><li>I <span class="ui">Kladde</span> trykker du på <span class="ui">Foreslå rækkefølge</span>: den mindste øvelse først og spillet sidst. Træk øvelserne derhen, hvor du vil have dem.</li><li><span class="ui">Gem træning</span> gemmer den under <span class="ui">Gemte</span>.</li><li><span class="ui">Del med trænere (link)</span> sender hele træningen. Modtageren åbner den i sin app.</li></ol>
+<div class="ex"><b>Eksempel</b><p>Du har lagt to øvelser ind og trykker på <span class="ui">Foreslå rækkefølge</span>. Appen sætter den mindste først. Så trykker du på <span class="ui">Del med trænere (link)</span> og sender træningen til din trænerkollega.</p></div>
+<div class="figs p"><figure><img src="/guide/img/draft-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Kladde: øvelserne i rækkefølge, foreslå rækkefølge og del med trænere"></figure></div>
+</section>
+<section class="g card" id="da-tavle"><h2><span class="n">11.</span>Lav din egen tavle</h2>
+<p>I fanen <b>Tavle</b> laver du egne taktikker og øvelser. Du flytter spillere og bold, trin for trin, og afspiller det som en animation.</p>
+<h3>Sådan gør du</h3><ol><li>Åbn <span class="ui">Tavle</span> og tryk på <span class="ui">Ny tavle</span>.</li><li>Vælg <span class="ui">7-mands</span>, <span class="ui">9-mands</span> eller <span class="ui">11-mands</span>, eller <span class="ui">Tilpasset</span>, hvis du selv vil vælge bane, mål og antal spillere.</li><li>Træk en spiller eller bolden derhen, hvor du vil. <span class="ui">+ Trin</span> laver næste trin, og der flytter du det, der skal ændres. Appen tegner pilene for løb og afleveringer.</li><li>Med <span class="ui">Pil</span>, <span class="ui">Ring</span> og <span class="ui">Udstyr</span> tegner du løb, peger på rum og sætter kegler, mål og zoner ud.</li><li>Tryk på <span class="ui">Afspil</span> for at se trinnene som en animation. Alt gemmes af sig selv på telefonen.</li><li>Knappen med skydere øverst (<span class="ui">Opsætning</span>) har blandt andet <span class="ui">Tekst og point</span>, <span class="ui">Hold, farver og brikker</span> og <span class="ui">Mål, tæller og ur</span>.</li></ol>
+<div class="ex"><b>Eksempel</b><p>Du vil vise overtal på kanten i en 7-mands. Trin 1: startopstillingen. Trin 2: flyt backen op, og lad kantspilleren gå ind i rummet. Tryk på <span class="ui">Afspil</span>, og skriv en kort tekst til trinnet: ”To mod én på kanten.”</p></div>
+<p>Fra en øvelse kan du trykke på <span class="ui">Lav en tavle ud fra øvelsen</span>. Du får en egen kopi under <span class="ui">Mine tavler</span>, som du kan ændre frit. Selve øvelsen ændres ikke. Har du glemt, hvordan, så tryk på spørgsmålstegnet øverst i tavlen.</p>
+<div class="figs p"><figure><img src="/guide/img/newboard-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Ny tavle: 7-mands, 9-mands, 11-mands eller Tilpasset"></figure><figure><img src="/guide/img/boardedit-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="En tavle med to trin og en pil"></figure><figure><img src="/guide/img/boardmenu-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Menuen Opsætning i en tavle"></figure></div>
+<div class="vid"><h3>Se, hvordan du bygger en øvelse</h3><video controls playsinline preload="none" poster="video/bygg-en-ovelse.jpg" src="video/bygg-en-ovelse.mp4" width="720" height="1600" aria-label="Se, hvordan du bygger en øvelse"></video><p class="soon">Videoen kommer snart.</p><p class="vdesc">Video, 57 sekunder, uden lyd, tekst på norsk: en ny tavle med en 4 mod 2 i en firkant. Spillerne sættes ud, bevægelsen tegnes i fem trin, tavlen vises i 3D og afspilles, og til sidst deles den som et link.</p></div>
+</section>
+<section class="g card" id="da-delt"><h2><span class="n">12.</span>Del en tavle</h2>
+<p>Du deler en tavle som et link. Hele tavlen ligger i linket, så intet gemmes hos os, og du behøver ingen konto.</p>
+<h3>Sådan gør du</h3><ol><li>Åbn tavlen, tryk på <span class="ui">Opsætning</span> og så på <span class="ui">Del tavle …</span>. Du finder den også på rækken under <span class="ui">Mine tavler</span>.</li><li>Vil du have, at modtageren skal se dit navn, slår du <span class="ui">Vis mit navn</span> til. Den står slået fra hver gang.</li><li>Tryk på <span class="ui">Del linket</span> og vælg, hvem du vil sende det til.</li><li>Alle, der har linket, kan se tavlen. Del kun tavler, du selv har lavet, og skriv ikke personoplysninger om spillerne.</li></ol>
+<div class="ex"><b>Eksempel</b><p>Du har lavet en tavle til lørdagens kamp. Tryk på <span class="ui">Del linket</span> og send det i holdets beskedgruppe. Alle, der har appen, trykker på linket og ser tavlen.</p></div>
+<div class="figs p"><figure><img src="/guide/img/share-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Del tavle: Vis mit navn, Send til Pitch Instincts og Del linket"></figure></div>
+</section>
+<section class="g card" id="da-motta"><h2><span class="n">13.</span>Få en tavle fra en anden træner</h2>
+<p>Tryk på linket. Har du appen, åbner det direkte i appen, og du ser et billede af startopstillingen.</p>
+<h3>Sådan gør du</h3><ol><li>Tryk på det link, du har fået.</li><li>Du ser <span class="ui">En ny tavle fra en træner</span>. Intet er gemt endnu.</li><li>Tryk på <span class="ui">Gem i Mine tavler</span> for at gemme den. Så er den din egen kopi, og du kan ændre den og dele den videre.</li><li>Har du tavlen i forvejen, kan du åbne den eller trykke på <span class="ui">Gem endnu en kopi</span>.</li><li>Mener du, at en tavle ikke bør deles, trykker du på <span class="ui">Anmeld tavlen</span>. Så åbnes supportsiden.</li></ol>
+<div class="ex"><b>Eksempel</b><p>Din trænerkollega sender et link i en besked. Du trykker på det, ser startopstillingen og trykker på <span class="ui">Gem i Mine tavler</span>. Tavlen står under <span class="ui">Mine tavler</span> med mærket ”Fra en anden træner”.</p></div>
+<p>Har du ikke appen, åbnes en side, der viser startopstillingen og linker til App Store og Google Play.</p>
+
+</section>
+<section class="g card" id="da-send"><h2><span class="n">14.</span>Send en tavle til Pitch Instincts</h2>
+<p>Har du lavet en tavle, som du mener andre trænere bør få, kan du sende den til os. Det er helt frivilligt, og du behøver ingen konto.</p>
+<h3>Sådan gør du</h3><ol><li>Åbn tavlen, tryk på <span class="ui">Opsætning</span>, <span class="ui">Del tavle …</span> og så på <span class="ui">Send til Pitch Instincts …</span>.</li><li>Sæt kryds ved, at du selv har lavet tavlen, og at Pitch Instincts må vise den offentligt, lade andre bruge den og tilpasse den. Du skal være over 18 år.</li><li>Vil du nævnes, skriver du dit navn i <span class="ui">Navn til kreditering (valgfrit)</span>. Er feltet tomt, er du anonym.</li><li>Appen åbner din mailapp med en færdig e-mail. Du ser den og sender den selv. Appen sender ingenting.</li><li>Læs <span class="ui">Vilkår for indsendelser</span>, før du sender. Vi gennemgår tavlerne, og ikke alle kommer med.</li></ol>
+<div class="ex"><b>Eksempel</b><p>Du har lavet en fin tavle til udspil fra keeper. Du sætter kryds, skriver ”Kari, Eksempel IF” i navnefeltet og sender e-mailen. Kommer den med, står dit navn ved siden af tavlen.</p></div>
+<p><a href="/support/#da-terms">Læs vilkårene for indsendelse</a></p>
+<div class="figs p"><figure><img src="/guide/img/send-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Send til Pitch Instincts: to afkrydsninger, valgfrit navn og e-mail"></figure></div>
+</section>
+<section class="g card" id="da-sprak"><h2><span class="n">15.</span>Sprog</h2>
+<p>Appen følger telefonens sprog. Den findes på norsk, engelsk, portugisisk (Brasilien), italiensk, spansk, fransk, svensk, dansk, tysk, finsk, japansk og nordsamisk. Du kan også vælge selv.</p>
+<h3>Sådan gør du</h3><ol><li>Tryk på <span class="ui">⋯</span> øverst til højre i Øvelser. Det åbner <span class="ui">Mere</span>.</li><li>Tryk på <span class="ui">Sprog</span> og vælg sproget.</li><li>Luk appen helt og åbn den igen, så er sproget skiftet.</li><li>I <span class="ui">Mere</span> finder du også <span class="ui">Holdfarver</span>, <span class="ui">Læs principperne</span>, <span class="ui">Send tilbagemelding</span> og <span class="ui">Foreslå en øvelse</span>.</li></ol>
+<div class="ex"><b>Eksempel</b><p>Du træner et hold med spillere, der taler engelsk. Vælg <span class="ui">English</span> under <span class="ui">Sprog</span>, og alle tekster, coachingpunkter og knapper står på engelsk.</p></div>
+<div class="figs p"><figure><img src="/guide/img/more-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Mere: sprog, holdfarver, principperne og tilbagemelding"></figure></div>
+</section>
+<section class="g card" id="da-tips"><h2><span class="n">16.</span>Tips til banen</h2>
+<p>Nogle vaner, der gør appen nem at bruge til træning.</p>
+<h3>Tips</h3><ul><li>Hent og lav træningen hjemme. Appen virker uden net, også på banen.</li><li>Læg telefonen på siden, når du vil bruge mest muligt: spillerne, knapperne, 3D og Undervis.</li><li>Send øvelsen til spillerne før træning med <span class="ui">Del øvelsen</span>, så kommer de forberedt.</li><li>Sæt stjerne på de øvelser, du bruger ofte, og slå <span class="ui">Kun favoritter</span> til.</li><li>Brug <span class="ui">Undervis</span> i pausen til at vise, hvad du mener, i stedet for at forklare.</li><li>Alder er et forslag. Se, hvad øvelsen lærer spillerne, og vælg efter det.</li></ul>
+
+</section>
+<div class="card pad"><h2>Brug for hjælp?</h2><p>Kan du ikke finde svaret her, står der mere på supportsiden. Du kan også skrive til os derfra.</p><a class="btn" href="/support/#da">Gå til support</a></div>
+<footer><a href="/">Pitch Instincts</a> · <a href="/support/">Support</a> · <a href="/privacy/">Privatliv</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
+</div>
+
+<div class="L" id="de" lang="de">
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Sprache"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="sv" lang="sv" aria-label="Svenska" href="#sv"><span>SV</span></a><a data-l="da" lang="da" aria-label="Dansk" href="#da"><span>DA</span></a><span class="on" aria-current="true" lang="de"><span>DE</span></span><a data-l="fi" lang="fi" aria-label="Suomi" href="#fi"><span>FI</span></a><a data-l="ja" lang="ja" aria-label="日本語" href="#ja"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Sprache: Deutsch"><span class="cur"><span>DE</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><a data-l="sv" lang="sv" href="#sv">Svenska</a><a data-l="da" lang="da" href="#da">Dansk</a><span class="on" aria-current="true" lang="de">Deutsch</span><a data-l="fi" lang="fi" href="#fi">Suomi</a><a data-l="ja" lang="ja" href="#ja">日本語</a></p></div></details></nav></div>
+<h1>So benutzt du die App</h1>
+<p class="lead">Eine kurze Anleitung für Trainer. Jede Funktion hat eine Erklärung, ein paar Schritte, ein Beispiel und ein Bild. Für Version 1.28.</p>
+<p class="note">Die Bilder sind vom iPhone und zeigen die App auf Englisch. Die App gibt es auch für Android.</p>
+<nav class="toc card" aria-label="Inhalt"><h2>Inhalt</h2><ol>
+<li><a href="#de-start">Erste Schritte</a></li>
+<li><a href="#de-finn">Passende Übungen finden</a></li>
+<li><a href="#de-se">Eine Übung ansehen</a></li>
+<li><a href="#de-spiller">Sehen, was ein Spieler sieht</a></li>
+<li><a href="#de-knapper">Der Trainer und die anderen Tasten</a></li>
+<li><a href="#de-hvaom">Was wäre, wenn? Einen Spieler verschieben</a></li>
+<li><a href="#de-tredd">Die Übung in 3D ansehen</a></li>
+<li><a href="#de-undervis">Erklären: Spieler und Ball verschieben</a></li>
+<li><a href="#de-okt">Fertige Einheit</a></li>
+<li><a href="#de-utkast">Entwurf und gespeicherte Einheiten</a></li>
+<li><a href="#de-tavle">Eine eigene Tafel erstellen</a></li>
+<li><a href="#de-delt">Eine Tafel teilen</a></li>
+<li><a href="#de-motta">Eine Tafel von einem anderen Trainer bekommen</a></li>
+<li><a href="#de-send">Eine Tafel an Pitch Instincts senden</a></li>
+<li><a href="#de-sprak">Sprache</a></li>
+<li><a href="#de-tips">Tipps für den Platz</a></li>
+</ol></nav>
+<section class="g card" id="de-start"><h2><span class="n">1.</span>Erste Schritte</h2>
+<p>Die App hat unten fünf Tabs. Unter <b>Übungen</b> findest du Übungen und siehst sie dir an. <b>Fertige Einheit</b> stellt dir eine Einheit zusammen. <b>Entwurf</b> ist die Einheit, die du gerade baust, und <b>Gespeicherte Einheiten</b> sind die, die du behalten hast. Unter <b>Tafel</b> machst du deine eigenen Tafeln.</p>
+<h3>So geht’s</h3><ol><li>Beim ersten Öffnen der App bekommst du eine einminütige Tour.</li><li>Um sie noch einmal zu sehen, tippe oben rechts in Übungen auf <span class="ui">⋯</span> und dann auf <span class="ui">Rundgang zeigen</span>.</li><li>Alles ist in der App. Du brauchst kein Konto, und sie funktioniert ohne Internet.</li></ol>
+<div class="ex"><b>Beispiel</b><p>Du bist eine Stunde vor dem Training auf dem Platz. Öffne <span class="ui">Übungen</span>, such eine Übung und tippe auf <span class="ui">Hinzufügen</span>. Sie liegt jetzt in <span class="ui">Entwurf</span>, bereit zum Speichern.</p></div>
+<div class="figs p"><figure><img src="/guide/img/tour-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Die Tour: eine Sprechblase mit „Die Tabs“ und die fünf Tabs"></figure></div>
+</section>
+<section class="g card" id="de-finn"><h2><span class="n">2.</span>Passende Übungen finden</h2>
+<p>Die Liste zeigt nur, was zu dir passt. Wähl oben ein Thema und öffne <span class="ui">Filter</span>, um weiter einzugrenzen.</p>
+<h3>So geht’s</h3><ol><li>Wähl ein Thema: <span class="ui">Angriff</span>, <span class="ui">Verteidigung</span>, <span class="ui">Umschalten</span> oder <span class="ui">Einzeln</span>.</li><li>Tippe auf <span class="ui">Filter</span>. Wähl ein Prinzip, wie viele <span class="ui">Spieler</span> du hast und wie groß das <span class="ui">Spielfeld</span> ist, das du hast.</li><li><span class="ui">Empfohlenes Alter</span> ist ein Vorschlag, keine Grenze. Ein Trainer kann ruhig eine Übung nutzen, die für ältere Spieler gedacht ist.</li><li>Unter <span class="ui">Anzeigen</span> kannst du zum Beispiel nur Übungen mit Gegnern auswählen. Gib im Suchfeld etwas ein, um nach Namen und Aufbauten zu suchen.</li><li>Schalte <span class="ui">Nur Favoriten</span> ein, um nur die zu sehen, die du mit einem Stern markiert hast.</li></ol>
+<div class="ex"><b>Beispiel</b><p>Du hast 8 Spieler im Alter von 12–13 und willst an der Verteidigung arbeiten. Wähl <span class="ui">Verteidigung</span>, stell <span class="ui">Spieler</span> auf 8 und <span class="ui">Empfohlenes Alter</span> auf 12–13. Die Liste zeigt „7 von 168 Übungen“, und du gehst die sieben durch.</p></div>
+<div class="figs p"><figure><img src="/guide/img/filter-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Die Filter in Übungen: Thema, Prinzip, Spieler, Spielfeld und empfohlenes Alter"></figure></div>
+</section>
+<section class="g card" id="de-se"><h2><span class="n">3.</span>Eine Übung ansehen</h2>
+<p>Tippe auf eine Übung. Unter der Zeichnung spielst du ab, pausierst und gehst Schritt für Schritt. Weiter unten stehen der Aufbau, die Coaching-Punkte und die Prinzipien, die die Übung trainiert.</p>
+<h3>So geht’s</h3><ol><li>Tippe auf Play, um die Übung anzusehen. <span class="ui">1×</span> ändert das Tempo.</li><li>Tippe auf die Pfeile neben der Zahl, um einen Schritt nach dem anderen zu gehen, oder zieh an der Linie zum Vor- und Zurückspulen.</li><li>Wisch nach links oder rechts, um zur nächsten Übung in der Liste zu gehen.</li><li>Tippe oben auf den Stern, um sie zum Favoriten zu machen. <span class="ui">Hinzufügen</span> legt sie in deine Einheit.</li><li><span class="ui">Übung teilen</span> sendet einen Link. Wer ihn bekommt, öffnet die Übung in seiner App.</li></ol>
+<div class="ex"><b>Beispiel</b><p>In „5v2-Rondo – den Kegel schützen“ spielt Blau um einen Ring, und die zwei Roten halten die Linie zwischen Ball und Kegel zu. Lies Coaching-Punkte wie „Auf der Linie stehen“ und „Schauen, bevor der Ball kommt“ und spiel noch einmal ab, während du genau darauf achtest.</p></div>
+<div class="figs p"><figure><img src="/guide/img/exercise-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Eine geöffnete Übung: Zeichnung, Text und Wiedergabe"></figure><figure><img src="/guide/img/points-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Coaching-Punkte und die Prinzipien, die die Übung trainiert"></figure></div>
+<div class="vid"><h3>Sieh dir eine Übung mit Passzähler an</h3><video controls playsinline preload="none" poster="video/se-en-ovelse.jpg" src="video/se-en-ovelse.mp4" width="720" height="1600" aria-label="Sieh dir eine Übung mit Passzähler an"></video><p class="soon">Das Video kommt bald.</p><p class="vdesc">Video, 34 Sekunden, ohne Ton, Text auf Norwegisch: Eine Übung wird geöffnet und abgespielt. Der Zähler in der Ecke des Spielfelds zählt die Pässe bis drei und wird gelb. Am Ende werden die Coaching-Punkte gezeigt.</p></div>
+</section>
+<section class="g card" id="de-spiller"><h2><span class="n">4.</span>Sehen, was ein Spieler sieht</h2>
+<p>Dreh das Telefon quer, dann füllt die Übung den Bildschirm. Tippe auf einen Spieler. Du siehst, wohin sein Körper zeigt, was er sieht und welcher Lauf passt.</p>
+<h3>So geht’s</h3><ol><li>Dreh das Telefon quer.</li><li>Tippe auf einen Spieler. Sein Blickfeld wird als Keil angezeigt, und ein Text sagt, worauf er achten sollte.</li><li>Rechts schaltest du die Ansichten ein und aus: <span class="ui">Sicht und Körper</span>, <span class="ui">Bewegung</span>, <span class="ui">Abstand zu Gegnern</span> und <span class="ui">Abstand zum Ball</span>.</li><li>Tippe auf <span class="ui">Erklärung</span>, wenn du wissen willst, was eine Farbe oder eine Linie bedeutet.</li></ol>
+<div class="ex"><b>Beispiel</b><p>Tippe im Rondo auf Blau 2. Das Blickfeld zeigt, wie viel vom Feld er gerade sieht, und der Text sagt, in welche Richtung er sich drehen sollte, um vor dem Ball mehr zu sehen.</p></div>
+<div class="figs l"><figure><img src="/guide/img/player-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Ein Spieler ist ausgewählt: das Blickfeld und der Text darüber, was er sieht"></figure></div>
+</section>
+<section class="g card" id="de-knapper"><h2><span class="n">5.</span>Der Trainer und die anderen Tasten</h2>
+<p>Die Tasten rechts zeigen mehr von dem, was passiert. Du wählst selbst, welche dort stehen: Tippe auf das Zahnrad (<span class="ui">Einstellungen</span>) und wähl Tasten aus.</p>
+<h3>So geht’s</h3><ol><li><span class="ui">Trainer</span>: Die Übung stoppt kurz bevor etwas gelingt, und eine Karte sagt, worauf du achten sollst. Während sie läuft, meldet sich der Trainer, wenn die Spieler etwas richtig machen.</li><li><span class="ui">Ballgewinn</span>: Ein Ring zeigt, wer den Ball gewinnt, wenn ein Team ihn verliert.</li><li><span class="ui">Passschatten</span>: Ein dunkler Keil hinter dem Pressenden zeigt, wer gerade nicht mit einem Pass erreicht werden kann.</li><li><span class="ui">Überzahl</span> und <span class="ui">Um den Ball</span> zeigen, wie viele jedes Team um den Ball hat, in Übungen, die einem Spiel ähneln.</li><li>Im Zahnrad kannst du auch Ton und Vibration ein- und ausschalten.</li></ol>
+<div class="ex"><b>Beispiel</b><p>Schalte <span class="ui">Trainer</span> ein und tippe auf Play. Die Übung stoppt kurz bevor Blau 3 den Pass spielt, und die Karte fragt: Ist die Linie frei? Tippe noch einmal auf Play und sieh, was passiert.</p></div>
+<div class="figs l"><figure><img src="/guide/img/coach-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Die Taste Trainer ist eingeschaltet: Eine Meldung bestätigt, dass der Ball bei einem anspielbaren Spieler ankam"></figure></div>
+</section>
+<section class="g card" id="de-hvaom"><h2><span class="n">6.</span>Was wäre, wenn? Einen Spieler verschieben</h2>
+<p>Die Übung kann angehalten werden, während du einen Spieler verschiebst und siehst, was sich ändert. So verstehst du Raum und Zeit besser.</p>
+<h3>So geht’s</h3><ol><li>Dreh das Telefon quer und tippe auf einen Spieler.</li><li>Zieh den Spieler an eine andere Stelle.</li><li>Das Feld sagt, wie weit du ihn bewegt hast, wie nah der nächste Gegner jetzt ist und wie viel er sieht.</li><li>Tippe auf <span class="ui">Zurücksetzen</span>, um alle zurückzustellen.</li></ol>
+<div class="ex"><b>Beispiel</b><p>Zieh Blau 2 in Richtung Mitte. Das Feld zeigt, dass der nächste Gegner von 5,1 m auf 2,7 m herankommt und dass er 49 % des Feldes sieht statt 84 %. Dort zu stehen ist nicht klug.</p></div>
+<div class="figs l"><figure><img src="/guide/img/whatif-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Was wäre, wenn?: Ein Spieler wurde verschoben, und das Feld zeigt Abstand und wie viel er sieht"></figure></div>
+</section>
+<section class="g card" id="de-tredd"><h2><span class="n">7.</span>Die Übung in 3D ansehen</h2>
+<p>Auf Telefonen mit 3D wird das Spielfeld in 3D gezeigt, wenn du das Telefon quer drehst. Die Spieler laufen und schauen sich um wie in 2D, und die Hinweise und die Regeln sind dieselben.</p>
+<h3>So geht’s</h3><ol><li>Dreh das Telefon quer. Das Spielfeld wird von selbst in 3D gezeigt.</li><li>Tippe oben links auf <span class="ui">3D</span>, um zu 2D zu wechseln, und noch einmal, um 3D zurückzubekommen.</li><li>Tippe unten auf <span class="ui">Tasten</span>, um eine Kamera zu wählen: <span class="ui">TV</span> folgt dem Ball, und du kannst auch von der Seitenlinie oder durch die Augen eines Spielers zusehen.</li><li>Zieh zwei Finger zusammen oder auseinander zum Zoomen und zieh, um den Ausschnitt zu verschieben. Doppeltippen zeigt wieder das ganze Spielfeld.</li></ol>
+<div class="ex"><b>Beispiel</b><p>Wähl die Kamera <span class="ui">Spieler</span> und wähl Blau 6. Jetzt siehst du das Rondo so, wie er es sieht, und erkennst, ob er Zeit und Raum hat, bevor der Ball kommt.</p></div>
+<p>Wenn 3D nicht eingeschaltet ist, hat das Telefon keine 3D-Ansicht, und du nutzt 2D wie bisher. Im Hochformat ist es immer 2D.</p>
+<div class="figs l"><figure><img src="/guide/img/threed-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Eine Übung in 3D mit der TV-Kamera"></figure><figure><img src="/guide/img/threedcam-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Kameraauswahl in 3D: TV, Seitenlinie, Spieler und Zoom"></figure></div>
+</section>
+<section class="g card" id="de-undervis"><h2><span class="n">8.</span>Erklären: Spieler und Ball verschieben</h2>
+<p>Wenn du den Spielern etwas zeigen willst, verschieb sie selbst. Die Übung friert ein, und du verschiebst Spieler und Ball, wohin du willst.</p>
+<h3>So geht’s</h3><ol><li>Dreh das Telefon quer und tippe unten auf die Hand-Taste (<span class="ui">Erklären</span>). Das Spielfeld bekommt einen gelben Rahmen.</li><li>Zieh einen Spieler dorthin, wo du ihn haben willst. Zieh den Ball zu einem anderen Spieler oder lass ihn frei liegen.</li><li><span class="ui">Rückgängig</span> und <span class="ui">Wiederholen</span> führen dich einen Schritt zurück und vor. <span class="ui">Zurücksetzen</span> stellt alles wie in der Zeichnung.</li><li>Tippe auf <span class="ui">Fertig</span>, wenn du fertig bist.</li></ol>
+<div class="ex"><b>Beispiel</b><p>Du willst zeigen, was passiert, wenn der Ball hinter die Abwehr gelupft wird: Leg den Ball zu einem anderen Spieler und tippe auf einen Außenspieler, um zu sehen, was er von der neuen Stelle aus sieht.</p></div>
+<p>Nichts wird gespeichert: Die Stellung verschwindet, wenn du Erklären ausschaltest oder die Übung wechselst.</p>
+<div class="figs l"><figure><img src="/guide/img/teach-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Erklären ist eingeschaltet: gelber Rahmen, Taste Fertig und Rückgängig-Tasten"></figure></div>
+</section>
+<section class="g card" id="de-okt"><h2><span class="n">9.</span>Fertige Einheit</h2>
+<p>Du brauchst schnell eine Einheit? Wähl ein Thema und eine Zeit, und die App stellt eine Einheit zusammen, die sich aufbaut.</p>
+<h3>So geht’s</h3><ol><li>Öffne <span class="ui">Fertige Einheit</span>.</li><li>Wähl ein <span class="ui">Thema</span>, wie viele Minuten du hast, wie viele <span class="ui">Spieler</span> und wie groß das <span class="ui">Spielfeld</span> ist.</li><li>Du bekommst ein paar Übungen, die sich aufbauen, und am Ende freies Spiel. Tippe auf eine Übung, um sie anzusehen.</li><li>Unter <span class="ui">Fokus</span> stehen Fragen und Sätze, die du als Trainer nutzen kannst.</li><li>Willst du etwas anderes? Tippe auf <span class="ui">Ein anderer Vorschlag</span>. Tippe auf <span class="ui">Als Entwurf verwenden</span>, um an der Einheit weiterzuarbeiten.</li></ol>
+<div class="ex"><b>Beispiel</b><p>Das Thema „Spielverlagerung: auf die schwache Seite“, 60 Minuten und 8 Spieler ergeben 15 Minuten Aktivierung, 25 Minuten Prinzipteil und 20 Minuten freies Spiel, 4 gegen 4.</p></div>
+<div class="figs p"><figure><img src="/guide/img/ready-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Fertige Einheit: Thema, Zeit, Spieler und eine Einheit, die sich aufbaut"></figure></div>
+</section>
+<section class="g card" id="de-utkast"><h2><span class="n">10.</span>Entwurf und gespeicherte Einheiten</h2>
+<p>Was du mit <span class="ui">Hinzufügen</span> hinzufügst, landet in <span class="ui">Entwurf</span>. Dort stellst du die Einheit zusammen und behältst sie.</p>
+<h3>So geht’s</h3><ol><li>Füge bis zu sechs Übungen aus Übungen hinzu.</li><li>Tippe in <span class="ui">Entwurf</span> auf <span class="ui">Reihenfolge vorschlagen</span>: die kleinste Übung zuerst und das Spiel zuletzt. Zieh die Übungen dorthin, wo du sie haben willst.</li><li><span class="ui">Einheit speichern</span> behält sie unter <span class="ui">Gespeicherte Einheiten</span>.</li><li><span class="ui">Mit Trainern teilen (Link)</span> sendet die ganze Einheit. Der Empfänger öffnet sie in seiner App.</li></ol>
+<div class="ex"><b>Beispiel</b><p>Du hast zwei Übungen hinzugefügt und tippst auf <span class="ui">Reihenfolge vorschlagen</span>. Die App setzt die kleinste an den Anfang. Dann tippst du auf <span class="ui">Mit Trainern teilen (Link)</span> und schickst die Einheit an deinen Trainerkollegen.</p></div>
+<div class="figs p"><figure><img src="/guide/img/draft-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Entwurf: die Übungen in Reihenfolge, Reihenfolge vorschlagen und mit Trainern teilen"></figure></div>
+</section>
+<section class="g card" id="de-tavle"><h2><span class="n">11.</span>Eine eigene Tafel erstellen</h2>
+<p>Im Tab <b>Tafel</b> machst du eigene Taktiken und Übungen. Du verschiebst Spieler und Ball, Schritt für Schritt, und spielst es als Animation ab.</p>
+<h3>So geht’s</h3><ol><li>Öffne <span class="ui">Tafel</span> und tippe auf <span class="ui">Neue Tafel</span>.</li><li>Wähl <span class="ui">7er</span>, <span class="ui">9er</span> oder <span class="ui">11er</span> oder <span class="ui">Eigene</span>, wenn du Spielfeld, Tore und Spielerzahl selbst wählen willst.</li><li>Zieh einen Spieler oder den Ball, wohin du willst. <span class="ui">+ Schritt</span> macht den nächsten Schritt, und dort verschiebst du, was sich ändern soll. Die App zeichnet die Pfeile für Läufe und Pässe.</li><li>Mit <span class="ui">Pfeil</span>, <span class="ui">Ring</span> und <span class="ui">Material</span> zeichnest du Läufe, zeigst auf Raum und stellst Hütchen, Tore und Zonen auf.</li><li>Tippe auf <span class="ui">Abspielen</span>, um die Schritte als Animation anzusehen. Alles wird automatisch auf dem Telefon gespeichert.</li><li>Die Taste mit den Reglern oben (<span class="ui">Aufbau</span>) enthält unter anderem <span class="ui">Text und Kernpunkt</span>, <span class="ui">Teams, Farben und Scheiben</span> und <span class="ui">Tore, Zähler und Uhr</span>.</li></ol>
+<div class="ex"><b>Beispiel</b><p>Du willst eine Überzahl auf dem Flügel in einem 7er zeigen. Schritt 1: die Startaufstellung. Schritt 2: Zieh den Außenverteidiger hoch und lass den Flügelspieler nach innen gehen. Tippe auf <span class="ui">Abspielen</span> und schreib einen kurzen Text zum Schritt: „Zwei gegen einen auf dem Flügel.“</p></div>
+<p>Aus einer Übung heraus kannst du auf <span class="ui">Aus der Übung eine Tafel erstellen</span> tippen. Du bekommst eine eigene Kopie unter <span class="ui">Meine Tafeln</span>, die du frei ändern kannst. Die Übung selbst ändert sich nicht. Wenn du vergessen hast, wie es geht, tippe oben in der Tafel auf das Fragezeichen.</p>
+<div class="figs p"><figure><img src="/guide/img/newboard-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Neue Tafel: 7er, 9er, 11er oder Eigene"></figure><figure><img src="/guide/img/boardedit-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Eine Tafel mit zwei Schritten und einem Pfeil"></figure><figure><img src="/guide/img/boardmenu-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Das Menü Aufbau in einer Tafel"></figure></div>
+<div class="vid"><h3>Sieh, wie man eine Übung baut</h3><video controls playsinline preload="none" poster="video/bygg-en-ovelse.jpg" src="video/bygg-en-ovelse.mp4" width="720" height="1600" aria-label="Sieh, wie man eine Übung baut"></video><p class="soon">Das Video kommt bald.</p><p class="vdesc">Video, 57 Sekunden, ohne Ton, Text auf Norwegisch: eine neue Tafel mit einem 4 gegen 2 in einem Quadrat. Die Spieler werden platziert, die Bewegung wird in fünf Schritten gezeichnet, die Tafel wird in 3D gezeigt und abgespielt, und am Ende wird sie als Link geteilt.</p></div>
+</section>
+<section class="g card" id="de-delt"><h2><span class="n">12.</span>Eine Tafel teilen</h2>
+<p>Du teilst eine Tafel als Link. Die ganze Tafel steckt im Link, also wird nichts bei uns gespeichert, und du brauchst kein Konto.</p>
+<h3>So geht’s</h3><ol><li>Öffne die Tafel, tippe auf <span class="ui">Aufbau</span> und dann auf <span class="ui">Tafel teilen …</span>. Du findest sie auch in der Zeile unter <span class="ui">Meine Tafeln</span>.</li><li>Wenn der Empfänger deinen Namen sehen soll, schalte <span class="ui">Meinen Namen zeigen</span> ein. Sie ist jedes Mal aus.</li><li>Tippe auf <span class="ui">Den Link teilen</span> und wähl, an wen du ihn senden willst.</li><li>Jeder mit dem Link kann die Tafel sehen. Teile nur Tafeln, die du selbst gemacht hast, und schreib keine persönlichen Angaben zu den Spielern.</li></ol>
+<div class="ex"><b>Beispiel</b><p>Du hast eine Tafel für das Spiel am Samstag gemacht. Tippe auf <span class="ui">Den Link teilen</span> und schick ihn in die Nachrichtengruppe des Teams. Alle mit der App tippen auf den Link und sehen die Tafel.</p></div>
+<div class="figs p"><figure><img src="/guide/img/share-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Tafel teilen: Meinen Namen zeigen, An Pitch Instincts senden und Den Link teilen"></figure></div>
+</section>
+<section class="g card" id="de-motta"><h2><span class="n">13.</span>Eine Tafel von einem anderen Trainer bekommen</h2>
+<p>Tippe auf den Link. Wenn du die App hast, öffnet er sich direkt in der App, und du siehst ein Bild der Startaufstellung.</p>
+<h3>So geht’s</h3><ol><li>Tippe auf den Link, den du bekommen hast.</li><li>Du siehst <span class="ui">Eine neue Tafel von einem Trainer</span>. Noch ist nichts gespeichert.</li><li>Tippe auf <span class="ui">In Meinen Tafeln speichern</span>, um sie zu behalten. Dann ist es deine eigene Kopie, und du kannst sie ändern und weiterteilen.</li><li>Wenn du die Tafel schon hast, kannst du sie öffnen oder auf <span class="ui">Weitere Kopie speichern</span> tippen.</li><li>Wenn du meinst, dass eine Tafel nicht geteilt werden sollte, tippe auf <span class="ui">Die Tafel melden</span>. Dann öffnet sich die Support-Seite.</li></ol>
+<div class="ex"><b>Beispiel</b><p>Dein Trainerkollege schickt einen Link in einer Nachricht. Du tippst darauf, siehst die Startaufstellung und tippst auf <span class="ui">In Meinen Tafeln speichern</span>. Die Tafel liegt unter <span class="ui">Meine Tafeln</span> mit dem Hinweis „Von einem anderen Trainer“.</p></div>
+<p>Wenn du die App nicht hast, öffnet sich eine Seite, die die Startaufstellung zeigt und auf den App Store und Google Play verlinkt.</p>
+
+</section>
+<section class="g card" id="de-send"><h2><span class="n">14.</span>Eine Tafel an Pitch Instincts senden</h2>
+<p>Wenn du eine Tafel gemacht hast, die andere Trainer bekommen sollten, kannst du sie uns schicken. Das ist völlig freiwillig, und du brauchst kein Konto.</p>
+<h3>So geht’s</h3><ol><li>Öffne die Tafel, tippe auf <span class="ui">Aufbau</span>, <span class="ui">Tafel teilen …</span> und dann auf <span class="ui">An Pitch Instincts senden …</span>.</li><li>Setz die Haken dafür, dass du die Tafel selbst gemacht hast und dass Pitch Instincts sie öffentlich zeigen, andere sie nutzen lassen und sie anpassen darf. Du musst über 18 sein.</li><li>Wenn du genannt werden willst, schreib deinen Namen in <span class="ui">Name für die Nennung (optional)</span>. Ist das Feld leer, bist du anonym.</li><li>Die App öffnet deine E-Mail-App mit einer fertigen E-Mail. Du siehst sie und sendest sie selbst. Die App sendet nichts.</li><li>Lies <span class="ui">Bedingungen für Einsendungen</span>, bevor du sendest. Wir sehen die Tafeln durch, und nicht alle werden aufgenommen.</li></ol>
+<div class="ex"><b>Beispiel</b><p>Du hast eine schöne Tafel für den Aufbau vom Torwart gemacht. Du setzt die Haken, schreibst „Kari, Beispiel-FC“ ins Namensfeld und sendest die E-Mail. Wird sie aufgenommen, steht dein Name neben der Tafel.</p></div>
+<p><a href="/support/#de-terms">Die Bedingungen für Einsendungen lesen</a></p>
+<div class="figs p"><figure><img src="/guide/img/send-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="An Pitch Instincts senden: zwei Kästchen zum Anhaken, optionaler Name und E-Mail"></figure></div>
+</section>
+<section class="g card" id="de-sprak"><h2><span class="n">15.</span>Sprache</h2>
+<p>Die App folgt der Sprache des Telefons. Sie gibt es auf Norwegisch, Englisch, Portugiesisch (Brasilien), Italienisch, Spanisch, Französisch, Schwedisch, Dänisch, Deutsch, Finnisch, Japanisch und Nordsamisch. Du kannst auch selbst wählen.</p>
+<h3>So geht’s</h3><ol><li>Tippe oben rechts in Übungen auf <span class="ui">⋯</span>. Es öffnet sich <span class="ui">Mehr</span>.</li><li>Tippe auf <span class="ui">Sprache</span> und wähl die Sprache.</li><li>Schließ die App ganz und öffne sie neu, dann ist die Sprache gewechselt.</li><li>In <span class="ui">Mehr</span> findest du außerdem <span class="ui">Teamfarben</span>, <span class="ui">Prinzipien lesen</span>, <span class="ui">Feedback senden</span> und <span class="ui">Übung vorschlagen</span>.</li></ol>
+<div class="ex"><b>Beispiel</b><p>Du trainierst ein Team mit Spielern, die Englisch sprechen. Wähl <span class="ui">English</span> unter <span class="ui">Sprache</span>, und alle Texte, Coaching-Punkte und Tasten sind auf Englisch.</p></div>
+<div class="figs p"><figure><img src="/guide/img/more-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Mehr: Sprache, Teamfarben, die Prinzipien und Feedback"></figure></div>
+</section>
+<section class="g card" id="de-tips"><h2><span class="n">16.</span>Tipps für den Platz</h2>
+<p>Ein paar Gewohnheiten, die die App im Training leicht zu benutzen machen.</p>
+<h3>Tipps</h3><ul><li>Bereite die Einheit zu Hause vor. Die App funktioniert ohne Internet, auch auf dem Platz.</li><li>Dreh das Telefon quer, wenn du am meisten nutzen willst: die Spieler, die Tasten, 3D und Erklären.</li><li>Schick die Übung vor dem Training mit <span class="ui">Übung teilen</span> an die Spieler, dann kommen sie vorbereitet.</li><li>Markiere die Übungen, die du oft nutzt, mit einem Stern und schalte <span class="ui">Nur Favoriten</span> ein.</li><li>Nutz <span class="ui">Erklären</span> in der Pause, um zu zeigen, was du meinst, statt es zu erklären.</li><li>Das Alter ist ein Vorschlag. Schau, was die Übung den Spielern beibringt, und wähl danach.</li></ul>
+
+</section>
+<div class="card pad"><h2>Brauchst du Hilfe?</h2><p>Wenn du die Antwort hier nicht findest, gibt es mehr auf der Support-Seite. Von dort kannst du uns auch schreiben.</p><a class="btn" href="/support/#de">Zum Support</a></div>
+<footer><a href="/">Pitch Instincts</a> · <a href="/support/">Support</a> · <a href="/privacy/">Datenschutz</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
+</div>
+
+<div class="L" id="fi" lang="fi">
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Kieli"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="sv" lang="sv" aria-label="Svenska" href="#sv"><span>SV</span></a><a data-l="da" lang="da" aria-label="Dansk" href="#da"><span>DA</span></a><a data-l="de" lang="de" aria-label="Deutsch" href="#de"><span>DE</span></a><span class="on" aria-current="true" lang="fi"><span>FI</span></span><a data-l="ja" lang="ja" aria-label="日本語" href="#ja"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Kieli: Suomi"><span class="cur"><span>FI</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><a data-l="sv" lang="sv" href="#sv">Svenska</a><a data-l="da" lang="da" href="#da">Dansk</a><a data-l="de" lang="de" href="#de">Deutsch</a><span class="on" aria-current="true" lang="fi">Suomi</span><a data-l="ja" lang="ja" href="#ja">日本語</a></p></div></details></nav></div>
+<h1>Näin käytät sovellusta</h1>
+<p class="lead">Lyhyt opas valmentajalle. Jokaisessa toiminnossa on selitys, muutama vaihe, esimerkki ja kuva. Versiolle 1.28.</p>
+<p class="note">Kuvat ovat iPhonesta ja näyttävät sovelluksen englanniksi. Sovellus on saatavilla myös Androidille.</p>
+<nav class="toc card" aria-label="Sisältö"><h2>Sisältö</h2><ol>
+<li><a href="#fi-start">Aloittaminen</a></li>
+<li><a href="#fi-finn">Löydä sopivat harjoitteet</a></li>
+<li><a href="#fi-se">Katso harjoitetta</a></li>
+<li><a href="#fi-spiller">Katso, mitä pelaaja näkee</a></li>
+<li><a href="#fi-knapper">Valmentaja ja muut painikkeet</a></li>
+<li><a href="#fi-hvaom">Entä jos? Siirrä pelaajaa</a></li>
+<li><a href="#fi-tredd">Katso harjoite 3D:nä</a></li>
+<li><a href="#fi-undervis">Opeta: siirrä pelaajia ja palloa</a></li>
+<li><a href="#fi-okt">Valmis harjoitus</a></li>
+<li><a href="#fi-utkast">Luonnos ja tallennetut harjoitukset</a></li>
+<li><a href="#fi-tavle">Tee oma taulu</a></li>
+<li><a href="#fi-delt">Jaa taulu</a></li>
+<li><a href="#fi-motta">Saa taulu toiselta valmentajalta</a></li>
+<li><a href="#fi-send">Lähetä taulu Pitch Instinctsille</a></li>
+<li><a href="#fi-sprak">Kieli</a></li>
+<li><a href="#fi-tips">Vinkkejä kentälle</a></li>
+</ol></nav>
+<section class="g card" id="fi-start"><h2><span class="n">1.</span>Aloittaminen</h2>
+<p>Sovelluksessa on alhaalla viisi välilehteä. Kohdassa <b>Harjoitteet</b> löydät harjoitteita ja katsot niitä. <b>Valmis harjoitus</b> kokoaa sinulle harjoituksen. <b>Luonnos</b> on harjoitus, jota rakennat juuri nyt, ja <b>Tallennetut harjoitukset</b> ovat ne, jotka olet tallentanut. Kohdassa <b>Taulu</b> teet omia tauluja.</p>
+<h3>Näin teet</h3><ol><li>Kun avaat sovelluksen ensimmäisen kerran, saat minuutin mittaisen kierroksen.</li><li>Nähdäksesi sen uudelleen napauta oikealta ylhäältä Harjoitteissa <span class="ui">⋯</span> ja sitten <span class="ui">Näytä kierros</span>.</li><li>Kaikki on sovelluksessa. Et tarvitse tiliä, ja se toimii ilman internetiä.</li></ol>
+<div class="ex"><b>Esimerkki</b><p>Olet kentällä tuntia ennen harjoituksia. Avaa <span class="ui">Harjoitteet</span>, etsi harjoite ja napauta <span class="ui">Lisää</span>. Se on nyt kohdassa <span class="ui">Luonnos</span>, valmiina tallennettavaksi.</p></div>
+<div class="figs p"><figure><img src="/guide/img/tour-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Kierros: puhekupla, jossa lukee ”Välilehdet”, ja viisi välilehteä"></figure></div>
+</section>
+<section class="g card" id="fi-finn"><h2><span class="n">2.</span>Löydä sopivat harjoitteet</h2>
+<p>Lista näyttää vain sen, mikä sopii sinulle. Valitse ylhäältä teema ja avaa <span class="ui">Suodattimet</span> rajataksesi lisää.</p>
+<h3>Näin teet</h3><ol><li>Valitse teema: <span class="ui">Hyökkäys</span>, <span class="ui">Puolustus</span>, <span class="ui">Tilanteenvaihto</span> tai <span class="ui">Yksilö</span>.</li><li>Napauta <span class="ui">Suodattimet</span>. Valitse periaate, kuinka monta <span class="ui">Pelaajat</span> sinulla on ja kuinka iso <span class="ui">Kenttä</span> sinulla on.</li><li><span class="ui">Suositusikä</span> on ehdotus, ei raja. Valmentaja voi hyvin käyttää harjoitetta, joka on tehty vanhemmille pelaajille.</li><li>Kohdassa <span class="ui">Näytä</span> voit valita esimerkiksi vain harjoitteet, joissa on vastustaja. Kirjoita hakukenttään hakeaksesi nimiä ja asetelmia.</li><li>Kytke päälle <span class="ui">Vain suosikit</span> nähdäksesi vain tähdellä merkitsemäsi.</li></ol>
+<div class="ex"><b>Esimerkki</b><p>Sinulla on 8 pelaajaa, 12–13-vuotiaita, ja haluat harjoitella puolustamista. Valitse <span class="ui">Puolustus</span>, aseta <span class="ui">Pelaajat</span> arvoon 8 ja <span class="ui">Suositusikä</span> arvoon 12–13. Listassa lukee ”7 / 168 harjoitetta”, ja käyt ne seitsemän läpi.</p></div>
+<div class="figs p"><figure><img src="/guide/img/filter-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Suodattimet kohdassa Harjoitteet: teema, periaate, pelaajat, kenttä ja suositusikä"></figure></div>
+</section>
+<section class="g card" id="fi-se"><h2><span class="n">3.</span>Katso harjoitetta</h2>
+<p>Napauta harjoitetta. Piirroksen alla toistat, pysäytät ja etenet vaihe kerrallaan. Alempana ovat asetelma, coaching-kohdat ja periaatteet, joita harjoite harjoittaa.</p>
+<h3>Näin teet</h3><ol><li>Napauta play katsoaksesi harjoitetta. <span class="ui">1×</span> muuttaa nopeutta.</li><li>Napauta numeron vieressä olevia nuolia edetäksesi yhden vaiheen kerrallaan tai vedä viivaa kelataksesi.</li><li>Pyyhkäise vasemmalle tai oikealle siirtyäksesi listan seuraavaan harjoitteeseen.</li><li>Napauta ylhäältä tähteä tehdäksesi siitä suosikin. <span class="ui">Lisää</span> lisää sen harjoitukseesi.</li><li><span class="ui">Jaa harjoite</span> lähettää linkin. Se, joka saa sen, avaa harjoitteen omassa sovelluksessaan.</li></ol>
+<div class="ex"><b>Esimerkki</b><p>Harjoitteessa ”5v2-rondo – suojaa tötsä” sininen pelaa renkaan ympärillä, ja kaksi punaista pitää pallon ja tötsän välisen linjan kiinni. Lue coaching-kohdat, kuten ”Seiso linjalla” ja ”Katso ennen kuin pallo tulee”, ja toista uudelleen etsien juuri niitä.</p></div>
+<div class="figs p"><figure><img src="/guide/img/exercise-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Avattu harjoite: piirros, teksti ja toisto"></figure><figure><img src="/guide/img/points-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Coaching-kohdat ja periaatteet, joita harjoite harjoittaa"></figure></div>
+<div class="vid"><h3>Katso harjoite syöttölaskurin kanssa</h3><video controls playsinline preload="none" poster="video/se-en-ovelse.jpg" src="video/se-en-ovelse.mp4" width="720" height="1600" aria-label="Katso harjoite syöttölaskurin kanssa"></video><p class="soon">Video tulossa pian.</p><p class="vdesc">Video, 34 sekuntia, ei ääntä, teksti norjaksi: harjoite avataan ja toistetaan. Kentän kulmassa oleva laskuri laskee syötöt kolmeen ja muuttuu keltaiseksi. Lopuksi näytetään coaching-kohdat.</p></div>
+</section>
+<section class="g card" id="fi-spiller"><h2><span class="n">4.</span>Katso, mitä pelaaja näkee</h2>
+<p>Käännä puhelin sivuttain, niin harjoite täyttää näytön. Napauta pelaajaa. Näet, minne hänen kehonsa osoittaa, mitä hän näkee ja mikä juoksu sopii.</p>
+<h3>Näin teet</h3><ol><li>Käännä puhelin sivuttain.</li><li>Napauta pelaajaa. Hänen näkökenttänsä näkyy kiilana, ja teksti kertoo, mitä hänen pitäisi katsoa.</li><li>Oikealla kytket näkymät päälle ja pois: <span class="ui">Katse ja keho</span>, <span class="ui">Liike</span>, <span class="ui">Etäisyys vastustajiin</span> ja <span class="ui">Etäisyys palloon</span>.</li><li>Napauta <span class="ui">Selite</span>, jos mietit, mitä väri tai viiva tarkoittaa.</li></ol>
+<div class="ex"><b>Esimerkki</b><p>Napauta rondossa sinistä 2:ta. Näkökenttä näyttää, kuinka paljon ruudusta hän näkee nyt, ja teksti kertoo, mihin suuntaan hänen kannattaa kääntyä nähdäkseen enemmän ennen kuin pallo tulee.</p></div>
+<div class="figs l"><figure><img src="/guide/img/player-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Pelaaja on valittu: näkökenttä ja teksti siitä, mitä hän näkee"></figure></div>
+</section>
+<section class="g card" id="fi-knapper"><h2><span class="n">5.</span>Valmentaja ja muut painikkeet</h2>
+<p>Oikealla olevat painikkeet näyttävät enemmän siitä, mitä tapahtuu. Valitset itse, mitkä siellä ovat: napauta hammasratasta (<span class="ui">Asetukset</span>) ja valitse painikkeet.</p>
+<h3>Näin teet</h3><ol><li><span class="ui">Valmentaja</span>: harjoite pysähtyy juuri ennen kuin jokin onnistuu, ja kortti kertoo, mitä sinun pitää katsoa. Kun harjoite pyörii, valmentaja sanoo, kun pelaajat tekevät jotain oikein.</li><li><span class="ui">Pallo riistetty</span>: rengas näyttää, kuka voittaa pallon, kun joukkue menettää sen.</li><li><span class="ui">Syöttövarjot</span>: tumma kiila painostajan takana näyttää, ketä ei juuri nyt voi tavoittaa syötöllä.</li><li><span class="ui">Ylivoima</span> ja <span class="ui">Pallon ympärillä</span> näyttävät, kuinka monta kummallakin joukkueella on pallon ympärillä, ottelua muistuttavissa harjoitteissa.</li><li>Hammasrattaassa voit myös kytkeä äänen ja värinän päälle ja pois.</li></ol>
+<div class="ex"><b>Esimerkki</b><p>Kytke <span class="ui">Valmentaja</span> päälle ja napauta play. Harjoite pysähtyy juuri ennen kuin sininen 3 pelaa syötön, ja kortti kysyy: onko linja vapaa? Napauta play uudelleen ja katso, mitä tapahtuu.</p></div>
+<div class="figs l"><figure><img src="/guide/img/coach-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Valmentaja-painike on päällä: viesti vahvistaa, että pallo tuli pelaajalle, joka oli pelattavissa"></figure></div>
+</section>
+<section class="g card" id="fi-hvaom"><h2><span class="n">6.</span>Entä jos? Siirrä pelaajaa</h2>
+<p>Harjoitteen voi pysäyttää, kun siirrät pelaajaa ja katsot, mikä muuttuu. Se on hyvä tapa ymmärtää tilaa ja aikaa.</p>
+<h3>Näin teet</h3><ol><li>Käännä puhelin sivuttain ja napauta pelaajaa.</li><li>Vedä pelaaja toiseen paikkaan.</li><li>Paneeli kertoo, kuinka pitkälle siirsit hänet, kuinka lähellä lähin vastustaja on nyt ja kuinka paljon hän näkee.</li><li>Napauta <span class="ui">Palauta</span> asettaaksesi kaikki takaisin.</li></ol>
+<div class="ex"><b>Esimerkki</b><p>Vedä sinistä 2:ta kohti keskustaa. Paneeli näyttää, että lähin vastustaja siirtyy 5,1 metristä 2,7 metriin ja että hän näkee 49 % ruudusta 84 %:n sijaan. Siinä ei ole viisasta seistä.</p></div>
+<div class="figs l"><figure><img src="/guide/img/whatif-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Entä jos?: pelaajaa on siirretty, ja paneeli näyttää etäisyyden ja sen, kuinka paljon hän näkee"></figure></div>
+</section>
+<section class="g card" id="fi-tredd"><h2><span class="n">7.</span>Katso harjoite 3D:nä</h2>
+<p>3D-puhelimissa kenttä näkyy 3D:nä, kun käännät puhelimen sivuttain. Pelaajat juoksevat ja katsovat ympärilleen kuten 2D:ssä, ja neuvot ja säännöt ovat samat.</p>
+<h3>Näin teet</h3><ol><li>Käännä puhelin sivuttain. Kenttä näkyy 3D:nä itsestään.</li><li>Napauta vasemmalta ylhäältä <span class="ui">3D</span> vaihtaaksesi 2D:hen ja uudelleen palataksesi 3D:hen.</li><li>Napauta alhaalta <span class="ui">Painikkeet</span> valitaksesi kameran: <span class="ui">TV</span> seuraa palloa, ja voit katsoa myös sivurajalta tai pelaajan silmin.</li><li>Nipistä zoomataksesi ja vedä siirtääksesi näkymää. Kaksoisnapauta nähdäksesi koko kentän uudelleen.</li></ol>
+<div class="ex"><b>Esimerkki</b><p>Valitse kamera <span class="ui">Pelaaja</span> ja valitse sininen 6. Nyt näet rondon niin kuin hän sen näkee ja voit nähdä, onko hänellä aikaa ja tilaa ennen kuin pallo tulee.</p></div>
+<p>Jos 3D ei ole päällä, puhelimessa ei ole 3D-näkymää, ja käytät 2D:tä kuten ennenkin. Pystyasennossa se on aina 2D.</p>
+<div class="figs l"><figure><img src="/guide/img/threed-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Harjoite 3D:nä TV-kameralla"></figure><figure><img src="/guide/img/threedcam-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Kameravalinnat 3D:ssä: TV, sivuraja, pelaaja ja zoom"></figure></div>
+</section>
+<section class="g card" id="fi-undervis"><h2><span class="n">8.</span>Opeta: siirrä pelaajia ja palloa</h2>
+<p>Jos haluat näyttää pelaajille jotakin, siirrä heitä itse. Harjoite jäätyy, ja siirrät pelaajia ja palloa minne haluat.</p>
+<h3>Näin teet</h3><ol><li>Käännä puhelin sivuttain ja napauta alhaalta käsipainiketta (<span class="ui">Opeta</span>). Kenttä saa keltaiset kehykset.</li><li>Vedä pelaaja sinne, minne haluat. Vedä pallo toiselle pelaajalle tai jätä se vapaaksi.</li><li><span class="ui">Kumoa</span> ja <span class="ui">Tee uudelleen</span> vievät sinut askeleen taakse- ja eteenpäin. <span class="ui">Palauta</span> asettaa kaiken kuten piirroksessa.</li><li>Napauta <span class="ui">Tehty</span>, kun olet valmis.</li></ol>
+<div class="ex"><b>Esimerkki</b><p>Haluat näyttää, mitä tapahtuu, jos pallo nostetaan puolustuksen taakse: laita pallo toiselle pelaajalle ja napauta laitapelaajaa nähdäksesi, mitä hän näkee uudesta paikasta.</p></div>
+<p>Mitään ei tallenneta: asetelma katoaa, kun kytket Opeta pois tai vaihdat harjoitetta.</p>
+<div class="figs l"><figure><img src="/guide/img/teach-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Opeta on päällä: keltainen kehys, Tehty-painike ja kumoa-painikkeet"></figure></div>
+</section>
+<section class="g card" id="fi-okt"><h2><span class="n">9.</span>Valmis harjoitus</h2>
+<p>Tarvitsetko harjoituksen nopeasti? Valitse teema ja aika, niin sovellus kokoaa harjoituksen, joka rakentuu vähitellen.</p>
+<h3>Näin teet</h3><ol><li>Avaa <span class="ui">Valmis harjoitus</span>.</li><li>Valitse <span class="ui">Teema</span>, kuinka monta minuuttia sinulla on, kuinka monta <span class="ui">Pelaajat</span> ja kuinka iso <span class="ui">Kenttä</span>.</li><li>Saat muutaman harjoitteen, jotka rakentuvat, ja lopuksi vapaata peliä. Napauta harjoitetta nähdäksesi sen.</li><li>Kohdassa <span class="ui">Painopiste</span> on kysymyksiä ja lauseita, joita voit käyttää valmentajana.</li><li>Haluatko jotain muuta? Napauta <span class="ui">Toinen ehdotus</span>. Napauta <span class="ui">Käytä luonnoksena</span> jatkaaksesi harjoituksen työstämistä.</li></ol>
+<div class="ex"><b>Esimerkki</b><p>Teema ”Pelin vaihto: heikommalle puolelle”, 60 minuuttia ja 8 pelaajaa antavat 15 minuuttia aktivointia, 25 minuuttia periaateosaa ja 20 minuuttia vapaata peliä, 4 vastaan 4.</p></div>
+<div class="figs p"><figure><img src="/guide/img/ready-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Valmis harjoitus: teema, aika, pelaajat ja harjoitus, joka rakentuu"></figure></div>
+</section>
+<section class="g card" id="fi-utkast"><h2><span class="n">10.</span>Luonnos ja tallennetut harjoitukset</h2>
+<p>Se, minkä lisäät kohdalla <span class="ui">Lisää</span>, päätyy kohtaan <span class="ui">Luonnos</span>. Siellä kokoat harjoituksen ja tallennat sen.</p>
+<h3>Näin teet</h3><ol><li>Lisää enintään kuusi harjoitetta kohdasta Harjoitteet.</li><li>Napauta kohdassa <span class="ui">Luonnos</span> <span class="ui">Ehdota järjestystä</span>: pienin harjoite ensin ja peli viimeisenä. Vedä harjoitteet haluamaasi järjestykseen.</li><li><span class="ui">Tallenna harjoitus</span> tallentaa sen kohtaan <span class="ui">Tallennetut harjoitukset</span>.</li><li><span class="ui">Jaa valmentajille (linkki)</span> lähettää koko harjoituksen. Vastaanottaja avaa sen omassa sovelluksessaan.</li></ol>
+<div class="ex"><b>Esimerkki</b><p>Olet lisännyt kaksi harjoitetta ja napautat <span class="ui">Ehdota järjestystä</span>. Sovellus laittaa pienimmän ensin. Sitten napautat <span class="ui">Jaa valmentajille (linkki)</span> ja lähetät harjoituksen valmentajakollegallesi.</p></div>
+<div class="figs p"><figure><img src="/guide/img/draft-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Luonnos: harjoitteet järjestyksessä, ehdota järjestystä ja jaa valmentajille"></figure></div>
+</section>
+<section class="g card" id="fi-tavle"><h2><span class="n">11.</span>Tee oma taulu</h2>
+<p>Välilehdellä <b>Taulu</b> teet omia taktiikoita ja harjoitteita. Siirrät pelaajia ja palloa vaihe vaiheelta ja toistat sen animaationa.</p>
+<h3>Näin teet</h3><ol><li>Avaa <span class="ui">Taulu</span> ja napauta <span class="ui">Uusi taulu</span>.</li><li>Valitse <span class="ui">7v7</span>, <span class="ui">9v9</span> tai <span class="ui">11v11</span> tai <span class="ui">Oma</span>, jos haluat valita kentän, maalit ja pelaajamäärän itse.</li><li>Vedä pelaaja tai pallo minne haluat. <span class="ui">+ Vaihe</span> tekee seuraavan vaiheen, ja siellä siirrät sen, minkä pitää muuttua. Sovellus piirtää nuolet juoksuille ja syötöille.</li><li>Työkaluilla <span class="ui">Nuoli</span>, <span class="ui">Rengas</span> ja <span class="ui">Välineet</span> piirrät juoksuja, osoitat tilaa ja asetat esiin tötsiä, maaleja ja alueita.</li><li>Napauta <span class="ui">Toista</span> nähdäksesi vaiheet animaationa. Kaikki tallentuu automaattisesti puhelimeen.</li><li>Ylhäällä oleva liukusäätimillä varustettu painike (<span class="ui">Järjestely</span>) sisältää muun muassa kohdat <span class="ui">Teksti ja pointti</span>, <span class="ui">Joukkueet, värit ja kiekot</span> ja <span class="ui">Maalit, laskuri ja kello</span>.</li></ol>
+<div class="ex"><b>Esimerkki</b><p>Haluat näyttää ylivoiman laidalla 7v7-pelissä. Vaihe 1: aloitusasetelma. Vaihe 2: siirrä laitapuolustaja ylös ja anna laitapelaajan mennä sisään. Napauta <span class="ui">Toista</span> ja kirjoita vaiheelle lyhyt teksti: ”Kaksi yhtä vastaan laidalla.”</p></div>
+<p>Harjoitteesta voit napauttaa <span class="ui">Tee harjoitteesta taulu</span>. Saat oman kopion kohtaan <span class="ui">Omat taulut</span>, jota voit muokata vapaasti. Itse harjoite ei muutu. Jos olet unohtanut, miten, napauta kysymysmerkkiä taulun yläreunassa.</p>
+<div class="figs p"><figure><img src="/guide/img/newboard-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Uusi taulu: 7v7, 9v9, 11v11 tai Oma"></figure><figure><img src="/guide/img/boardedit-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Taulu, jossa on kaksi vaihetta ja nuoli"></figure><figure><img src="/guide/img/boardmenu-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Järjestely-valikko taulussa"></figure></div>
+<div class="vid"><h3>Katso, miten harjoite rakennetaan</h3><video controls playsinline preload="none" poster="video/bygg-en-ovelse.jpg" src="video/bygg-en-ovelse.mp4" width="720" height="1600" aria-label="Katso, miten harjoite rakennetaan"></video><p class="soon">Video tulossa pian.</p><p class="vdesc">Video, 57 sekuntia, ei ääntä, teksti norjaksi: uusi taulu, jossa 4 vastaan 2 neliössä. Pelaajat asetetaan paikoilleen, liike piirretään viidessä vaiheessa, taulu näytetään 3D:nä ja toistetaan, ja lopuksi se jaetaan linkkinä.</p></div>
+</section>
+<section class="g card" id="fi-delt"><h2><span class="n">12.</span>Jaa taulu</h2>
+<p>Jaat taulun linkkinä. Koko taulu on linkissä, joten mitään ei tallenneta meille, eikä sinun tarvitse tiliä.</p>
+<h3>Näin teet</h3><ol><li>Avaa taulu, napauta <span class="ui">Järjestely</span> ja sitten <span class="ui">Jaa taulu …</span>. Löydät sen myös kohdan <span class="ui">Omat taulut</span> rivistä.</li><li>Jos haluat vastaanottajan näkevän nimesi, kytke päälle <span class="ui">Näytä nimeni</span>. Se on pois päältä joka kerta.</li><li>Napauta <span class="ui">Jaa linkki</span> ja valitse, kenelle lähetät sen.</li><li>Kuka tahansa, jolla on linkki, voi nähdä taulun. Jaa vain itse tekemiäsi tauluja äläkä kirjoita pelaajista henkilötietoja.</li></ol>
+<div class="ex"><b>Esimerkki</b><p>Olet tehnyt taulun lauantain ottelua varten. Napauta <span class="ui">Jaa linkki</span> ja lähetä se joukkueen viestiryhmään. Kaikki, joilla on sovellus, napauttavat linkkiä ja näkevät taulun.</p></div>
+<div class="figs p"><figure><img src="/guide/img/share-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Jaa taulu: Näytä nimeni, Lähetä Pitch Instinctsille ja Jaa linkki"></figure></div>
+</section>
+<section class="g card" id="fi-motta"><h2><span class="n">13.</span>Saa taulu toiselta valmentajalta</h2>
+<p>Napauta linkkiä. Jos sinulla on sovellus, se aukeaa suoraan sovellukseen, ja näet kuvan aloitusasetelmasta.</p>
+<h3>Näin teet</h3><ol><li>Napauta saamaasi linkkiä.</li><li>Näet <span class="ui">Valmentajan uusi taulu</span>. Mitään ei ole vielä tallennettu.</li><li>Napauta <span class="ui">Tallenna kohtaan Omat taulut</span> säilyttääksesi sen. Silloin se on oma kopiosi, ja voit muokata sitä ja jakaa sen eteenpäin.</li><li>Jos sinulla on taulu jo ennestään, voit avata sen tai napauttaa <span class="ui">Tallenna toinen kopio</span>.</li><li>Jos mielestäsi taulua ei pitäisi jakaa, napauta <span class="ui">Ilmoita taulusta</span>. Tukisivu aukeaa.</li></ol>
+<div class="ex"><b>Esimerkki</b><p>Valmentajakollegasi lähettää linkin viestissä. Napautat sitä, näet aloitusasetelman ja napautat <span class="ui">Tallenna kohtaan Omat taulut</span>. Taulu on kohdassa <span class="ui">Omat taulut</span> merkillä ”Toiselta valmentajalta”.</p></div>
+<p>Jos sinulla ei ole sovellusta, aukeaa sivu, joka näyttää aloitusasetelman ja sisältää linkit App Storeen ja Google Playhin.</p>
+
+</section>
+<section class="g card" id="fi-send"><h2><span class="n">14.</span>Lähetä taulu Pitch Instinctsille</h2>
+<p>Jos olet tehnyt taulun, jonka mielestäsi muiden valmentajien pitäisi saada, voit lähettää sen meille. Se on täysin vapaaehtoista, eikä sinun tarvitse tiliä.</p>
+<h3>Näin teet</h3><ol><li>Avaa taulu, napauta <span class="ui">Järjestely</span>, <span class="ui">Jaa taulu …</span> ja sitten <span class="ui">Lähetä Pitch Instincts -tiimille …</span>.</li><li>Rastita, että olet tehnyt taulun itse ja että Pitch Instincts saa näyttää sen julkisesti, antaa muiden käyttää sitä ja muokata sitä. Sinun täytyy olla yli 18-vuotias.</li><li>Jos haluat tulla mainituksi, kirjoita nimesi kenttään <span class="ui">Nimi maininnalle (valinnainen)</span>. Jos kenttä on tyhjä, olet nimetön.</li><li>Sovellus avaa sähköpostisovelluksesi valmiilla sähköpostilla. Näet sen ja lähetät sen itse. Sovellus ei lähetä mitään.</li><li>Lue <span class="ui">Lähetysehdot</span> ennen kuin lähetät. Käymme taulut läpi, eikä kaikkia oteta mukaan.</li></ol>
+<div class="ex"><b>Esimerkki</b><p>Olet tehnyt hienon taulun pelinrakennukseen maalivahdilta. Rastitat ruudut, kirjoitat nimikenttään ”Kari, Esimerkki FC” ja lähetät sähköpostin. Jos se otetaan mukaan, nimesi näkyy taulun vieressä.</p></div>
+<p><a href="/support/#fi-terms">Lue lähetysten ehdot</a></p>
+<div class="figs p"><figure><img src="/guide/img/send-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Lähetä Pitch Instinctsille: kaksi rastitusruutua, valinnainen nimi ja sähköposti"></figure></div>
+</section>
+<section class="g card" id="fi-sprak"><h2><span class="n">15.</span>Kieli</h2>
+<p>Sovellus noudattaa puhelimen kieltä. Se on saatavilla norjaksi, englanniksi, portugaliksi (Brasilia), italiaksi, espanjaksi, ranskaksi, ruotsiksi, tanskaksi, saksaksi, suomeksi, japaniksi ja pohjoissaameksi. Voit myös valita itse.</p>
+<h3>Näin teet</h3><ol><li>Napauta oikealta ylhäältä Harjoitteissa <span class="ui">⋯</span>. Se avaa kohdan <span class="ui">Lisää</span>.</li><li>Napauta <span class="ui">Kieli</span> ja valitse kieli.</li><li>Sulje sovellus kokonaan ja avaa se uudelleen, niin kieli on vaihtunut.</li><li>Kohdasta <span class="ui">Lisää</span> löydät myös <span class="ui">Joukkueen värit</span>, <span class="ui">Lue periaatteet</span>, <span class="ui">Lähetä palaute</span> ja <span class="ui">Ehdota harjoitetta</span>.</li></ol>
+<div class="ex"><b>Esimerkki</b><p>Valmennat joukkuetta, jonka pelaajat puhuvat englantia. Valitse <span class="ui">English</span> kohdassa <span class="ui">Kieli</span>, niin kaikki tekstit, coaching-kohdat ja painikkeet ovat englanniksi.</p></div>
+<div class="figs p"><figure><img src="/guide/img/more-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Lisää: kieli, joukkueen värit, periaatteet ja palaute"></figure></div>
+</section>
+<section class="g card" id="fi-tips"><h2><span class="n">16.</span>Vinkkejä kentälle</h2>
+<p>Muutama tapa, joilla sovellus on helppo ottaa käyttöön harjoituksissa.</p>
+<h3>Vinkit</h3><ul><li>Valmistele harjoitus kotona. Sovellus toimii ilman internetiä, myös kentällä.</li><li>Käännä puhelin sivuttain, kun haluat käyttää eniten: pelaajat, painikkeet, 3D ja Opeta.</li><li>Lähetä harjoite pelaajille ennen harjoituksia kohdalla <span class="ui">Jaa harjoite</span>, niin he tulevat valmistautuneina.</li><li>Merkitse usein käyttämäsi harjoitteet tähdellä ja kytke päälle <span class="ui">Vain suosikit</span>.</li><li>Käytä <span class="ui">Opeta</span>-toimintoa tauolla näyttääksesi, mitä tarkoitat, sen sijaan että selittäisit.</li><li>Ikä on ehdotus. Katso, mitä harjoite opettaa pelaajille, ja valitse sen mukaan.</li></ul>
+
+</section>
+<div class="card pad"><h2>Tarvitsetko apua?</h2><p>Jos et löydä vastausta tästä, tukisivulla on lisää. Sieltä voit myös kirjoittaa meille.</p><a class="btn" href="/support/#fi">Siirry tukeen</a></div>
+<footer><a href="/">Pitch Instincts</a> · <a href="/support/">Tuki</a> · <a href="/privacy/">Tietosuoja</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
+</div>
+
+<div class="L" id="ja" lang="ja">
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="言語"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="sv" lang="sv" aria-label="Svenska" href="#sv"><span>SV</span></a><a data-l="da" lang="da" aria-label="Dansk" href="#da"><span>DA</span></a><a data-l="de" lang="de" aria-label="Deutsch" href="#de"><span>DE</span></a><a data-l="fi" lang="fi" aria-label="Suomi" href="#fi"><span>FI</span></a><span class="on" aria-current="true" lang="ja"><span>JA</span></span></div><details class="langmenu"><summary aria-label="言語: 日本語"><span class="cur"><span>JA</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><a data-l="sv" lang="sv" href="#sv">Svenska</a><a data-l="da" lang="da" href="#da">Dansk</a><a data-l="de" lang="de" href="#de">Deutsch</a><a data-l="fi" lang="fi" href="#fi">Suomi</a><span class="on" aria-current="true" lang="ja">日本語</span></p></div></details></nav></div>
+<h1>アプリの使い方</h1>
+<p class="lead">コーチのための短いガイドです。各機能に、説明、いくつかの手順、例、画像があります。バージョン1.28向けです。</p>
+<p class="note">画像はiPhoneのもので、アプリは英語で表示されています。アプリはAndroid版もあります。</p>
+<nav class="toc card" aria-label="目次"><h2>目次</h2><ol>
+<li><a href="#ja-start">はじめに</a></li>
+<li><a href="#ja-finn">合う練習メニューを探す</a></li>
+<li><a href="#ja-se">練習メニューを見る</a></li>
+<li><a href="#ja-spiller">選手に見えているものを見る</a></li>
+<li><a href="#ja-knapper">コーチとその他のボタン</a></li>
+<li><a href="#ja-hvaom">もしも？選手を動かす</a></li>
+<li><a href="#ja-tredd">練習メニューを3Dで見る</a></li>
+<li><a href="#ja-undervis">解説：選手とボールを動かす</a></li>
+<li><a href="#ja-okt">おすすめトレーニング</a></li>
+<li><a href="#ja-utkast">下書きと保存したトレーニング</a></li>
+<li><a href="#ja-tavle">自分のボードを作る</a></li>
+<li><a href="#ja-delt">ボードを共有する</a></li>
+<li><a href="#ja-motta">ほかのコーチからボードを受け取る</a></li>
+<li><a href="#ja-send">ボードをPitch Instinctsに送る</a></li>
+<li><a href="#ja-sprak">言語</a></li>
+<li><a href="#ja-tips">コートでのヒント</a></li>
+</ol></nav>
+<section class="g card" id="ja-start"><h2><span class="n">1.</span>はじめに</h2>
+<p>アプリの下部には5つのタブがあります。<b>練習メニュー</b>では練習メニューを探して見ることができます。<b>おすすめトレーニング</b>はトレーニングを自動で組み立てます。<b>下書き</b>は今作成中のトレーニング、<b>保存したトレーニング</b>は保存したものです。<b>作戦ボード</b>では自分のボードを作ります。</p>
+<h3>手順</h3><ol><li>アプリを初めて開くと、1分間のツアーが表示されます。</li><li>もう一度見るには、練習メニューの右上の<span class="ui">⋯</span>をタップし、続けて<span class="ui">ツアーを表示</span>をタップします。</li><li>すべてがアプリの中にあります。アカウントは不要で、インターネットなしで動作します。</li></ol>
+<div class="ex"><b>例</b><p>練習の1時間前にコートにいます。<span class="ui">練習メニュー</span>を開いて練習メニューを探し、<span class="ui">追加</span>をタップします。それは<span class="ui">下書き</span>に入り、保存できる状態になります。</p></div>
+<div class="figs p"><figure><img src="/guide/img/tour-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="ツアー：「タブ」と書かれた吹き出しと5つのタブ"></figure></div>
+</section>
+<section class="g card" id="ja-finn"><h2><span class="n">2.</span>合う練習メニューを探す</h2>
+<p>リストには、あなたに合うものだけが表示されます。上部でテーマを選び、<span class="ui">絞り込み</span>を開いてさらに絞り込みます。</p>
+<h3>手順</h3><ol><li>テーマを選びます：<span class="ui">攻撃</span>、<span class="ui">守備</span>、<span class="ui">切り替え</span>、<span class="ui">個人</span>。</li><li><span class="ui">絞り込み</span>をタップします。原則、<span class="ui">選手</span>の人数、<span class="ui">コート</span>の大きさを選びます。</li><li><span class="ui">おすすめの年代</span>は目安であり、上限ではありません。コーチは、もっと上の年代向けの練習メニューを使っても構いません。</li><li><span class="ui">表示</span>では、たとえば相手がいる練習メニューだけを選べます。検索欄に入力すると、名前やセットアップを検索できます。</li><li><span class="ui">お気に入りのみ</span>をオンにすると、星を付けたものだけが表示されます。</li></ol>
+<div class="ex"><b>例</b><p>12〜13歳の選手が8人いて、守備を練習したいとします。<span class="ui">守備</span>を選び、<span class="ui">選手</span>を8に、<span class="ui">おすすめの年代</span>を12〜13に設定します。リストには「168件中7件」と表示され、その7つを見ていきます。</p></div>
+<div class="figs p"><figure><img src="/guide/img/filter-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="練習メニューのフィルター：テーマ、原則、人数、コート、おすすめの年代"></figure></div>
+</section>
+<section class="g card" id="ja-se"><h2><span class="n">3.</span>練習メニューを見る</h2>
+<p>練習メニューをタップします。図の下で、再生、一時停止、ステップごとの移動ができます。さらに下には、セットアップ、コーチングポイント、その練習メニューが鍛える原則があります。</p>
+<h3>手順</h3><ol><li>再生をタップして練習メニューを見ます。<span class="ui">1×</span>で速度を変えられます。</li><li>数字の横の矢印をタップすると1ステップずつ進み、線をドラッグすると早送りや巻き戻しができます。</li><li>左右にスワイプすると、リストの次の練習メニューに移ります。</li><li>上部の星をタップすると、お気に入りになります。<span class="ui">追加</span>でトレーニングに入れます。</li><li><span class="ui">練習メニューを共有</span>でリンクを送ります。受け取った人は、自分のアプリで練習メニューを開きます。</li></ol>
+<div class="ex"><b>例</b><p>「5v2ロンド：コーンを守る」では、青がリングの周りでボールを回し、2人の赤がボールとコーンの間のラインを閉じ続けます。「ラインに立つ」や「ボールが来る前に見る」といったコーチングポイントを読み、まさにそこに注目してもう一度再生します。</p></div>
+<div class="figs p"><figure><img src="/guide/img/exercise-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="開いた練習メニュー：図、テキスト、再生"></figure><figure><img src="/guide/img/points-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="コーチングポイントと、その練習メニューが鍛える原則"></figure></div>
+<div class="vid"><h3>パスカウンター付きの練習メニューを見る</h3><video controls playsinline preload="none" poster="video/se-en-ovelse.jpg" src="video/se-en-ovelse.mp4" width="720" height="1600" aria-label="パスカウンター付きの練習メニューを見る"></video><p class="soon">動画は近日公開予定です。</p><p class="vdesc">動画、34秒、音声なし、テキストはノルウェー語：練習メニューを開いて再生します。コートの隅にあるカウンターがパスを3回まで数え、黄色に変わります。最後にコーチングポイントが表示されます。</p></div>
+</section>
+<section class="g card" id="ja-spiller"><h2><span class="n">4.</span>選手に見えているものを見る</h2>
+<p>スマートフォンを横向きにすると、練習メニューが画面いっぱいに表示されます。選手をタップします。体の向き、見えているもの、合うランが分かります。</p>
+<h3>手順</h3><ol><li>スマートフォンを横向きにします。</li><li>選手をタップします。視野がくさび形で表示され、何を見るべきかがテキストで示されます。</li><li>右側で表示のオンとオフを切り替えます：<span class="ui">視線と体の向き</span>、<span class="ui">動き</span>、<span class="ui">相手との距離</span>、<span class="ui">ボールとの距離</span>。</li><li>色や線の意味が分からないときは、<span class="ui">凡例</span>をタップします。</li></ol>
+<div class="ex"><b>例</b><p>ロンドで青の2をタップします。視野には、今そのエリアのどれだけが見えているかが表示され、テキストには、ボールが来る前により多く見るためにどちらを向くべきかが示されます。</p></div>
+<div class="figs l"><figure><img src="/guide/img/player-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="選手を選んだところ：視野と、見えているものについてのテキスト"></figure></div>
+</section>
+<section class="g card" id="ja-knapper"><h2><span class="n">5.</span>コーチとその他のボタン</h2>
+<p>右側のボタンは、起きていることをさらに詳しく表示します。どのボタンを置くかは自分で選べます。歯車（<span class="ui">設定</span>）をタップして、ボタンを選びます。</p>
+<h3>手順</h3><ol><li><span class="ui">コーチ</span>：何かが成功する直前に練習メニューが止まり、カードが見るべきポイントを示します。再生中は、選手が正しいことをしたときにコーチが知らせます。</li><li><span class="ui">ボール奪取</span>：チームがボールを失ったとき、リングが誰がボールを奪うかを示します。</li><li><span class="ui">カバーシャドウ</span>：プレスをかける選手の背後にある暗いくさび形が、今パスで届かない相手を示します。</li><li><span class="ui">数的優位</span>と<span class="ui">ボールの周り</span>は、試合に近い練習メニューで、ボールの周りに各チームが何人いるかを示します。</li><li>歯車では、音とバイブレーションのオンとオフも切り替えられます。</li></ol>
+<div class="ex"><b>例</b><p><span class="ui">コーチ</span>をオンにして再生をタップします。青の3がパスを出す直前に練習メニューが止まり、カードが「ラインは空いているか？」と問いかけます。もう一度再生をタップして、何が起きるか見てみましょう。</p></div>
+<div class="figs l"><figure><img src="/guide/img/coach-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="コーチボタンがオン：パスを受けられる状態の選手にボールが届いたことを、メッセージが確認している"></figure></div>
+</section>
+<section class="g card" id="ja-hvaom"><h2><span class="n">6.</span>もしも？選手を動かす</h2>
+<p>練習メニューを止めたまま、選手を動かして何が変わるかを見ることができます。スペースと時間を理解するのに役立ちます。</p>
+<h3>手順</h3><ol><li>スマートフォンを横向きにして、選手をタップします。</li><li>選手を別の場所にドラッグします。</li><li>パネルに、どれだけ動かしたか、最も近い相手が今どれだけ近いか、選手が何をどれだけ見ているかが表示されます。</li><li><span class="ui">元に戻す</span>をタップすると、全員が元の位置に戻ります。</li></ol>
+<div class="ex"><b>例</b><p>青の2を中央に向けてドラッグします。パネルには、最も近い相手が5.1mから2.7mになること、そして選手に見えているエリアが84％から49％に減ることが表示されます。そこに立つのは賢くありません。</p></div>
+<div class="figs l"><figure><img src="/guide/img/whatif-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="もしも？：選手を動かした状態で、パネルに距離と見えている割合が表示されている"></figure></div>
+</section>
+<section class="g card" id="ja-tredd"><h2><span class="n">7.</span>練習メニューを3Dで見る</h2>
+<p>3D対応のスマートフォンでは、横向きにするとコートが3Dで表示されます。選手は2Dと同じように走り、周りを見ます。アドバイスとルールも同じです。</p>
+<h3>手順</h3><ol><li>スマートフォンを横向きにします。コートは自動的に3Dで表示されます。</li><li>左上の<span class="ui">3D</span>をタップすると2Dに切り替わり、もう一度タップすると3Dに戻ります。</li><li>下部の<span class="ui">ボタン</span>をタップしてカメラを選びます。<span class="ui">TV</span>はボールを追い、サイドラインからや選手の目線からも見られます。</li><li>ピンチでズーム、ドラッグで表示位置を移動できます。ダブルタップでコート全体に戻ります。</li></ol>
+<div class="ex"><b>例</b><p><span class="ui">選手</span>カメラを選び、青の6を選びます。これで、その選手に見えているとおりにロンドが見え、ボールが来る前に時間とスペースがあるかどうかが分かります。</p></div>
+<p>3Dがオンにならない場合、そのスマートフォンには3D表示がなく、これまでどおり2Dを使います。縦向きでは常に2Dです。</p>
+<div class="figs l"><figure><img src="/guide/img/threed-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="TVカメラで見た3Dの練習メニュー"></figure><figure><img src="/guide/img/threedcam-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="3Dのカメラ選択：TV、サイドライン、選手、ズーム"></figure></div>
+</section>
+<section class="g card" id="ja-undervis"><h2><span class="n">8.</span>解説：選手とボールを動かす</h2>
+<p>選手に何かを見せたいときは、自分で動かします。練習メニューが止まり、選手とボールを好きな場所に動かせます。</p>
+<h3>手順</h3><ol><li>スマートフォンを横向きにして、下部の手のボタン（<span class="ui">解説</span>）をタップします。コートに黄色い枠が付きます。</li><li>選手を置きたい場所にドラッグします。ボールを別の選手にドラッグするか、フリーのままにします。</li><li><span class="ui">取り消す</span>と<span class="ui">やり直す</span>で1ステップ戻ったり進んだりできます。<span class="ui">元に戻す</span>で、すべてを図のとおりに戻します。</li><li>終わったら<span class="ui">完了</span>をタップします。</li></ol>
+<div class="ex"><b>例</b><p>ボールが守備の裏に浮かされたときに何が起きるかを見せたいとします。ボールを別の選手に置き、ウイングの選手をタップして、新しい位置から何が見えるかを確かめます。</p></div>
+<p>何も保存されません。解説をオフにするか練習メニューを変えると、配置は消えます。</p>
+<div class="figs l"><figure><img src="/guide/img/teach-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="解説がオン：黄色い枠、完了ボタン、取り消しボタン"></figure></div>
+</section>
+<section class="g card" id="ja-okt"><h2><span class="n">9.</span>おすすめトレーニング</h2>
+<p>すぐにトレーニングが必要ですか？テーマと時間を選ぶと、アプリが段階的に積み上がるトレーニングを組み立てます。</p>
+<h3>手順</h3><ol><li><span class="ui">おすすめトレーニング</span>を開きます。</li><li><span class="ui">テーマ</span>、使える分数、<span class="ui">選手</span>の人数、<span class="ui">コート</span>の大きさを選びます。</li><li>段階的に積み上がる練習メニューが数個と、最後にフリープレーが表示されます。練習メニューをタップして内容を見ます。</li><li><span class="ui">フォーカス</span>には、コーチとして使える問いかけやフレーズがあります。</li><li>別のものがよければ、<span class="ui">別の提案</span>をタップします。<span class="ui">下書きとして使う</span>をタップすると、そのトレーニングを続けて編集できます。</li></ol>
+<div class="ex"><b>例</b><p>テーマ「サイドチェンジ：弱い側へ」、60分、8人の場合、活性化15分、原則パート25分、4対4のフリープレー20分になります。</p></div>
+<div class="figs p"><figure><img src="/guide/img/ready-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="おすすめトレーニング：テーマ、時間、人数、積み上がるトレーニング"></figure></div>
+</section>
+<section class="g card" id="ja-utkast"><h2><span class="n">10.</span>下書きと保存したトレーニング</h2>
+<p><span class="ui">追加</span>で追加したものは<span class="ui">下書き</span>に入ります。ここでトレーニングを組み立てて保存します。</p>
+<h3>手順</h3><ol><li>練習メニューから最大6つの練習メニューを追加します。</li><li><span class="ui">下書き</span>で<span class="ui">順番を提案</span>をタップします。小さい練習メニューが先、ゲームが最後になります。練習メニューを好きな位置にドラッグします。</li><li><span class="ui">トレーニングを保存</span>で<span class="ui">保存したトレーニング</span>に保存します。</li><li><span class="ui">コーチと共有（リンク）</span>でトレーニング全体を送ります。受け取った人は自分のアプリで開きます。</li></ol>
+<div class="ex"><b>例</b><p>2つの練習メニューを追加して、<span class="ui">順番を提案</span>をタップします。アプリは最も小さいものを先頭にします。続けて<span class="ui">コーチと共有（リンク）</span>をタップし、トレーニングをコーチ仲間に送ります。</p></div>
+<div class="figs p"><figure><img src="/guide/img/draft-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="下書き：順番に並んだ練習メニュー、順番を提案、コーチと共有"></figure></div>
+</section>
+<section class="g card" id="ja-tavle"><h2><span class="n">11.</span>自分のボードを作る</h2>
+<p><b>作戦ボード</b>タブでは、自分の戦術と練習メニューを作ります。選手とボールをステップごとに動かし、アニメーションとして再生します。</p>
+<h3>手順</h3><ol><li><span class="ui">作戦ボード</span>を開いて、<span class="ui">新しいボード</span>をタップします。</li><li><span class="ui">7人制</span>、<span class="ui">9人制</span>、<span class="ui">11人制</span>のいずれかを選びます。コート、ゴール、人数を自分で決めたいときは<span class="ui">カスタム</span>を選びます。</li><li>選手やボールを好きな場所にドラッグします。<span class="ui">+ステップ</span>で次のステップを作り、そこで変えたいものを動かします。アプリがランやパスの矢印を描きます。</li><li><span class="ui">矢印</span>、<span class="ui">リング</span>、<span class="ui">用具</span>で、ランを描き、スペースを指し示し、コーン、ゴール、ゾーンを置きます。</li><li><span class="ui">再生</span>をタップすると、ステップがアニメーションで再生されます。すべて自動的にスマートフォンに保存されます。</li><li>上部のスライダーのボタン（<span class="ui">オーガナイズ</span>）には、<span class="ui">テキストとポイント</span>、<span class="ui">チーム、色、コマ</span>、<span class="ui">ゴール、カウンター、時計</span>などがあります。</li></ol>
+<div class="ex"><b>例</b><p>7人制でサイドの数的優位を見せたいとします。ステップ1：スタートの配置。ステップ2：サイドバックを上げ、ウイングを内側に入れます。<span class="ui">再生</span>をタップし、そのステップに短いテキストを書きます：「サイドで2対1。」</p></div>
+<p>練習メニューから<span class="ui">この練習メニューからボードを作る</span>をタップできます。<span class="ui">マイボード</span>に自分用のコピーができ、自由に変更できます。元の練習メニューは変わりません。やり方を忘れたときは、ボードの上部の疑問符をタップします。</p>
+<div class="figs p"><figure><img src="/guide/img/newboard-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="新しいボード：7人制、9人制、11人制、カスタム"></figure><figure><img src="/guide/img/boardedit-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="2つのステップと1本の矢印があるボード"></figure><figure><img src="/guide/img/boardmenu-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="ボードのオーガナイズメニュー"></figure></div>
+<div class="vid"><h3>練習メニューの作り方を見る</h3><video controls playsinline preload="none" poster="video/bygg-en-ovelse.jpg" src="video/bygg-en-ovelse.mp4" width="720" height="1600" aria-label="練習メニューの作り方を見る"></video><p class="soon">動画は近日公開予定です。</p><p class="vdesc">動画、57秒、音声なし、テキストはノルウェー語：四角形の中で4対2を行う新しいボード。選手を配置し、動きを5つのステップで描き、ボードを3Dで表示して再生し、最後にリンクとして共有します。</p></div>
+</section>
+<section class="g card" id="ja-delt"><h2><span class="n">12.</span>ボードを共有する</h2>
+<p>ボードはリンクとして共有します。ボード全体がリンクの中にあるので、私たちには何も保存されず、アカウントも不要です。</p>
+<h3>手順</h3><ol><li>ボードを開き、<span class="ui">オーガナイズ</span>をタップして、続けて<span class="ui">ボードを共有…</span>をタップします。<span class="ui">マイボード</span>の行にもあります。</li><li>受け取る人に自分の名前を見せたい場合は、<span class="ui">自分の名前を表示</span>をオンにします。毎回オフになっています。</li><li><span class="ui">リンクを共有</span>をタップして、送り先を選びます。</li><li>リンクを持つ人はだれでもボードを見られます。自分で作ったボードだけを共有し、選手の個人情報は書かないでください。</li></ol>
+<div class="ex"><b>例</b><p>土曜の試合用のボードを作りました。<span class="ui">リンクを共有</span>をタップして、チームのメッセージグループに送ります。アプリを持っている人は全員、リンクをタップしてボードを見られます。</p></div>
+<div class="figs p"><figure><img src="/guide/img/share-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="ボードを共有：自分の名前を表示、Pitch Instinctsに送る、リンクを共有"></figure></div>
+</section>
+<section class="g card" id="ja-motta"><h2><span class="n">13.</span>ほかのコーチからボードを受け取る</h2>
+<p>リンクをタップします。アプリがあれば、そのままアプリで開き、スタート配置の画像が表示されます。</p>
+<h3>手順</h3><ol><li>受け取ったリンクをタップします。</li><li><span class="ui">コーチから新しいボードが届きました</span>が表示されます。まだ何も保存されていません。</li><li><span class="ui">マイボードに保存</span>をタップして保存します。これで自分のコピーになり、変更したりさらに共有したりできます。</li><li>すでにそのボードを持っている場合は、開くか、<span class="ui">別のコピーを保存</span>をタップします。</li><li>共有すべきでないボードだと思う場合は、<span class="ui">このボードを報告</span>をタップします。サポートページが開きます。</li></ol>
+<div class="ex"><b>例</b><p>コーチ仲間がメッセージでリンクを送ってきます。タップしてスタート配置を見て、<span class="ui">マイボードに保存</span>をタップします。ボードは<span class="ui">マイボード</span>に「ほかのコーチから」というタグ付きで入ります。</p></div>
+<p>アプリがない場合は、スタート配置を表示し、App StoreとGoogle Playへのリンクがあるページが開きます。</p>
+
+</section>
+<section class="g card" id="ja-send"><h2><span class="n">14.</span>ボードをPitch Instinctsに送る</h2>
+<p>ほかのコーチにも届けたいボードを作ったら、私たちに送ることができます。完全に任意で、アカウントも不要です。</p>
+<h3>手順</h3><ol><li>ボードを開き、<span class="ui">オーガナイズ</span>、<span class="ui">ボードを共有…</span>、<span class="ui">Pitch Instinctsに送る…</span>の順にタップします。</li><li>自分でボードを作ったこと、そしてPitch Instinctsがそれを公開し、ほかの人に使わせ、調整してよいことにチェックを入れます。18歳以上である必要があります。</li><li>名前を掲載してほしい場合は、<span class="ui">クレジット用の名前（任意）</span>に名前を書きます。空欄の場合は匿名になります。</li><li>アプリがメールアプリを開き、作成済みのメールが表示されます。内容を確認して、自分で送信します。アプリは何も送信しません。</li><li>送信する前に<span class="ui">投稿の条件</span>を読んでください。ボードは私たちが確認し、すべてが採用されるわけではありません。</li></ol>
+<div class="ex"><b>例</b><p>キーパーからのビルドアップのよいボードを作りました。チェックを入れ、名前欄に「Kari, Example FC」と書いてメールを送ります。採用された場合は、ボードの横にあなたの名前が表示されます。</p></div>
+<p><a href="/support/#ja-terms">投稿の条件を読む</a></p>
+<div class="figs p"><figure><img src="/guide/img/send-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Pitch Instinctsに送る：2つのチェックボックス、任意の名前、メール"></figure></div>
+</section>
+<section class="g card" id="ja-sprak"><h2><span class="n">15.</span>言語</h2>
+<p>アプリはスマートフォンの言語に従います。ノルウェー語、英語、ポルトガル語（ブラジル）、イタリア語、スペイン語、フランス語、スウェーデン語、デンマーク語、ドイツ語、フィンランド語、日本語、北サーミ語で利用できます。自分で選ぶこともできます。</p>
+<h3>手順</h3><ol><li>練習メニューの右上の<span class="ui">⋯</span>をタップします。<span class="ui">その他</span>が開きます。</li><li><span class="ui">言語</span>をタップして、言語を選びます。</li><li>アプリを完全に閉じてからもう一度開くと、言語が切り替わっています。</li><li><span class="ui">その他</span>には、<span class="ui">チームの色</span>、<span class="ui">原則を読む</span>、<span class="ui">フィードバックを送る</span>、<span class="ui">練習メニューを提案</span>もあります。</li></ol>
+<div class="ex"><b>例</b><p>英語を話す選手のチームを指導しています。<span class="ui">言語</span>で<span class="ui">English</span>を選ぶと、すべてのテキスト、コーチングポイント、ボタンが英語になります。</p></div>
+<div class="figs p"><figure><img src="/guide/img/more-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="その他：言語、チームの色、原則、フィードバック"></figure></div>
+</section>
+<section class="g card" id="ja-tips"><h2><span class="n">16.</span>コートでのヒント</h2>
+<p>練習中にアプリを使いやすくするちょっとした習慣です。</p>
+<h3>ヒント</h3><ul><li>トレーニングは自宅で準備しておきます。アプリはインターネットなしで動作するので、コートでも使えます。</li><li>いちばん活用したいときは、スマートフォンを横向きにします。選手、ボタン、3D、解説が使えます。</li><li>練習の前に<span class="ui">練習メニューを共有</span>で選手に練習メニューを送ると、準備してきてくれます。</li><li>よく使う練習メニューには星を付けて、<span class="ui">お気に入りのみ</span>をオンにします。</li><li>休憩中は<span class="ui">解説</span>を使って、説明する代わりに言いたいことを見せます。</li><li>年代は目安です。その練習メニューが選手に何を教えるかを見て、それで選びます。</li></ul>
+
+</section>
+<div class="card pad"><h2>お困りですか？</h2><p>ここで答えが見つからない場合は、サポートページにさらに情報があります。そこから私たちにメッセージを送ることもできます。</p><a class="btn" href="/support/#ja">サポートへ</a></div>
+<footer><a href="/">Pitch Instincts</a> · <a href="/support/">サポート</a> · <a href="/privacy/">プライバシー</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
 </div>
 </main></body></html>

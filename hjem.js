@@ -7,10 +7,10 @@
             hashen (#nb-player blir #en-player), så et åpent svar følger med til det andre språket. */
 (function(){
   var d=document.documentElement;
-  var WORD={nb:"Språk",en:"Language",pt:"Idioma",it:"Lingua",es:"Idioma",fr:"Langue"};
+  var WORD={nb:"Språk",en:"Language",pt:"Idioma",it:"Lingua",es:"Idioma",fr:"Langue",sv:"Språk",da:"Sprog",de:"Sprache",fi:"Kieli",ja:"言語"};
   function cur(mode){var l=mode==="hash"?d.getAttribute("data-lang"):d.lang;return String(l||"nb").slice(0,2).toLowerCase()}
   function sync(){
-    var m=/^#(?:nb|en|pt|it|es|fr)(-[a-z]+)$/.exec(location.hash),rest=m?m[1]:"";
+    var m=/^#(?:nb|en|pt|it|es|fr|sv|da|de|fi|ja)(-[a-z]+)$/.exec(location.hash),rest=m?m[1]:"";
     var navs=document.querySelectorAll("nav.langs");
     for(var i=0;i<navs.length;i++){
       var nav=navs[i],mode=nav.getAttribute("data-mode")||"q",l=cur(mode),as=nav.querySelectorAll("a[data-l]");

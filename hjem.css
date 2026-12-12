@@ -42,7 +42,7 @@ a.home{display:flex;align-items:center;gap:9px;min-height:44px;text-decoration:n
 .langmenu summary .cur{position:relative;display:grid;place-items:center;min-width:48px;min-height:44px}
 .langmenu summary svg{width:14px;height:14px;color:var(--segtext);transition:transform .25s}
 .langmenu[open] summary svg{transform:rotate(180deg)}
-.menu{position:absolute;right:0;top:calc(100% + 8px);z-index:20;min-width:200px;padding:6px;border-radius:18px;background:var(--menu);box-shadow:0 14px 44px rgba(0,0,0,.20),inset 0 0 0 1px var(--cardline)}
+.menu{position:absolute;right:0;top:calc(100% + 8px);z-index:20;min-width:200px;max-height:calc(100vh - 140px);overflow-y:auto;padding:6px;border-radius:18px;background:var(--menu);box-shadow:0 14px 44px rgba(0,0,0,.20),inset 0 0 0 1px var(--cardline)}
 .menu a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:0 12px;border-radius:12px;text-decoration:none;font-size:16px}
 .menu a:hover{background:var(--track)}
 .menu a.on{color:var(--accent);font-weight:600}
@@ -95,9 +95,11 @@ footer a{display:inline-flex;align-items:center;justify-content:center;min-heigh
 @media (min-width:600px){
 main{max-width:720px;padding-top:18px}
 h1{font-size:36px}
-.seg{display:flex}.langmenu{display:none}
 .langs{margin-left:auto}
 a.home{flex:0 0 auto}}
+/* Elleve språk: pillen trenger plass, så den kommer først på de bredeste skjermene; under det er det menyen. */
+@media (min-width:820px){
+.seg{display:flex}.langmenu{display:none}}
 @media (min-width:960px){
 a.bubble{flex:0 1 auto;order:0;max-width:440px}}
 
