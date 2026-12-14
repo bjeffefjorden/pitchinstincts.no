@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "sample": false,
- "updated": "2026-12-12",
- "data_through": "2026-12-11",
+ "updated": "2026-12-14",
+ "data_through": "2026-12-13",
  "channels": {
   "instagram": {
-   "followers": 327,
+   "followers": 341,
    "followers_weekly": [
     {
      "week_start": "2026-10-19",
@@ -37,12 +37,16 @@
     },
     {
      "week_start": "2026-12-07",
-     "followers": 327
+     "followers": 341
+    },
+    {
+     "week_start": "2026-12-14",
+     "followers": 341
     }
    ],
-   "views_total": 61231,
-   "likes_total": 769,
-   "posts_published": 124,
+   "views_total": 63157,
+   "likes_total": 782,
+   "posts_published": 126,
    "weekly": [
     {
      "week_start": "2026-10-26",
@@ -76,14 +80,13 @@
     },
     {
      "week_start": "2026-12-07",
-     "views": 3239,
-     "likes": 41,
-     "partial": true
+     "views": 5165,
+     "likes": 54
     }
    ]
   },
   "facebook": {
-   "followers": 29,
+   "followers": 30,
    "followers_weekly": [
     {
      "week_start": "2026-10-19",
@@ -115,12 +118,16 @@
     },
     {
      "week_start": "2026-12-07",
-     "followers": 29
+     "followers": 30
+    },
+    {
+     "week_start": "2026-12-14",
+     "followers": 30
     }
    ],
-   "views_total": 34686,
-   "likes_total": 88,
-   "posts_published": 136,
+   "views_total": 35083,
+   "likes_total": 90,
+   "posts_published": 138,
    "weekly": [
     {
      "week_start": "2026-10-26",
@@ -154,16 +161,15 @@
     },
     {
      "week_start": "2026-12-07",
-     "views": 3495,
-     "likes": 14,
-     "partial": true
+     "views": 3892,
+     "likes": 16
     }
    ]
   },
   "app_store": {
    "downloads_total": 275,
-   "last_7d": 2,
-   "last_30d": 21,
+   "last_7d": 0,
+   "last_30d": 19,
    "weekly": [
     {
      "week_start": "2026-10-05",
@@ -203,15 +209,14 @@
     },
     {
      "week_start": "2026-12-07",
-     "downloads": 0,
-     "partial": true
+     "downloads": 0
     }
    ]
   },
   "google_play": {
    "downloads_total": 45,
-   "last_7d": 3,
-   "last_30d": 25,
+   "last_7d": 2,
+   "last_30d": 19,
    "weekly": [
     {
      "week_start": "2026-10-19",
@@ -345,8 +350,17 @@
  ],
  "bubbles": [
   {
+   "h": "A rondo is the match in miniature.",
+   "u": "https://www.instagram.com/reel/Dg2km4ngs3C/"
+  },
+  {
+   "h": "Pitch Instincts now speaks five more languages.",
+   "u": "https://www.instagram.com/reel/Dg2TUuugdQr/"
+  },
+  {
    "h": "あえて言う。3人目が走らないパス回しは、ただの時間つぶしだ。",
-   "u": "https://www.instagram.com/reel/Dg2D_iugA5D/"
+   "u": "https://www.instagram.com/reel/Dg2D_iugA5D/",
+   "l": "ja"
   },
   {
    "h": "Hot take: pressing without a trigger is just running.",
@@ -375,14 +389,6 @@
   {
    "h": "This is not a drill. It’s your centre-backs stepping in.",
    "u": "https://www.instagram.com/reel/DgmRIF-htN-/"
-  },
-  {
-   "h": "Not just a rondo. It’s your way through the middle.",
-   "u": "https://www.instagram.com/reel/DgkLfc4OWKb/"
-  },
-  {
-   "h": "This is not a drill. It’s your third man.",
-   "u": "https://www.instagram.com/reel/Dgj1gJAI0i1/"
   }
  ],
  "countries": {
@@ -576,7 +582,7 @@
   }
  ],
  "app": {
-  "latest_version": "1.30",
+  "latest_version": "1.31",
   "exercises": 247
  }
 }
