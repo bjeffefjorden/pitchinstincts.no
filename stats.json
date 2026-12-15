@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "sample": false,
- "updated": "2026-12-14",
- "data_through": "2026-12-13",
+ "updated": "2026-12-15",
+ "data_through": "2026-12-14",
  "channels": {
   "instagram": {
-   "followers": 341,
+   "followers": 352,
    "followers_weekly": [
     {
      "week_start": "2026-10-19",
@@ -41,12 +41,12 @@
     },
     {
      "week_start": "2026-12-14",
-     "followers": 341
+     "followers": 352
     }
    ],
-   "views_total": 63157,
-   "likes_total": 782,
-   "posts_published": 126,
+   "views_total": 65249,
+   "likes_total": 793,
+   "posts_published": 129,
    "weekly": [
     {
      "week_start": "2026-10-26",
@@ -82,6 +82,12 @@
      "week_start": "2026-12-07",
      "views": 5165,
      "likes": 54
+    },
+    {
+     "week_start": "2026-12-14",
+     "views": 2092,
+     "likes": 11,
+     "partial": true
     }
    ]
   },
@@ -125,9 +131,9 @@
      "followers": 30
     }
    ],
-   "views_total": 35083,
-   "likes_total": 90,
-   "posts_published": 138,
+   "views_total": 35508,
+   "likes_total": 92,
+   "posts_published": 140,
    "weekly": [
     {
      "week_start": "2026-10-26",
@@ -163,12 +169,18 @@
      "week_start": "2026-12-07",
      "views": 3892,
      "likes": 16
+    },
+    {
+     "week_start": "2026-12-14",
+     "views": 425,
+     "likes": 2,
+     "partial": true
     }
    ]
   },
   "app_store": {
-   "downloads_total": 275,
-   "last_7d": 0,
+   "downloads_total": 276,
+   "last_7d": 1,
    "last_30d": 19,
    "weekly": [
     {
@@ -209,14 +221,19 @@
     },
     {
      "week_start": "2026-12-07",
-     "downloads": 0
+     "downloads": 1
+    },
+    {
+     "week_start": "2026-12-14",
+     "downloads": 0,
+     "partial": true
     }
    ]
   },
   "google_play": {
    "downloads_total": 45,
-   "last_7d": 2,
-   "last_30d": 19,
+   "last_7d": 1,
+   "last_30d": 18,
    "weekly": [
     {
      "week_start": "2026-10-19",
@@ -290,7 +307,7 @@
    "hook": "The third man runs before the ball arrives. ⚽",
    "url": "https://www.instagram.com/reel/DfsDYDiAQ2d/",
    "date": "2026-11-13",
-   "views": 1815,
+   "views": 1817,
    "likes": 27
   },
   {
@@ -299,7 +316,7 @@
    "hook": "Unpopular opinion: crossing is the laziest way to attack. 🐺",
    "url": "https://www.instagram.com/reel/DfJXqz0N4vZ/",
    "date": "2026-10-31",
-   "views": 1508,
+   "views": 1509,
    "likes": 20
   },
   {
@@ -335,7 +352,7 @@
    "hook": "Apoyo. Descarga. Tercer hombre. 🐺",
    "url": "https://www.instagram.com/reel/DfQXpRyA7c_/",
    "date": "2026-11-02",
-   "views": 1452,
+   "views": 1453,
    "likes": 25
   },
   {
@@ -344,11 +361,24 @@
    "hook": "Horizontal compactness. The line shifts together, or the…",
    "url": "https://www.instagram.com/reel/DfOoJ1sAybT/",
    "date": "2026-11-02",
-   "views": 1415,
+   "views": 1416,
    "likes": 14
   }
  ],
  "bubbles": [
+  {
+   "h": "Where you stand decides what you see.",
+   "u": "https://www.instagram.com/reel/Dg5sBfdBvP1/"
+  },
+  {
+   "h": "Standing still is the easiest thing to mark.",
+   "u": "https://www.instagram.com/reel/Dg5XbNLB06W/"
+  },
+  {
+   "h": "あえて言う。失った後に下がるのは、ただの逃げだ。",
+   "u": "https://www.instagram.com/reel/Dg487cTARfb/",
+   "l": "ja"
+  },
   {
    "h": "A rondo is the match in miniature.",
    "u": "https://www.instagram.com/reel/Dg2km4ngs3C/"
@@ -377,18 +407,6 @@
   {
    "h": "It’s not just a rondo. It’s your midfield.",
    "u": "https://www.instagram.com/reel/DgxbS2ah7ZF/"
-  },
-  {
-   "h": "The best pass starts before the ball arrives.",
-   "u": "https://www.instagram.com/reel/Dgwd06-AlE_/"
-  },
-  {
-   "h": "Don’t watch the ball. Watch the defender.",
-   "u": "https://www.instagram.com/reel/DgmeSUHO5rl/"
-  },
-  {
-   "h": "This is not a drill. It’s your centre-backs stepping in.",
-   "u": "https://www.instagram.com/reel/DgmRIF-htN-/"
   }
  ],
  "countries": {
@@ -451,6 +469,10 @@
     "downloads": 1
    },
    {
+    "code": "JP",
+    "downloads": 1
+   },
+   {
     "code": "MT",
     "downloads": 1
    },
@@ -508,6 +530,10 @@
     },
     {
      "code": "IT",
+     "downloads": 1
+    },
+    {
+     "code": "JP",
      "downloads": 1
     },
     {
