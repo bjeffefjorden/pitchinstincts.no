@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "sample": false,
- "updated": "2026-12-15",
- "data_through": "2026-12-14",
+ "updated": "2026-12-20",
+ "data_through": "2026-12-19",
  "channels": {
   "instagram": {
-   "followers": 352,
+   "followers": 372,
    "followers_weekly": [
     {
      "week_start": "2026-10-19",
@@ -41,12 +41,12 @@
     },
     {
      "week_start": "2026-12-14",
-     "followers": 352
+     "followers": 372
     }
    ],
-   "views_total": 65249,
-   "likes_total": 793,
-   "posts_published": 129,
+   "views_total": 69794,
+   "likes_total": 840,
+   "posts_published": 141,
    "weekly": [
     {
      "week_start": "2026-10-26",
@@ -85,14 +85,14 @@
     },
     {
      "week_start": "2026-12-14",
-     "views": 2092,
-     "likes": 11,
+     "views": 6637,
+     "likes": 58,
      "partial": true
     }
    ]
   },
   "facebook": {
-   "followers": 30,
+   "followers": 33,
    "followers_weekly": [
     {
      "week_start": "2026-10-19",
@@ -128,12 +128,12 @@
     },
     {
      "week_start": "2026-12-14",
-     "followers": 30
+     "followers": 33
     }
    ],
-   "views_total": 35508,
-   "likes_total": 92,
-   "posts_published": 140,
+   "views_total": 37865,
+   "likes_total": 99,
+   "posts_published": 150,
    "weekly": [
     {
      "week_start": "2026-10-26",
@@ -172,16 +172,16 @@
     },
     {
      "week_start": "2026-12-14",
-     "views": 425,
-     "likes": 2,
+     "views": 2782,
+     "likes": 9,
      "partial": true
     }
    ]
   },
   "app_store": {
-   "downloads_total": 276,
-   "last_7d": 1,
-   "last_30d": 19,
+   "downloads_total": 279,
+   "last_7d": 4,
+   "last_30d": 18,
    "weekly": [
     {
      "week_start": "2026-10-05",
@@ -225,15 +225,15 @@
     },
     {
      "week_start": "2026-12-14",
-     "downloads": 0,
+     "downloads": 3,
      "partial": true
     }
    ]
   },
   "google_play": {
-   "downloads_total": 45,
-   "last_7d": 1,
-   "last_30d": 18,
+   "downloads_total": 51,
+   "last_7d": 6,
+   "last_30d": 17,
    "weekly": [
     {
      "week_start": "2026-10-19",
@@ -265,7 +265,11 @@
     },
     {
      "week_start": "2026-12-07",
-     "downloads": 0,
+     "downloads": 3
+    },
+    {
+     "week_start": "2026-12-14",
+     "downloads": 3,
      "partial": true
     }
    ],
@@ -280,133 +284,132 @@
    "hook": "Up. Back. Through.",
    "url": "https://www.instagram.com/reel/DfAp41ugm8M/",
    "date": "2026-10-27",
-   "views": 2959,
+   "views": 2964,
    "likes": 30
   },
   {
    "rank": 2,
    "channel": "instagram",
-   "hook": "Your back line is fine one by one. Together it leaks. Why? 👇",
-   "url": "https://www.instagram.com/reel/DeyKT9hg64o/",
-   "date": "2026-10-22",
-   "views": 2364,
-   "likes": 22
+   "hook": "あえて言う。失った後に下がるのは、ただの逃げだ。",
+   "url": "https://www.instagram.com/reel/Dg487cTARfb/",
+   "date": "2026-12-13",
+   "views": 2446,
+   "likes": 9
   },
   {
    "rank": 3,
    "channel": "instagram",
-   "hook": "Hiding is easy. Hit it long, blame the pitch, go home.",
-   "url": "https://www.instagram.com/reel/DeqgmVFAux4/",
-   "date": "2026-10-19",
-   "views": 2137,
-   "likes": 32
+   "hook": "Your back line is fine one by one. Together it leaks. Why? 👇",
+   "url": "https://www.instagram.com/reel/DeyKT9hg64o/",
+   "date": "2026-10-22",
+   "views": 2365,
+   "likes": 22
   },
   {
    "rank": 4,
    "channel": "instagram",
-   "hook": "The third man runs before the ball arrives. ⚽",
-   "url": "https://www.instagram.com/reel/DfsDYDiAQ2d/",
-   "date": "2026-11-13",
-   "views": 1817,
-   "likes": 27
+   "hook": "Hiding is easy. Hit it long, blame the pitch, go home.",
+   "url": "https://www.instagram.com/reel/DeqgmVFAux4/",
+   "date": "2026-10-19",
+   "views": 2138,
+   "likes": 32
   },
   {
    "rank": 5,
    "channel": "instagram",
-   "hook": "Unpopular opinion: crossing is the laziest way to attack. 🐺",
-   "url": "https://www.instagram.com/reel/DfJXqz0N4vZ/",
-   "date": "2026-10-31",
-   "views": 1509,
-   "likes": 20
+   "hook": "The third man runs before the ball arrives. ⚽",
+   "url": "https://www.instagram.com/reel/DfsDYDiAQ2d/",
+   "date": "2026-11-13",
+   "views": 1834,
+   "likes": 28
   },
   {
    "rank": 6,
    "channel": "instagram",
-   "hook": "7v4. Two touches. Seven passes before you’re allowed to…",
-   "url": "https://www.instagram.com/reel/DerfRdci7O4/",
-   "date": "2026-10-19",
-   "views": 1501,
-   "likes": 27
+   "hook": "Unpopular opinion: crossing is the laziest way to attack. 🐺",
+   "url": "https://www.instagram.com/reel/DfJXqz0N4vZ/",
+   "date": "2026-10-31",
+   "views": 1511,
+   "likes": 20
   },
   {
    "rank": 7,
    "channel": "instagram",
-   "hook": "The third man is the one nobody is watching.",
-   "url": "https://www.instagram.com/reel/DfeMrH9AZw8/",
-   "date": "2026-11-08",
-   "views": 1463,
-   "likes": 9
+   "hook": "7v4. Two touches. Seven passes before you’re allowed to…",
+   "url": "https://www.instagram.com/reel/DerfRdci7O4/",
+   "date": "2026-10-19",
+   "views": 1503,
+   "likes": 27
   },
   {
    "rank": 8,
    "channel": "instagram",
-   "hook": "Lose it. Win it back. Before they look up. 🔁",
-   "url": "https://www.instagram.com/reel/DfVL2upAUyC/",
-   "date": "2026-11-04",
-   "views": 1455,
-   "likes": 14
+   "hook": "The third man is the one nobody is watching.",
+   "url": "https://www.instagram.com/reel/DfeMrH9AZw8/",
+   "date": "2026-11-08",
+   "views": 1464,
+   "likes": 9
   },
   {
    "rank": 9,
    "channel": "instagram",
-   "hook": "Apoyo. Descarga. Tercer hombre. 🐺",
-   "url": "https://www.instagram.com/reel/DfQXpRyA7c_/",
-   "date": "2026-11-02",
-   "views": 1453,
-   "likes": 25
+   "hook": "Lose it. Win it back. Before they look up. 🔁",
+   "url": "https://www.instagram.com/reel/DfVL2upAUyC/",
+   "date": "2026-11-04",
+   "views": 1457,
+   "likes": 14
   },
   {
    "rank": 10,
    "channel": "instagram",
-   "hook": "Horizontal compactness. The line shifts together, or the…",
-   "url": "https://www.instagram.com/reel/DfOoJ1sAybT/",
+   "hook": "Apoyo. Descarga. Tercer hombre. 🐺",
+   "url": "https://www.instagram.com/reel/DfQXpRyA7c_/",
    "date": "2026-11-02",
-   "views": 1416,
-   "likes": 14
+   "views": 1454,
+   "likes": 25
   }
  ],
  "bubbles": [
   {
-   "h": "Where you stand decides what you see.",
-   "u": "https://www.instagram.com/reel/Dg5sBfdBvP1/"
+   "h": "Two players pass. The third one wins.",
+   "u": "https://www.instagram.com/reel/DhItRL5BsBQ/"
   },
   {
-   "h": "Standing still is the easiest thing to mark.",
-   "u": "https://www.instagram.com/reel/Dg5XbNLB06W/"
+   "h": "Which pass beats two pressers? Wide, back or through?",
+   "u": "https://www.instagram.com/reel/DhGjPl6A85S/"
   },
   {
-   "h": "あえて言う。失った後に下がるのは、ただの逃げだ。",
-   "u": "https://www.instagram.com/reel/Dg487cTARfb/",
+   "h": "Habits are trained, not explained.",
+   "u": "https://www.instagram.com/reel/DhFz6waBiu_/"
+  },
+  {
+   "h": "Eight v two. One touch. Which pass is worth five points?",
+   "u": "https://www.instagram.com/reel/DhFz6PCh_em/"
+  },
+  {
+   "h": "Hot take: you don’t lose to a front three.",
+   "u": "https://www.instagram.com/reel/DhDc5OhBYZs/"
+  },
+  {
+   "h": "Pressing is not running harder. It is knowing when to go.",
+   "u": "https://www.instagram.com/reel/DhDa-mhgB3A/"
+  },
+  {
+   "h": "Every pass in a rondo is a pass from the match.",
+   "u": "https://www.instagram.com/reel/DhAxIj7h63E/"
+  },
+  {
+   "h": "Stop giving the answer. Ask your players.",
+   "u": "https://www.instagram.com/reel/Dg-MafCBJ-G/"
+  },
+  {
+   "h": "あえて言う。5対3で安心した瞬間、ビルドアップは終わる。",
+   "u": "https://www.instagram.com/reel/Dg9yD2FgT7r/",
    "l": "ja"
   },
   {
-   "h": "A rondo is the match in miniature.",
-   "u": "https://www.instagram.com/reel/Dg2km4ngs3C/"
-  },
-  {
-   "h": "Pitch Instincts now speaks five more languages.",
-   "u": "https://www.instagram.com/reel/Dg2TUuugdQr/"
-  },
-  {
-   "h": "あえて言う。3人目が走らないパス回しは、ただの時間つぶしだ。",
-   "u": "https://www.instagram.com/reel/Dg2D_iugA5D/",
-   "l": "ja"
-  },
-  {
-   "h": "Hot take: pressing without a trigger is just running.",
-   "u": "https://www.instagram.com/reel/Dg1_bP-gRwH/"
-  },
-  {
-   "h": "Hot take: dropping off after you lose it is hiding.",
-   "u": "https://www.instagram.com/reel/Dg0I54XAR7-/"
-  },
-  {
-   "h": "Three passes beat four defenders.",
-   "u": "https://www.instagram.com/reel/DgzHCr0AXlq/"
-  },
-  {
-   "h": "It’s not just a rondo. It’s your midfield.",
-   "u": "https://www.instagram.com/reel/DgxbS2ah7ZF/"
+   "h": "4v2 rondo that turns into 6v4. 10 players.",
+   "u": "https://www.instagram.com/reel/Dg7ubcZhvH8/"
   }
  ],
  "countries": {
@@ -426,6 +429,14 @@
    },
    {
     "code": "IT",
+    "downloads": 4
+   },
+   {
+    "code": "AU",
+    "downloads": 3
+   },
+   {
+    "code": "JP",
     "downloads": 3
    },
    {
@@ -433,12 +444,16 @@
     "downloads": 3
    },
    {
-    "code": "AU",
+    "code": "FI",
     "downloads": 2
    },
    {
-    "code": "FI",
+    "code": "FR",
     "downloads": 2
+   },
+   {
+    "code": "AR",
+    "downloads": 1
    },
    {
     "code": "CD",
@@ -453,7 +468,7 @@
     "downloads": 1
    },
    {
-    "code": "FR",
+    "code": "EG",
     "downloads": 1
    },
    {
@@ -469,7 +484,7 @@
     "downloads": 1
    },
    {
-    "code": "JP",
+    "code": "KW",
     "downloads": 1
    },
    {
@@ -478,6 +493,10 @@
    },
    {
     "code": "MX",
+    "downloads": 1
+   },
+   {
+    "code": "PE",
     "downloads": 1
    },
    {
@@ -505,12 +524,12 @@
      "downloads": 11
     },
     {
-     "code": "BR",
+     "code": "AU",
      "downloads": 3
     },
     {
-     "code": "AU",
-     "downloads": 2
+     "code": "BR",
+     "downloads": 3
     },
     {
      "code": "QA",
@@ -522,6 +541,14 @@
     },
     {
      "code": "DK",
+     "downloads": 1
+    },
+    {
+     "code": "EG",
+     "downloads": 1
+    },
+    {
+     "code": "FR",
      "downloads": 1
     },
     {
@@ -551,12 +578,20 @@
      "downloads": 32
     },
     {
+     "code": "IT",
+     "downloads": 3
+    },
+    {
      "code": "FI",
      "downloads": 2
     },
     {
-     "code": "IT",
+     "code": "JP",
      "downloads": 2
+    },
+    {
+     "code": "AR",
+     "downloads": 1
     },
     {
      "code": "BR",
@@ -576,6 +611,14 @@
     },
     {
      "code": "IN",
+     "downloads": 1
+    },
+    {
+     "code": "KW",
+     "downloads": 1
+    },
+    {
+     "code": "PE",
      "downloads": 1
     },
     {
@@ -608,7 +651,7 @@
   }
  ],
  "app": {
-  "latest_version": "1.31",
+  "latest_version": "1.32",
   "exercises": 247
  }
 }
