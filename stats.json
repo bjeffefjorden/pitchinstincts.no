@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "sample": false,
- "updated": "2026-12-20",
- "data_through": "2026-12-19",
+ "updated": "2026-12-21",
+ "data_through": "2026-12-20",
  "channels": {
   "instagram": {
-   "followers": 372,
+   "followers": 373,
    "followers_weekly": [
     {
      "week_start": "2026-10-19",
@@ -41,12 +41,16 @@
     },
     {
      "week_start": "2026-12-14",
-     "followers": 372
+     "followers": 373
+    },
+    {
+     "week_start": "2026-12-21",
+     "followers": 373
     }
    ],
-   "views_total": 69794,
-   "likes_total": 840,
-   "posts_published": 141,
+   "views_total": 70126,
+   "likes_total": 846,
+   "posts_published": 142,
    "weekly": [
     {
      "week_start": "2026-10-26",
@@ -85,14 +89,13 @@
     },
     {
      "week_start": "2026-12-14",
-     "views": 6637,
-     "likes": 58,
-     "partial": true
+     "views": 6969,
+     "likes": 64
     }
    ]
   },
   "facebook": {
-   "followers": 33,
+   "followers": 34,
    "followers_weekly": [
     {
      "week_start": "2026-10-19",
@@ -128,12 +131,16 @@
     },
     {
      "week_start": "2026-12-14",
-     "followers": 33
+     "followers": 34
+    },
+    {
+     "week_start": "2026-12-21",
+     "followers": 34
     }
    ],
-   "views_total": 37865,
+   "views_total": 38110,
    "likes_total": 99,
-   "posts_published": 150,
+   "posts_published": 151,
    "weekly": [
     {
      "week_start": "2026-10-26",
@@ -172,14 +179,13 @@
     },
     {
      "week_start": "2026-12-14",
-     "views": 2782,
-     "likes": 9,
-     "partial": true
+     "views": 3027,
+     "likes": 9
     }
    ]
   },
   "app_store": {
-   "downloads_total": 279,
+   "downloads_total": 280,
    "last_7d": 4,
    "last_30d": 18,
    "weekly": [
@@ -225,14 +231,13 @@
     },
     {
      "week_start": "2026-12-14",
-     "downloads": 3,
-     "partial": true
+     "downloads": 4
     }
    ]
   },
   "google_play": {
-   "downloads_total": 51,
-   "last_7d": 6,
+   "downloads_total": 52,
+   "last_7d": 7,
    "last_30d": 17,
    "weekly": [
     {
@@ -269,7 +274,7 @@
     },
     {
      "week_start": "2026-12-14",
-     "downloads": 3,
+     "downloads": 4,
      "partial": true
     }
    ],
@@ -293,7 +298,7 @@
    "hook": "あえて言う。失った後に下がるのは、ただの逃げだ。",
    "url": "https://www.instagram.com/reel/Dg487cTARfb/",
    "date": "2026-12-13",
-   "views": 2446,
+   "views": 2450,
    "likes": 9
   },
   {
@@ -311,7 +316,7 @@
    "hook": "Hiding is easy. Hit it long, blame the pitch, go home.",
    "url": "https://www.instagram.com/reel/DeqgmVFAux4/",
    "date": "2026-10-19",
-   "views": 2138,
+   "views": 2140,
    "likes": 32
   },
   {
@@ -320,7 +325,7 @@
    "hook": "The third man runs before the ball arrives. ⚽",
    "url": "https://www.instagram.com/reel/DfsDYDiAQ2d/",
    "date": "2026-11-13",
-   "views": 1834,
+   "views": 1835,
    "likes": 28
   },
   {
@@ -329,7 +334,7 @@
    "hook": "Unpopular opinion: crossing is the laziest way to attack. 🐺",
    "url": "https://www.instagram.com/reel/DfJXqz0N4vZ/",
    "date": "2026-10-31",
-   "views": 1511,
+   "views": 1512,
    "likes": 20
   },
   {
@@ -338,7 +343,7 @@
    "hook": "7v4. Two touches. Seven passes before you’re allowed to…",
    "url": "https://www.instagram.com/reel/DerfRdci7O4/",
    "date": "2026-10-19",
-   "views": 1503,
+   "views": 1504,
    "likes": 27
   },
   {
@@ -496,6 +501,10 @@
     "downloads": 1
    },
    {
+    "code": "NG",
+    "downloads": 1
+   },
+   {
     "code": "PE",
     "downloads": 1
    },
@@ -505,6 +514,10 @@
    },
    {
     "code": "SN",
+    "downloads": 1
+   },
+   {
+    "code": "TR",
     "downloads": 1
    },
    {
@@ -570,6 +583,10 @@
     {
      "code": "MX",
      "downloads": 1
+    },
+    {
+     "code": "TR",
+     "downloads": 1
     }
    ],
    "google_play": [
@@ -615,6 +632,10 @@
     },
     {
      "code": "KW",
+     "downloads": 1
+    },
+    {
+     "code": "NG",
      "downloads": 1
     },
     {
