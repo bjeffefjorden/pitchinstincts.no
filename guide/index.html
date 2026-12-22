@@ -21,7 +21,7 @@
 <meta property="og:image" content="https://pitchinstincts.no/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Pitch Instincts logo">
+<meta property="og:image:alt" content="Football players on a pitch, and the Pitch Instincts logo">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/hjem.css">
 <script src="/hjem.js" defer></script>
@@ -51,6 +51,7 @@ section.g ul li::marker{color:var(--accent)}
 section.g a:not(.btn){color:var(--accent);font-weight:600;text-underline-offset:3px}
 .ex{background:var(--iconbg);border-radius:16px;padding:12px 16px;margin:16px 0 14px}
 .ex b{display:block;color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;margin:0 0 4px}
+@media (prefers-color-scheme:dark){.ex b{color:var(--focus)}}
 .ex p{margin:0!important}
 .figs{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0 0;align-items:flex-start}
 .figs figure{margin:0}
@@ -123,9 +124,9 @@ footer{margin-top:24px}
 </head>
 <body><main>
 <div class="L" id="nb" lang="nb">
-<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Språk"><div class="seg"><span class="on" aria-current="true" lang="nb"><span>NO</span></span><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="sv" lang="sv" aria-label="Svenska" href="#sv"><span>SV</span></a><a data-l="da" lang="da" aria-label="Dansk" href="#da"><span>DA</span></a><a data-l="de" lang="de" aria-label="Deutsch" href="#de"><span>DE</span></a><a data-l="fi" lang="fi" aria-label="Suomi" href="#fi"><span>FI</span></a><a data-l="ja" lang="ja" aria-label="日本語" href="#ja"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Språk: Norsk"><span class="cur"><span>NO</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><span class="on" aria-current="true" lang="nb">Norsk</span><a data-l="en" lang="en" href="#en">English</a><a data-l="sv" lang="sv" href="#sv">Svenska</a><a data-l="da" lang="da" href="#da">Dansk</a><a data-l="de" lang="de" href="#de">Deutsch</a><a data-l="fi" lang="fi" href="#fi">Suomi</a><a data-l="ja" lang="ja" href="#ja">日本語</a></p></div></details></nav></div>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Språk"><div class="seg"><span class="on" aria-current="true" lang="nb"><span>NO</span></span><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="sv" lang="sv" aria-label="Svenska" href="#sv"><span>SV</span></a><a data-l="da" lang="da" aria-label="Dansk" href="#da"><span>DA</span></a><a data-l="de" lang="de" aria-label="Deutsch" href="#de"><span>DE</span></a><a data-l="fi" lang="fi" aria-label="Suomi" href="#fi"><span>FI</span></a><a data-l="ja" lang="ja" aria-label="日本語" href="#ja"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Språk: Norsk"><span class="cur"><span>NO</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><span class="on" aria-current="true" lang="nb">Norsk</span><a data-l="en" lang="en" href="#en">English</a><a data-l="sv" lang="sv" href="#sv">Svenska</a><a data-l="da" lang="da" href="#da">Dansk</a><a data-l="de" lang="de" href="#de">Deutsch</a><a data-l="fi" lang="fi" href="#fi">Suomi</a><a data-l="ja" lang="ja" href="#ja">日本語</a></p></div></details></nav><a class="getapp" href="/app/?ct=nettside_guide">Last ned</a></div>
 <h1>Slik bruker du appen</h1>
-<p class="lead">En kort veiledning for deg som er trener. Hver funksjon har en forklaring, noen trinn, et eksempel og et bilde. Gjelder versjon 1.31.</p>
+<p class="lead">En kort veiledning for deg som er trener. Hver funksjon har en forklaring, noen trinn, et eksempel og et bilde. Gjelder versjon 1.32.</p>
 <p class="note">Bildene er fra iPhone. Appen finnes også til Android.</p>
 <nav class="toc card" aria-label="Innhold"><h2>Innhold</h2><ol>
 <li><a href="#nb-start">Kom i gang</a></li>
@@ -137,7 +138,7 @@ footer{margin-top:24px}
 <li><a href="#nb-tredd">Se øvelsen i 3D</a></li>
 <li><a href="#nb-zoomut">Zoom ut: se hvor øvelsen hører hjemme</a></li>
 <li><a href="#nb-undervis">Undervis: flytt spillere og ballen</a></li>
-<li><a href="#nb-okt">Ferdig økt</a></li>
+<li><a href="#nb-okt">Hurtig økt</a></li>
 <li><a href="#nb-utkast">Utkast og lagrede økter</a></li>
 <li><a href="#nb-oktplan">Øktplan: planen for hele treningen</a></li>
 <li><a href="#nb-tavle">Lag din egen tavle</a></li>
@@ -148,15 +149,15 @@ footer{margin-top:24px}
 <li><a href="#nb-tips">Tips for banen</a></li>
 </ol></nav>
 <section class="g card" id="nb-start"><h2><span class="n">1.</span>Kom i gang</h2>
-<p>Appen har fem faner nederst. <b>Øvelser</b> er der du finner og ser øvelser. <b>Ferdig økt</b> setter sammen en økt for deg. <b>Utkast</b> er økta du bygger nå, og <b>Lagrede økter</b> er de du har tatt vare på. <b>Tavle</b> er der du lager egne tavler.</p>
+<p>Appen har fem faner nederst. <b>Hjem</b> er der du starter: Hurtig økt, Øktplan og Konsepter. <b>Øvelser</b> er der du finner og ser øvelser. <b>Utkast</b> er økta du bygger nå, og <b>Lagrede økter</b> er de du har tatt vare på. <b>Tavle</b> er der du lager egne tavler.</p>
 <h3>Slik gjør du</h3><ol><li>Første gang du åpner appen, får du en rundtur på ett minutt.</li><li>Vil du se den igjen, trykk <span class="ui">⋯</span> øverst til høyre i Øvelser og så <span class="ui">Vis rundturen</span>.</li><li>Alt ligger i appen. Du trenger ingen konto, og den virker uten nett.</li></ol>
 <div class="ex"><b>Eksempel</b><p>Du står på banen en time før trening. Åpne <span class="ui">Øvelser</span>, finn en øvelse og trykk <span class="ui">Legg til</span>. Den ligger nå i <span class="ui">Utkast</span>, klar til å lagres.</p></div>
-<div class="figs p"><figure><img src="/guide/img/tour-nb.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Rundturen i appen: boble med «Fanene nederst» og de fem fanene"></figure></div>
+<div class="figs p"><figure><img src="/guide/img/home-nb.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Hjem, med de fem fanene nederst"></figure></div>
 </section>
 <section class="g card" id="nb-finn"><h2><span class="n">2.</span>Finn øvelser som passer</h2>
 <p>Lista viser bare det som passer deg. Velg tema øverst, og åpne <span class="ui">Filtre</span> for å snevre inn.</p>
 <h3>Slik gjør du</h3><ol><li>Velg et tema: <span class="ui">Angrep</span>, <span class="ui">Forsvar</span>, <span class="ui">Overgang</span> eller <span class="ui">Individ</span>.</li><li>Trykk <span class="ui">Filtre</span>. Velg et prinsipp, hvor mange <span class="ui">Spillere</span> du har, og hvor stor <span class="ui">Bane</span> du har.</li><li><span class="ui">Foreslått alder</span> er et forslag, ikke en grense. En trener kan godt bruke en øvelse for eldre spillere.</li><li>Under <span class="ui">Vis</span> kan du velge for eksempel bare øvelser med spill og motspill. Skriv i søkefeltet for å søke i navn og oppsett.</li><li>Trykk <span class="ui">Bare favoritter</span> for å se bare dem du har satt stjerne på.</li></ol>
-<div class="ex"><b>Eksempel</b><p>Du har 8 spillere i en gruppe på 12–13 år og vil øve på forsvar. Velg <span class="ui">Forsvar</span>, sett <span class="ui">Spillere</span> til 8 og <span class="ui">Foreslått alder</span> til 12–13 år. Da står det «7 av 168 øvelser», og du går gjennom de sju.</p></div>
+<div class="ex"><b>Eksempel</b><p>Du har 8 spillere i en gruppe på 12–13 år og vil øve på forsvar. Velg <span class="ui">Forsvar</span>, sett <span class="ui">Spillere</span> til 8 og <span class="ui">Foreslått alder</span> til 12–13 år. Da viser lista bare øvelsene som passer, og hvor mange det er.</p></div>
 <div class="figs p"><figure><img src="/guide/img/filter-nb.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Filtrene i Øvelser: tema, prinsipp, spillere, bane og foreslått alder"></figure></div>
 </section>
 <section class="g card" id="nb-se"><h2><span class="n">3.</span>Se en øvelse</h2>
@@ -167,10 +168,10 @@ footer{margin-top:24px}
 <div class="vid"><h3>Se en øvelse med pasningsteller</h3><video controls playsinline preload="none" poster="video/se-en-ovelse.jpg" src="video/se-en-ovelse.mp4" width="720" height="1600" aria-label="Se en øvelse med pasningsteller"></video><p class="soon">Videoen kommer snart.</p><p class="vdesc">Video, 34 sekunder, uten lyd: en øvelse åpnes og spilles av. Telleren i hjørnet av banen teller pasningene til tre og blir gul. Til slutt vises coaching-punktene.</p></div>
 </section>
 <section class="g card" id="nb-spiller"><h2><span class="n">4.</span>Se hva en spiller ser</h2>
-<p>Legg telefonen på siden, så fyller øvelsen skjermen. Trykk på en spiller. Du ser hvor kroppen peker, hva han ser, og hvilket løp som passer.</p>
-<h3>Slik gjør du</h3><ol><li>Legg telefonen på siden.</li><li>Trykk på en spiller. Synsfeltet vises som en kile, og en tekst forklarer hva han bør se etter.</li><li>Til høyre slår du visningene av og på: <span class="ui">Blikk og kropp</span>, <span class="ui">Bevegelse</span>, <span class="ui">Avstand til motspillere</span> og <span class="ui">Avstand til ballen</span>.</li><li>Trykk <span class="ui">Forklaring</span> hvis du lurer på hva en farge eller en strek betyr.</li></ol>
-<div class="ex"><b>Eksempel</b><p>I rondoen trykker du på blå 2. Synsfeltet viser hvor mye av ruta han ser nå, og teksten sier hvilken vei han bør snu seg for å se mer før ballen kommer.</p></div>
-<div class="figs l"><figure><img src="/guide/img/player-nb.jpg" width="860" height="396" loading="lazy" decoding="async" alt="En spiller er valgt: synsfeltet og teksten om hva han ser"></figure></div>
+<p>Legg telefonen på siden, så fyller øvelsen skjermen. Trykk på en spiller. Du ser hvor kroppen peker, hva spilleren ser, og hvilket løp som passer.</p>
+<h3>Slik gjør du</h3><ol><li>Legg telefonen på siden.</li><li>Trykk på en spiller. Synsfeltet vises som en kile, og en tekst forklarer hva spilleren bør se etter.</li><li>Til høyre slår du visningene av og på: <span class="ui">Blikk og kropp</span>, <span class="ui">Bevegelse</span>, <span class="ui">Avstand til motspillere</span> og <span class="ui">Avstand til ballen</span>.</li><li>Trykk <span class="ui">Forklaring</span> hvis du lurer på hva en farge eller en strek betyr.</li></ol>
+<div class="ex"><b>Eksempel</b><p>I rondoen trykker du på blå 2. Synsfeltet viser hvor mye av ruta spilleren ser nå, og teksten sier hvilken vei det lønner seg å snu seg for å se mer før ballen kommer.</p></div>
+<div class="figs l"><figure><img src="/guide/img/player-nb.jpg" width="860" height="396" loading="lazy" decoding="async" alt="En spiller er valgt: synsfeltet og teksten om hva spilleren ser"></figure></div>
 </section>
 <section class="g card" id="nb-knapper"><h2><span class="n">5.</span>Treneren og de andre knappene</h2>
 <p>Knappene til høyre viser mer av det som skjer. Du velger selv hvilke som står der: trykk tannhjulet (<span class="ui">Innstillinger</span>) og velg knapper.</p>
@@ -180,14 +181,14 @@ footer{margin-top:24px}
 </section>
 <section class="g card" id="nb-hvaom"><h2><span class="n">6.</span>Hva om? Flytt en spiller</h2>
 <p>Øvelsen kan fryses mens du flytter en spiller og ser hva som endrer seg. Slik forstår du rom og tid bedre.</p>
-<h3>Slik gjør du</h3><ol><li>Legg telefonen på siden og trykk på en spiller.</li><li>Dra spilleren til et annet sted.</li><li>Panelet sier hvor langt du flyttet ham, hvor nær nærmeste motspiller står nå, og hvor mye han ser.</li><li>Trykk <span class="ui">Sett tilbake</span> for å sette alle på plass igjen.</li></ol>
-<div class="ex"><b>Eksempel</b><p>Dra blå 2 inn mot midten. Panelet viser at nærmeste motspiller går fra 11 m til 5,3 m, og at han bare ser 51 % av ruta mot 88 % før. Der er det ikke smart å stå.</p></div>
-<div class="figs l"><figure><img src="/guide/img/whatif-nb.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Hva om?: en spiller er flyttet, og panelet viser avstand og hvor mye han ser"></figure></div>
+<h3>Slik gjør du</h3><ol><li>Legg telefonen på siden og trykk på en spiller.</li><li>Dra spilleren til et annet sted.</li><li>Panelet sier hvor langt du flyttet spilleren, hvor nær nærmeste motspiller står nå, og hvor mye spilleren ser.</li><li>Trykk <span class="ui">Sett tilbake</span> for å sette alle på plass igjen.</li></ol>
+<div class="ex"><b>Eksempel</b><p>Dra blå 2 inn mot midten. Panelet viser at nærmeste motspiller går fra 11 m til 5,3 m, og at blå 2 bare ser 51 % av ruta mot 88 % før. Der er det ikke smart å stå.</p></div>
+<div class="figs l"><figure><img src="/guide/img/whatif-nb.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Hva om?: en spiller er flyttet, og panelet viser avstand og hvor mye spilleren ser"></figure></div>
 </section>
 <section class="g card" id="nb-tredd"><h2><span class="n">7.</span>Se øvelsen i 3D</h2>
 <p>På telefoner med 3D vises banen i 3D når du legger telefonen på siden. Spillerne løper og ser seg rundt som i 2D, og rådene og reglene er de samme.</p>
 <h3>Slik gjør du</h3><ol><li>Legg telefonen på siden. Banen vises i 3D av seg selv.</li><li>Trykk <span class="ui">3D</span> øverst til venstre for å bytte til 2D, og igjen for å få 3D tilbake.</li><li>Trykk <span class="ui">Knapper</span> nederst for å velge kamera: <span class="ui">TV</span> følger ballen, og du kan også se fra sidelinja eller gjennom en spillers øyne.</li><li>Klyp for å zoome og dra for å flytte utsnittet. Dobbelttrykk for å se hele banen igjen.</li></ol>
-<div class="ex"><b>Eksempel</b><p>Velg kameraet <span class="ui">Spiller</span> og velg blå 6. Nå ser du rondoen slik han ser den, og kan se om han har tid og rom før ballen kommer.</p></div>
+<div class="ex"><b>Eksempel</b><p>Velg kameraet <span class="ui">Spiller</span> og velg blå 6. Nå ser du rondoen slik blå 6 ser den, og kan se om det er tid og rom før ballen kommer.</p></div>
 <p>Står ikke 3D på, har ikke telefonen 3D-visning, og du bruker 2D som før. Stående er det alltid 2D.</p>
 <div class="figs l"><figure><img src="/guide/img/threed-nb.jpg" width="860" height="396" loading="lazy" decoding="async" alt="En øvelse i 3D med TV-kamera"></figure><figure><img src="/guide/img/threedcam-nb.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Kameravalg i 3D: TV, sidelinje, spiller og zoom"></figure></div>
 </section>
@@ -200,16 +201,16 @@ footer{margin-top:24px}
 </section>
 <section class="g card" id="nb-undervis"><h2><span class="n">9.</span>Undervis: flytt spillere og ballen</h2>
 <p>Vil du vise spillerne noe, kan du flytte på dem selv. Øvelsen fryser, og du flytter spillere og ball dit du vil.</p>
-<h3>Slik gjør du</h3><ol><li>Legg telefonen på siden og trykk hånd-knappen (<span class="ui">Undervis</span>) nederst. Banen får en gul ramme.</li><li>Dra en spiller dit du vil ha ham. Dra ballen til en annen spiller, eller la den ligge fri.</li><li><span class="ui">Angre</span> og <span class="ui">Gjør om</span> tar deg et steg tilbake og fram. <span class="ui">Sett tilbake</span> setter alt som i tegningen.</li><li>Trykk <span class="ui">Ferdig</span> når du er ferdig.</li></ol>
-<div class="ex"><b>Eksempel</b><p>Du vil vise hva som skjer hvis ballen vippes bak forsvaret: sett ballen hos en annen spiller, og trykk på en kantspiller for å se hva han ser fra den nye plassen.</p></div>
+<h3>Slik gjør du</h3><ol><li>Legg telefonen på siden og trykk hånd-knappen (<span class="ui">Undervis</span>) nederst. Banen får en gul ramme.</li><li>Dra en spiller dit du vil. Dra ballen til en annen spiller, eller la den ligge fri.</li><li><span class="ui">Angre</span> og <span class="ui">Gjør om</span> tar deg et steg tilbake og fram. <span class="ui">Sett tilbake</span> setter alt som i tegningen.</li><li>Trykk <span class="ui">Ferdig</span> når du er ferdig.</li></ol>
+<div class="ex"><b>Eksempel</b><p>Du vil vise hva som skjer hvis ballen vippes bak forsvaret: sett ballen hos en annen spiller, og trykk på en kantspiller for å se hva kantspilleren ser fra den nye plassen.</p></div>
 <p>Ingenting lagres: stillingen forsvinner når du slår Undervis av eller bytter øvelse.</p>
 <div class="figs l"><figure><img src="/guide/img/teach-nb.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Undervis er på: gul ramme, Ferdig-knapp og angre-knapper"></figure></div>
 </section>
-<section class="g card" id="nb-okt"><h2><span class="n">10.</span>Ferdig økt</h2>
+<section class="g card" id="nb-okt"><h2><span class="n">10.</span>Hurtig økt</h2>
 <p>Trenger du en økt fort? Velg tema og tid, så setter appen sammen en økt som bygger seg opp.</p>
-<h3>Slik gjør du</h3><ol><li>Åpne <span class="ui">Ferdig økt</span>.</li><li>Velg <span class="ui">Tema</span>, hvor mange minutter du har, hvor mange <span class="ui">Spillere</span> og hvor stor <span class="ui">Bane</span>.</li><li>Du får noen øvelser som bygger seg opp, og fritt spill til slutt. Trykk på en øvelse for å se den.</li><li>Under <span class="ui">Fokus</span> står spørsmål og setninger du kan bruke som trener.</li><li>Vil du ha noe annet, trykk <span class="ui">Et annet forslag</span>. Trykk <span class="ui">Bruk som utkast</span> for å jobbe videre med økta.</li></ol>
+<h3>Slik gjør du</h3><ol><li>Åpne <span class="ui">Hurtig økt</span> på <span class="ui">Hjem</span>.</li><li>Velg <span class="ui">Tema</span>, hvor mange minutter du har, hvor mange <span class="ui">Spillere</span> og hvor stor <span class="ui">Bane</span>.</li><li>Du får noen øvelser som bygger seg opp, og fritt spill til slutt. Trykk på en øvelse for å se den.</li><li>Under <span class="ui">Fokus</span> står spørsmål og setninger du kan bruke som trener.</li><li>Vil du ha noe annet, trykk på knappen med de runde pilene. Trykk <span class="ui">Bruk som utkast</span> for å jobbe videre med økta.</li></ol>
 <div class="ex"><b>Eksempel</b><p>Tema «Vending av spill: til svak side», 60 minutter og 8 spillere gir 15 minutter aktivering, 25 minutter prinsippdel og 20 minutter fritt spill 4 mot 4.</p></div>
-<div class="figs p"><figure><img src="/guide/img/ready-nb.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Ferdig økt: tema, tid, spillere og en økt som bygger seg opp"></figure></div>
+<div class="figs p"><figure><img src="/guide/img/ready-nb.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Hurtig økt: tema, tid, spillere og en økt som bygger seg opp"></figure></div>
 </section>
 <section class="g card" id="nb-utkast"><h2><span class="n">11.</span>Utkast og lagrede økter</h2>
 <p>Det du legger til med <span class="ui">Legg til</span> havner i <span class="ui">Utkast</span>. Der setter du økta sammen og tar vare på den.</p>
@@ -263,13 +264,13 @@ footer{margin-top:24px}
 
 </section>
 <div class="card pad"><h2>Trenger du hjelp?</h2><p>Finner du ikke svaret her, står det mer på støttesida. Du kan også skrive til oss derfra.</p><a class="btn" href="/support/#nb">Gå til støtte</a></div>
-<footer><a href="/">Pitch Instincts</a> · <a href="/support/">Støtte</a> · <a href="/privacy/">Personvern</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
+<footer><a href="/">Pitch Instincts</a> · <a href="/support/">Støtte</a> · <a href="/privacy/">Personvern</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a> · <a href="https://www.youtube.com/@PitchInstincts">YouTube</a></footer>
 </div>
 
 <div class="L" id="en" lang="en">
-<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Language"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><span class="on" aria-current="true" lang="en"><span>EN</span></span><a data-l="sv" lang="sv" aria-label="Svenska" href="#sv"><span>SV</span></a><a data-l="da" lang="da" aria-label="Dansk" href="#da"><span>DA</span></a><a data-l="de" lang="de" aria-label="Deutsch" href="#de"><span>DE</span></a><a data-l="fi" lang="fi" aria-label="Suomi" href="#fi"><span>FI</span></a><a data-l="ja" lang="ja" aria-label="日本語" href="#ja"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Language: English"><span class="cur"><span>EN</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><span class="on" aria-current="true" lang="en">English</span><a data-l="sv" lang="sv" href="#sv">Svenska</a><a data-l="da" lang="da" href="#da">Dansk</a><a data-l="de" lang="de" href="#de">Deutsch</a><a data-l="fi" lang="fi" href="#fi">Suomi</a><a data-l="ja" lang="ja" href="#ja">日本語</a></p></div></details></nav></div>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Language"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><span class="on" aria-current="true" lang="en"><span>EN</span></span><a data-l="sv" lang="sv" aria-label="Svenska" href="#sv"><span>SV</span></a><a data-l="da" lang="da" aria-label="Dansk" href="#da"><span>DA</span></a><a data-l="de" lang="de" aria-label="Deutsch" href="#de"><span>DE</span></a><a data-l="fi" lang="fi" aria-label="Suomi" href="#fi"><span>FI</span></a><a data-l="ja" lang="ja" aria-label="日本語" href="#ja"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Language: English"><span class="cur"><span>EN</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><span class="on" aria-current="true" lang="en">English</span><a data-l="sv" lang="sv" href="#sv">Svenska</a><a data-l="da" lang="da" href="#da">Dansk</a><a data-l="de" lang="de" href="#de">Deutsch</a><a data-l="fi" lang="fi" href="#fi">Suomi</a><a data-l="ja" lang="ja" href="#ja">日本語</a></p></div></details></nav><a class="getapp" href="/app/?ct=nettside_guide">Download</a></div>
 <h1>How to use the app</h1>
-<p class="lead">A short guide for coaches. Every feature has an explanation, a few steps, an example and a picture. For version 1.31.</p>
+<p class="lead">A short guide for coaches. Every feature has an explanation, a few steps, an example and a picture. For version 1.32.</p>
 <p class="note">The pictures are from iPhone. The app is also available for Android.</p>
 <nav class="toc card" aria-label="Contents"><h2>Contents</h2><ol>
 <li><a href="#en-start">Getting started</a></li>
@@ -281,7 +282,7 @@ footer{margin-top:24px}
 <li><a href="#en-tredd">Watch the exercise in 3D</a></li>
 <li><a href="#en-zoomut">Zoom out: see where the exercise belongs</a></li>
 <li><a href="#en-undervis">Teach: move the players and the ball</a></li>
-<li><a href="#en-okt">Ready session</a></li>
+<li><a href="#en-okt">Quick session</a></li>
 <li><a href="#en-utkast">Draft and saved sessions</a></li>
 <li><a href="#en-oktplan">Session plan: the plan for the whole session</a></li>
 <li><a href="#en-tavle">Make your own board</a></li>
@@ -292,15 +293,15 @@ footer{margin-top:24px}
 <li><a href="#en-tips">Tips for the pitch</a></li>
 </ol></nav>
 <section class="g card" id="en-start"><h2><span class="n">1.</span>Getting started</h2>
-<p>The app has five tabs at the bottom. <b>Exercises</b> is where you find and watch exercises. <b>Ready session</b> puts a session together for you. <b>Draft</b> is the session you are building now, and <b>Saved sessions</b> are the ones you have kept. <b>Board</b> is where you make your own boards.</p>
+<p>The app has five tabs at the bottom. <b>Home</b> is where you start: Quick session, Session plan and Concepts. <b>Exercises</b> is where you find and watch exercises. <b>Draft</b> is the session you are building now, and <b>Saved sessions</b> are the ones you have kept. <b>Board</b> is where you make your own boards.</p>
 <h3>How to</h3><ol><li>The first time you open the app, you get a one-minute tour.</li><li>To see it again, tap <span class="ui">⋯</span> at the top right of Exercises and then <span class="ui">Show the tour</span>.</li><li>Everything is in the app. You need no account, and it works without internet.</li></ol>
 <div class="ex"><b>Example</b><p>You are at the pitch an hour before training. Open <span class="ui">Exercises</span>, find an exercise and tap <span class="ui">Add</span>. It is now in <span class="ui">Draft</span>, ready to be saved.</p></div>
-<div class="figs p"><figure><img src="/guide/img/tour-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="The tour: a bubble saying «The tabs» and the five tabs"></figure></div>
+<div class="figs p"><figure><img src="/guide/img/home-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Home, with the five tabs at the bottom"></figure></div>
 </section>
 <section class="g card" id="en-finn"><h2><span class="n">2.</span>Find exercises that fit</h2>
 <p>The list shows only what fits you. Pick a theme at the top, and open <span class="ui">Filters</span> to narrow it down.</p>
 <h3>How to</h3><ol><li>Pick a theme: <span class="ui">Attacking</span>, <span class="ui">Defending</span>, <span class="ui">Transition</span> or <span class="ui">Individual</span>.</li><li>Tap <span class="ui">Filters</span>. Choose a principle, how many <span class="ui">Players</span> you have and how big a <span class="ui">Pitch</span> you have.</li><li><span class="ui">Suggested age</span> is a suggestion, not a limit. A coach can well use an exercise made for older players.</li><li>Under <span class="ui">Show</span> you can pick, for example, only exercises with opposed play. Type in the search field to search names and set-ups.</li><li>Turn on <span class="ui">Favourites only</span> to see only the ones you have starred.</li></ol>
-<div class="ex"><b>Example</b><p>You have 8 players aged 12–13 and want to work on defending. Pick <span class="ui">Defending</span>, set <span class="ui">Players</span> to 8 and <span class="ui">Suggested age</span> to 12–13. The list says «7 of 168 exercises», and you go through the seven.</p></div>
+<div class="ex"><b>Example</b><p>You have 8 players aged 12–13 and want to work on defending. Pick <span class="ui">Defending</span>, set <span class="ui">Players</span> to 8 and <span class="ui">Suggested age</span> to 12–13. The list then shows only the exercises that fit, and how many there are.</p></div>
 <div class="figs p"><figure><img src="/guide/img/filter-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="The filters in Exercises: theme, principle, players, pitch and suggested age"></figure></div>
 </section>
 <section class="g card" id="en-se"><h2><span class="n">3.</span>Watch an exercise</h2>
@@ -311,10 +312,10 @@ footer{margin-top:24px}
 <div class="vid"><h3>Watch an exercise with the pass counter</h3><video controls playsinline preload="none" poster="video/se-en-ovelse.jpg" src="video/se-en-ovelse.mp4" width="720" height="1600" aria-label="Watch an exercise with the pass counter"></video><p class="soon">The video is coming soon.</p><p class="vdesc">Video, 34 seconds, no sound, text in Norwegian: an exercise is opened and played. The counter in the corner of the pitch counts the passes to three and turns yellow. At the end the coaching points are shown.</p></div>
 </section>
 <section class="g card" id="en-spiller"><h2><span class="n">4.</span>See what a player sees</h2>
-<p>Turn the phone sideways and the exercise fills the screen. Tap a player. You see where his body faces, what he sees and which run fits.</p>
-<h3>How to</h3><ol><li>Turn the phone sideways.</li><li>Tap a player. His field of view shows as a wedge, and a text says what he should look for.</li><li>On the right you turn the views on and off: <span class="ui">Vision and body</span>, <span class="ui">Movement</span>, <span class="ui">Distance to opponents</span> and <span class="ui">Distance to the ball</span>.</li><li>Tap <span class="ui">Key</span> if you wonder what a colour or a line means.</li></ol>
-<div class="ex"><b>Example</b><p>In the rondo, tap blue 2. The wedge shows how much of the box he sees now, and the text says which way he should turn to see more before the ball arrives.</p></div>
-<div class="figs l"><figure><img src="/guide/img/player-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="A player is selected: the field of view and the text about what he sees"></figure></div>
+<p>Turn the phone sideways and the exercise fills the screen. Tap a player. You see where the body faces, what the player sees and which run fits.</p>
+<h3>How to</h3><ol><li>Turn the phone sideways.</li><li>Tap a player. The field of view shows as a wedge, and a text says what the player should look for.</li><li>On the right you turn the views on and off: <span class="ui">Vision and body</span>, <span class="ui">Movement</span>, <span class="ui">Distance to opponents</span> and <span class="ui">Distance to the ball</span>.</li><li>Tap <span class="ui">Key</span> if you wonder what a colour or a line means.</li></ol>
+<div class="ex"><b>Example</b><p>In the rondo, tap blue 2. The wedge shows how much of the box the player sees now, and the text says which way to turn to see more before the ball arrives.</p></div>
+<div class="figs l"><figure><img src="/guide/img/player-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="A player is selected: the field of view and the text about what the player sees"></figure></div>
 </section>
 <section class="g card" id="en-knapper"><h2><span class="n">5.</span>The coach and the other buttons</h2>
 <p>The buttons on the right show more of what is going on. You choose which ones are there: tap the gear (<span class="ui">Settings</span>) and pick buttons.</p>
@@ -324,14 +325,14 @@ footer{margin-top:24px}
 </section>
 <section class="g card" id="en-hvaom"><h2><span class="n">6.</span>What if? Move a player</h2>
 <p>The exercise can be frozen while you move a player and see what changes. That is a good way to understand space and time.</p>
-<h3>How to</h3><ol><li>Turn the phone sideways and tap a player.</li><li>Drag the player somewhere else.</li><li>The panel says how far you moved him, how close the nearest opponent is now and how much he sees.</li><li>Tap <span class="ui">Put back</span> to put everyone back.</li></ol>
-<div class="ex"><b>Example</b><p>Drag blue 2 in towards the middle. The panel shows the nearest opponent going from 5.1 m to 2.7 m, and him seeing 49% of the box instead of 84%. Not a smart place to stand.</p></div>
-<div class="figs l"><figure><img src="/guide/img/whatif-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="What if?: a player has been moved, and the panel shows distance and how much he sees"></figure></div>
+<h3>How to</h3><ol><li>Turn the phone sideways and tap a player.</li><li>Drag the player somewhere else.</li><li>The panel says how far you moved the player, how close the nearest opponent is now and how much the player sees.</li><li>Tap <span class="ui">Put back</span> to put everyone back.</li></ol>
+<div class="ex"><b>Example</b><p>Drag blue 2 in towards the middle. The panel shows the nearest opponent going from 5.1 m to 2.7 m, and blue 2 seeing 49% of the box instead of 84%. Not a smart place to stand.</p></div>
+<div class="figs l"><figure><img src="/guide/img/whatif-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="What if?: a player has been moved, and the panel shows distance and how much the player sees"></figure></div>
 </section>
 <section class="g card" id="en-tredd"><h2><span class="n">7.</span>Watch the exercise in 3D</h2>
 <p>On phones with 3D the pitch shows in 3D when you turn the phone sideways. The players run and look around as in 2D, and the advice and the rules are the same.</p>
 <h3>How to</h3><ol><li>Turn the phone sideways. The pitch shows in 3D by itself.</li><li>Tap <span class="ui">3D</span> at the top left to switch to 2D, and again to get 3D back.</li><li>Tap <span class="ui">Buttons</span> at the bottom to pick a camera: <span class="ui">TV</span> follows the ball, and you can also watch from the sideline or through a player's eyes.</li><li>Pinch to zoom and drag to move the view. Double-tap to see the whole pitch again.</li></ol>
-<div class="ex"><b>Example</b><p>Pick the <span class="ui">Player</span> camera and choose blue 6. Now you see the rondo the way he sees it, and can tell whether he has time and space before the ball arrives.</p></div>
+<div class="ex"><b>Example</b><p>Pick the <span class="ui">Player</span> camera and choose blue 6. Now you see the rondo the way blue 6 sees it, and can tell whether there is time and space before the ball arrives.</p></div>
 <p>If 3D is not on, the phone has no 3D view, and you use 2D as before. Held upright it is always 2D.</p>
 <div class="figs l"><figure><img src="/guide/img/threed-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="An exercise in 3D with the TV camera"></figure><figure><img src="/guide/img/threedcam-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Camera choices in 3D: TV, sideline, player and zoom"></figure></div>
 </section>
@@ -344,16 +345,16 @@ footer{margin-top:24px}
 </section>
 <section class="g card" id="en-undervis"><h2><span class="n">9.</span>Teach: move the players and the ball</h2>
 <p>To show the players something, move them yourself. The exercise freezes, and you move players and ball where you want.</p>
-<h3>How to</h3><ol><li>Turn the phone sideways and tap the hand button (<span class="ui">Teach</span>) at the bottom. The pitch gets a yellow frame.</li><li>Drag a player where you want him. Drag the ball to another player, or leave it loose.</li><li><span class="ui">Undo</span> and <span class="ui">Redo</span> take you a step back and forward. <span class="ui">Put back</span> sets everything as in the drawing.</li><li>Tap <span class="ui">Done</span> when you are finished.</li></ol>
-<div class="ex"><b>Example</b><p>You want to show what happens if the ball is lofted behind the defence: put the ball with another player, and tap a winger to see what he sees from the new spot.</p></div>
+<h3>How to</h3><ol><li>Turn the phone sideways and tap the hand button (<span class="ui">Teach</span>) at the bottom. The pitch gets a yellow frame.</li><li>Drag a player where you want. Drag the ball to another player, or leave it loose.</li><li><span class="ui">Undo</span> and <span class="ui">Redo</span> take you a step back and forward. <span class="ui">Put back</span> sets everything as in the drawing.</li><li>Tap <span class="ui">Done</span> when you are finished.</li></ol>
+<div class="ex"><b>Example</b><p>You want to show what happens if the ball is lofted behind the defence: put the ball with another player, and tap a winger to see what the winger sees from the new spot.</p></div>
 <p>Nothing is saved: the position goes away when you turn Teach off or change exercise.</p>
 <div class="figs l"><figure><img src="/guide/img/teach-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Teach is on: yellow frame, Done button and undo buttons"></figure></div>
 </section>
-<section class="g card" id="en-okt"><h2><span class="n">10.</span>Ready session</h2>
+<section class="g card" id="en-okt"><h2><span class="n">10.</span>Quick session</h2>
 <p>Need a session fast? Pick a theme and a time, and the app puts together a session that builds up.</p>
-<h3>How to</h3><ol><li>Open <span class="ui">Ready session</span>.</li><li>Pick a <span class="ui">Theme</span>, how many minutes you have, how many <span class="ui">Players</span> and how big a <span class="ui">Pitch</span>.</li><li>You get a few exercises that build up, and free play at the end. Tap an exercise to watch it.</li><li>Under <span class="ui">Focus</span> are questions and phrases you can use as a coach.</li><li>Want something else? Tap <span class="ui">Another suggestion</span>. Tap <span class="ui">Use as draft</span> to keep working on the session.</li></ol>
+<h3>How to</h3><ol><li>Open <span class="ui">Quick session</span> on <span class="ui">Home</span>.</li><li>Pick a <span class="ui">Theme</span>, how many minutes you have, how many <span class="ui">Players</span> and how big a <span class="ui">Pitch</span>.</li><li>You get a few exercises that build up, and free play at the end. Tap an exercise to watch it.</li><li>Under <span class="ui">Focus</span> are questions and phrases you can use as a coach.</li><li>Want something else? Tap the button with the round arrows. Tap <span class="ui">Use as draft</span> to keep working on the session.</li></ol>
 <div class="ex"><b>Example</b><p>The theme «Switching play: to the weak side», 60 minutes and 8 players gives 15 minutes of activation, 25 minutes of principle part and 20 minutes of free play, 4 v 4.</p></div>
-<div class="figs p"><figure><img src="/guide/img/ready-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Ready session: theme, time, players and a session that builds up"></figure></div>
+<div class="figs p"><figure><img src="/guide/img/ready-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Quick session: choose a theme, time, players and pitch"></figure></div>
 </section>
 <section class="g card" id="en-utkast"><h2><span class="n">11.</span>Draft and saved sessions</h2>
 <p>What you add with <span class="ui">Add</span> ends up in <span class="ui">Draft</span>. There you put the session together and keep it.</p>
@@ -407,13 +408,13 @@ footer{margin-top:24px}
 
 </section>
 <div class="card pad"><h2>Need help?</h2><p>If you cannot find the answer here, there is more on the support page. You can also write to us from there.</p><a class="btn" href="/support/#en">Go to support</a></div>
-<footer><a href="/">Pitch Instincts</a> · <a href="/support/">Support</a> · <a href="/privacy/">Privacy</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
+<footer><a href="/">Pitch Instincts</a> · <a href="/support/">Support</a> · <a href="/privacy/">Privacy</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a> · <a href="https://www.youtube.com/@PitchInstincts">YouTube</a></footer>
 </div>
 
 <div class="L" id="sv" lang="sv">
-<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Språk"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><span class="on" aria-current="true" lang="sv"><span>SV</span></span><a data-l="da" lang="da" aria-label="Dansk" href="#da"><span>DA</span></a><a data-l="de" lang="de" aria-label="Deutsch" href="#de"><span>DE</span></a><a data-l="fi" lang="fi" aria-label="Suomi" href="#fi"><span>FI</span></a><a data-l="ja" lang="ja" aria-label="日本語" href="#ja"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Språk: Svenska"><span class="cur"><span>SV</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><span class="on" aria-current="true" lang="sv">Svenska</span><a data-l="da" lang="da" href="#da">Dansk</a><a data-l="de" lang="de" href="#de">Deutsch</a><a data-l="fi" lang="fi" href="#fi">Suomi</a><a data-l="ja" lang="ja" href="#ja">日本語</a></p></div></details></nav></div>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Språk"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><span class="on" aria-current="true" lang="sv"><span>SV</span></span><a data-l="da" lang="da" aria-label="Dansk" href="#da"><span>DA</span></a><a data-l="de" lang="de" aria-label="Deutsch" href="#de"><span>DE</span></a><a data-l="fi" lang="fi" aria-label="Suomi" href="#fi"><span>FI</span></a><a data-l="ja" lang="ja" aria-label="日本語" href="#ja"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Språk: Svenska"><span class="cur"><span>SV</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><span class="on" aria-current="true" lang="sv">Svenska</span><a data-l="da" lang="da" href="#da">Dansk</a><a data-l="de" lang="de" href="#de">Deutsch</a><a data-l="fi" lang="fi" href="#fi">Suomi</a><a data-l="ja" lang="ja" href="#ja">日本語</a></p></div></details></nav><a class="getapp" href="/app/?ct=nettside_guide">Ladda ned</a></div>
 <h1>Så använder du appen</h1>
-<p class="lead">En kort guide för dig som är tränare. Varje funktion har en förklaring, några steg, ett exempel och en bild. Gäller version 1.31.</p>
+<p class="lead">En kort guide för dig som är tränare. Varje funktion har en förklaring, några steg, ett exempel och en bild. Gäller version 1.32.</p>
 <p class="note">Bilderna är från iPhone och visar appen på engelska. Appen finns också för Android.</p>
 <nav class="toc card" aria-label="Innehåll"><h2>Innehåll</h2><ol>
 <li><a href="#sv-start">Kom igång</a></li>
@@ -425,7 +426,7 @@ footer{margin-top:24px}
 <li><a href="#sv-tredd">Titta på övningen i 3D</a></li>
 <li><a href="#sv-zoomut">Zooma ut: se var övningen hör hemma</a></li>
 <li><a href="#sv-undervis">Undervisa: flytta spelare och bollen</a></li>
-<li><a href="#sv-okt">Färdigt träningspass</a></li>
+<li><a href="#sv-okt">Snabbpass</a></li>
 <li><a href="#sv-utkast">Utkast och sparade träningspass</a></li>
 <li><a href="#sv-oktplan">Träningsplan: planen för hela passet</a></li>
 <li><a href="#sv-tavle">Gör din egen tavla</a></li>
@@ -436,15 +437,15 @@ footer{margin-top:24px}
 <li><a href="#sv-tips">Tips för planen</a></li>
 </ol></nav>
 <section class="g card" id="sv-start"><h2><span class="n">1.</span>Kom igång</h2>
-<p>Appen har fem flikar längst ned. <b>Övningar</b> är där du hittar och tittar på övningar. <b>Färdigt träningspass</b> sätter ihop ett träningspass åt dig. <b>Utkast</b> är passet du bygger just nu, och <b>Sparade träningspass</b> är de du har sparat. <b>Tavla</b> är där du gör egna tavlor.</p>
+<p>Appen har fem flikar längst ned. <b>Hem</b> är där du börjar: Snabbpass, Träningsplan och Koncept. <b>Övningar</b> är där du hittar och tittar på övningar. <b>Utkast</b> är passet du bygger just nu, och <b>Sparade träningspass</b> är de du har sparat. <b>Tavla</b> är där du gör egna tavlor.</p>
 <h3>Så gör du</h3><ol><li>Första gången du öppnar appen får du en rundtur på en minut.</li><li>Vill du se den igen trycker du på <span class="ui">⋯</span> uppe till höger i Övningar och sedan på <span class="ui">Visa rundturen</span>.</li><li>Allt finns i appen. Du behöver inget konto, och den fungerar utan internet.</li></ol>
 <div class="ex"><b>Exempel</b><p>Du står på planen en timme före träningen. Öppna <span class="ui">Övningar</span>, hitta en övning och tryck på <span class="ui">Lägg till</span>. Den ligger nu i <span class="ui">Utkast</span>, redo att sparas.</p></div>
-<div class="figs p"><figure><img src="/guide/img/tour-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Rundturen i appen: en pratbubbla med ”Flikarna längst ned” och de fem flikarna"></figure></div>
+<div class="figs p"><figure><img src="/guide/img/home-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Hem, med de fem flikarna längst ned"></figure></div>
 </section>
 <section class="g card" id="sv-finn"><h2><span class="n">2.</span>Hitta övningar som passar</h2>
 <p>Listan visar bara det som passar dig. Välj tema högst upp och öppna <span class="ui">Filter</span> för att snäva in.</p>
 <h3>Så gör du</h3><ol><li>Välj ett tema: <span class="ui">Anfall</span>, <span class="ui">Försvar</span>, <span class="ui">Omställning</span> eller <span class="ui">Individuellt</span>.</li><li>Tryck på <span class="ui">Filter</span>. Välj en princip, hur många <span class="ui">Spelare</span> du har och hur stor <span class="ui">Plan</span> du har.</li><li><span class="ui">Rekommenderad ålder</span> är ett förslag, inte en gräns. En tränare kan gott använda en övning för äldre spelare.</li><li>Under <span class="ui">Visa</span> kan du till exempel välja bara övningar med spel och motspel. Skriv i sökfältet för att söka bland namn och upplägg.</li><li>Tryck på <span class="ui">Bara favoriter</span> för att se bara de du har satt stjärna på.</li></ol>
-<div class="ex"><b>Exempel</b><p>Du har 8 spelare i en grupp på 12–13 år och vill öva försvarsspel. Välj <span class="ui">Försvar</span>, sätt <span class="ui">Spelare</span> till 8 och <span class="ui">Rekommenderad ålder</span> till 12–13 år. Då står det ”7 av 168 övningar”, och du går igenom de sju.</p></div>
+<div class="ex"><b>Exempel</b><p>Du har 8 spelare i en grupp på 12–13 år och vill öva försvarsspel. Välj <span class="ui">Försvar</span>, sätt <span class="ui">Spelare</span> till 8 och <span class="ui">Rekommenderad ålder</span> till 12–13 år. Då visar listan bara övningarna som passar, och hur många de är.</p></div>
 <div class="figs p"><figure><img src="/guide/img/filter-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Filtren i Övningar: tema, princip, spelare, plan och rekommenderad ålder"></figure></div>
 </section>
 <section class="g card" id="sv-se"><h2><span class="n">3.</span>Titta på en övning</h2>
@@ -455,10 +456,10 @@ footer{margin-top:24px}
 <div class="vid"><h3>Se en övning med passningsräknare</h3><video controls playsinline preload="none" poster="video/se-en-ovelse.jpg" src="video/se-en-ovelse.mp4" width="720" height="1600" aria-label="Se en övning med passningsräknare"></video><p class="soon">Videon kommer snart.</p><p class="vdesc">Video, 34 sekunder, utan ljud, text på norska: en övning öppnas och spelas upp. Räknaren i hörnet av planen räknar passningarna till tre och blir gul. Till sist visas coachingpunkterna.</p></div>
 </section>
 <section class="g card" id="sv-spiller"><h2><span class="n">4.</span>Se vad en spelare ser</h2>
-<p>Lägg telefonen på sidan, så fyller övningen skärmen. Tryck på en spelare. Du ser vart kroppen pekar, vad han ser och vilket löp som passar.</p>
-<h3>Så gör du</h3><ol><li>Lägg telefonen på sidan.</li><li>Tryck på en spelare. Synfältet visas som en kil, och en text förklarar vad han bör titta efter.</li><li>Till höger slår du på och av visningarna: <span class="ui">Blick och kropp</span>, <span class="ui">Rörelse</span>, <span class="ui">Avstånd till motståndare</span> och <span class="ui">Avstånd till bollen</span>.</li><li>Tryck på <span class="ui">Förklaring</span> om du undrar vad en färg eller en linje betyder.</li></ol>
-<div class="ex"><b>Exempel</b><p>I rondon trycker du på blå 2. Synfältet visar hur mycket av rutan han ser nu, och texten säger vilket håll han bör vända sig åt för att se mer innan bollen kommer.</p></div>
-<div class="figs l"><figure><img src="/guide/img/player-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="En spelare är vald: synfältet och texten om vad han ser"></figure></div>
+<p>Lägg telefonen på sidan, så fyller övningen skärmen. Tryck på en spelare. Du ser vart kroppen pekar, vad spelaren ser och vilket löp som passar.</p>
+<h3>Så gör du</h3><ol><li>Lägg telefonen på sidan.</li><li>Tryck på en spelare. Synfältet visas som en kil, och en text förklarar vad spelaren bör titta efter.</li><li>Till höger slår du på och av visningarna: <span class="ui">Blick och kropp</span>, <span class="ui">Rörelse</span>, <span class="ui">Avstånd till motståndare</span> och <span class="ui">Avstånd till bollen</span>.</li><li>Tryck på <span class="ui">Förklaring</span> om du undrar vad en färg eller en linje betyder.</li></ol>
+<div class="ex"><b>Exempel</b><p>I rondon trycker du på blå 2. Synfältet visar hur mycket av rutan spelaren ser nu, och texten säger åt vilket håll det lönar sig att vända sig för att se mer innan bollen kommer.</p></div>
+<div class="figs l"><figure><img src="/guide/img/player-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="En spelare är vald: synfältet och texten om vad spelaren ser"></figure></div>
 </section>
 <section class="g card" id="sv-knapper"><h2><span class="n">5.</span>Tränaren och de andra knapparna</h2>
 <p>Knapparna till höger visar mer av det som händer. Du väljer själv vilka som ska finnas där: tryck på kugghjulet (<span class="ui">Inställningar</span>) och välj knappar.</p>
@@ -468,14 +469,14 @@ footer{margin-top:24px}
 </section>
 <section class="g card" id="sv-hvaom"><h2><span class="n">6.</span>Vad händer om? Flytta en spelare</h2>
 <p>Övningen kan frysas medan du flyttar en spelare och ser vad som förändras. Då förstår du yta och tid bättre.</p>
-<h3>Så gör du</h3><ol><li>Lägg telefonen på sidan och tryck på en spelare.</li><li>Dra spelaren till en annan plats.</li><li>Panelen säger hur långt du flyttade honom, hur nära närmaste motspelare står nu och hur mycket han ser.</li><li>Tryck på <span class="ui">Sätt tillbaka</span> för att sätta tillbaka alla.</li></ol>
-<div class="ex"><b>Exempel</b><p>Dra blå 2 in mot mitten. Panelen visar att närmaste motspelare går från 11 m till 5,3 m, och att han bara ser 51 % av rutan mot 88 % förut. Där är det inte smart att stå.</p></div>
-<div class="figs l"><figure><img src="/guide/img/whatif-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Vad händer om?: en spelare har flyttats, och panelen visar avstånd och hur mycket han ser"></figure></div>
+<h3>Så gör du</h3><ol><li>Lägg telefonen på sidan och tryck på en spelare.</li><li>Dra spelaren till en annan plats.</li><li>Panelen säger hur långt du flyttade spelaren, hur nära närmaste motspelare står nu och hur mycket spelaren ser.</li><li>Tryck på <span class="ui">Sätt tillbaka</span> för att sätta tillbaka alla.</li></ol>
+<div class="ex"><b>Exempel</b><p>Dra blå 2 in mot mitten. Panelen visar att närmaste motspelare går från 11 m till 5,3 m, och att blå 2 bara ser 51 % av rutan mot 88 % förut. Där är det inte smart att stå.</p></div>
+<div class="figs l"><figure><img src="/guide/img/whatif-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Vad händer om?: en spelare har flyttats, och panelen visar avstånd och hur mycket spelaren ser"></figure></div>
 </section>
 <section class="g card" id="sv-tredd"><h2><span class="n">7.</span>Titta på övningen i 3D</h2>
 <p>På telefoner med 3D visas planen i 3D när du lägger telefonen på sidan. Spelarna springer och tittar sig omkring som i 2D, och råden och reglerna är desamma.</p>
 <h3>Så gör du</h3><ol><li>Lägg telefonen på sidan. Planen visas i 3D av sig själv.</li><li>Tryck på <span class="ui">3D</span> uppe till vänster för att byta till 2D, och igen för att få tillbaka 3D.</li><li>Tryck på <span class="ui">Knappar</span> längst ned för att välja kamera: <span class="ui">TV</span> följer bollen, och du kan också titta från sidlinjen eller genom en spelares ögon.</li><li>Nyp för att zooma och dra för att flytta utsnittet. Dubbeltryck för att se hela planen igen.</li></ol>
-<div class="ex"><b>Exempel</b><p>Välj kameran <span class="ui">Spelare</span> och välj blå 6. Nu ser du rondon så som han ser den, och kan se om han har tid och yta innan bollen kommer.</p></div>
+<div class="ex"><b>Exempel</b><p>Välj kameran <span class="ui">Spelare</span> och välj blå 6. Nu ser du rondon så som blå 6 ser den, och kan se om det finns tid och yta innan bollen kommer.</p></div>
 <p>Är inte 3D på har telefonen ingen 3D-visning, och då använder du 2D som förut. Hållen stående är det alltid 2D.</p>
 <div class="figs l"><figure><img src="/guide/img/threed-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="En övning i 3D med TV-kamera"></figure><figure><img src="/guide/img/threedcam-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Kameraval i 3D: TV, sidlinje, spelare och zoom"></figure></div>
 </section>
@@ -488,16 +489,16 @@ footer{margin-top:24px}
 </section>
 <section class="g card" id="sv-undervis"><h2><span class="n">9.</span>Undervisa: flytta spelare och bollen</h2>
 <p>Vill du visa spelarna något kan du flytta dem själv. Övningen fryser, och du flyttar spelare och boll dit du vill.</p>
-<h3>Så gör du</h3><ol><li>Lägg telefonen på sidan och tryck på hand-knappen (<span class="ui">Undervisa</span>) längst ned. Planen får en gul ram.</li><li>Dra en spelare dit du vill ha honom. Dra bollen till en annan spelare, eller låt den ligga fri.</li><li><span class="ui">Ångra</span> och <span class="ui">Gör om</span> tar dig ett steg bakåt och framåt. <span class="ui">Sätt tillbaka</span> sätter allt som i ritningen.</li><li>Tryck på <span class="ui">Klar</span> när du är klar.</li></ol>
-<div class="ex"><b>Exempel</b><p>Du vill visa vad som händer om bollen lobbas bakom försvaret: sätt bollen hos en annan spelare och tryck på en ytterspelare för att se vad han ser från den nya platsen.</p></div>
+<h3>Så gör du</h3><ol><li>Lägg telefonen på sidan och tryck på hand-knappen (<span class="ui">Undervisa</span>) längst ned. Planen får en gul ram.</li><li>Dra en spelare dit du vill. Dra bollen till en annan spelare, eller låt den ligga fri.</li><li><span class="ui">Ångra</span> och <span class="ui">Gör om</span> tar dig ett steg bakåt och framåt. <span class="ui">Sätt tillbaka</span> sätter allt som i ritningen.</li><li>Tryck på <span class="ui">Klar</span> när du är klar.</li></ol>
+<div class="ex"><b>Exempel</b><p>Du vill visa vad som händer om bollen lobbas bakom försvaret: sätt bollen hos en annan spelare och tryck på en ytterspelare för att se vad ytterspelaren ser från den nya platsen.</p></div>
 <p>Ingenting sparas: läget försvinner när du slår av Undervisa eller byter övning.</p>
 <div class="figs l"><figure><img src="/guide/img/teach-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Undervisa är på: gul ram, Klar-knapp och ångra-knappar"></figure></div>
 </section>
-<section class="g card" id="sv-okt"><h2><span class="n">10.</span>Färdigt träningspass</h2>
+<section class="g card" id="sv-okt"><h2><span class="n">10.</span>Snabbpass</h2>
 <p>Behöver du ett träningspass fort? Välj tema och tid, så sätter appen ihop ett pass som byggs upp.</p>
-<h3>Så gör du</h3><ol><li>Öppna <span class="ui">Färdigt träningspass</span>.</li><li>Välj <span class="ui">Tema</span>, hur många minuter du har, hur många <span class="ui">Spelare</span> och hur stor <span class="ui">Plan</span>.</li><li>Du får några övningar som byggs upp, och fritt spel till sist. Tryck på en övning för att se den.</li><li>Under <span class="ui">Fokus</span> finns frågor och meningar du kan använda som tränare.</li><li>Vill du ha något annat trycker du på <span class="ui">Ett annat förslag</span>. Tryck på <span class="ui">Använd som utkast</span> för att jobba vidare med passet.</li></ol>
+<h3>Så gör du</h3><ol><li>Öppna <span class="ui">Snabbpass</span> på <span class="ui">Hem</span>.</li><li>Välj <span class="ui">Tema</span>, hur många minuter du har, hur många <span class="ui">Spelare</span> och hur stor <span class="ui">Plan</span>.</li><li>Du får några övningar som byggs upp, och fritt spel till sist. Tryck på en övning för att se den.</li><li>Under <span class="ui">Fokus</span> finns frågor och meningar du kan använda som tränare.</li><li>Vill du ha något annat trycker du på knappen med de runda pilarna. Tryck på <span class="ui">Använd som utkast</span> för att jobba vidare med passet.</li></ol>
 <div class="ex"><b>Exempel</b><p>Temat ”Spelvändning: till svag sida”, 60 minuter och 8 spelare ger 15 minuters aktivering, 25 minuters principdel och 20 minuters fritt spel 4 mot 4.</p></div>
-<div class="figs p"><figure><img src="/guide/img/ready-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Färdigt träningspass: tema, tid, spelare och ett pass som byggs upp"></figure></div>
+<div class="figs p"><figure><img src="/guide/img/ready-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Snabbpass: tema, tid, spelare och ett pass som byggs upp"></figure></div>
 </section>
 <section class="g card" id="sv-utkast"><h2><span class="n">11.</span>Utkast och sparade träningspass</h2>
 <p>Det du lägger till med <span class="ui">Lägg till</span> hamnar i <span class="ui">Utkast</span>. Där sätter du ihop passet och sparar det.</p>
@@ -551,13 +552,13 @@ footer{margin-top:24px}
 
 </section>
 <div class="card pad"><h2>Behöver du hjälp?</h2><p>Hittar du inte svaret här finns det mer på supportsidan. Du kan också skriva till oss därifrån.</p><a class="btn" href="/support/#sv">Gå till support</a></div>
-<footer><a href="/">Pitch Instincts</a> · <a href="/support/">Support</a> · <a href="/privacy/">Integritet</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
+<footer><a href="/">Pitch Instincts</a> · <a href="/support/">Support</a> · <a href="/privacy/">Integritet</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a> · <a href="https://www.youtube.com/@PitchInstincts">YouTube</a></footer>
 </div>
 
 <div class="L" id="da" lang="da">
-<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Sprog"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="sv" lang="sv" aria-label="Svenska" href="#sv"><span>SV</span></a><span class="on" aria-current="true" lang="da"><span>DA</span></span><a data-l="de" lang="de" aria-label="Deutsch" href="#de"><span>DE</span></a><a data-l="fi" lang="fi" aria-label="Suomi" href="#fi"><span>FI</span></a><a data-l="ja" lang="ja" aria-label="日本語" href="#ja"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Sprog: Dansk"><span class="cur"><span>DA</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><a data-l="sv" lang="sv" href="#sv">Svenska</a><span class="on" aria-current="true" lang="da">Dansk</span><a data-l="de" lang="de" href="#de">Deutsch</a><a data-l="fi" lang="fi" href="#fi">Suomi</a><a data-l="ja" lang="ja" href="#ja">日本語</a></p></div></details></nav></div>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Sprog"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="sv" lang="sv" aria-label="Svenska" href="#sv"><span>SV</span></a><span class="on" aria-current="true" lang="da"><span>DA</span></span><a data-l="de" lang="de" aria-label="Deutsch" href="#de"><span>DE</span></a><a data-l="fi" lang="fi" aria-label="Suomi" href="#fi"><span>FI</span></a><a data-l="ja" lang="ja" aria-label="日本語" href="#ja"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Sprog: Dansk"><span class="cur"><span>DA</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><a data-l="sv" lang="sv" href="#sv">Svenska</a><span class="on" aria-current="true" lang="da">Dansk</span><a data-l="de" lang="de" href="#de">Deutsch</a><a data-l="fi" lang="fi" href="#fi">Suomi</a><a data-l="ja" lang="ja" href="#ja">日本語</a></p></div></details></nav><a class="getapp" href="/app/?ct=nettside_guide">Download</a></div>
 <h1>Sådan bruger du appen</h1>
-<p class="lead">En kort vejledning til dig, der er træner. Hver funktion har en forklaring, nogle trin, et eksempel og et billede. Gælder version 1.31.</p>
+<p class="lead">En kort vejledning til dig, der er træner. Hver funktion har en forklaring, nogle trin, et eksempel og et billede. Gælder version 1.32.</p>
 <p class="note">Billederne er fra iPhone og viser appen på engelsk. Appen findes også til Android.</p>
 <nav class="toc card" aria-label="Indhold"><h2>Indhold</h2><ol>
 <li><a href="#da-start">Kom i gang</a></li>
@@ -569,7 +570,7 @@ footer{margin-top:24px}
 <li><a href="#da-tredd">Se øvelsen i 3D</a></li>
 <li><a href="#da-zoomut">Zoom ud: se, hvor øvelsen hører hjemme</a></li>
 <li><a href="#da-undervis">Undervis: flyt spillere og bolden</a></li>
-<li><a href="#da-okt">Færdig træning</a></li>
+<li><a href="#da-okt">Hurtig træning</a></li>
 <li><a href="#da-utkast">Kladde og gemte træninger</a></li>
 <li><a href="#da-oktplan">Træningsplan: planen for hele træningen</a></li>
 <li><a href="#da-tavle">Lav din egen tavle</a></li>
@@ -580,15 +581,15 @@ footer{margin-top:24px}
 <li><a href="#da-tips">Tips til banen</a></li>
 </ol></nav>
 <section class="g card" id="da-start"><h2><span class="n">1.</span>Kom i gang</h2>
-<p>Appen har fem faner nederst. <b>Øvelser</b> er der, hvor du finder og ser øvelser. <b>Færdig træning</b> sætter en træning sammen til dig. <b>Kladde</b> er den træning, du bygger nu, og <b>Gemte</b> er dem, du har gemt. <b>Tavle</b> er der, hvor du laver egne tavler.</p>
+<p>Appen har fem faner nederst. <b>Hjem</b> er der, hvor du starter: Hurtig træning, Træningsplan og Koncepter. <b>Øvelser</b> er der, hvor du finder og ser øvelser. <b>Kladde</b> er den træning, du bygger nu, og <b>Gemte</b> er dem, du har gemt. <b>Tavle</b> er der, hvor du laver egne tavler.</p>
 <h3>Sådan gør du</h3><ol><li>Første gang du åbner appen, får du en rundvisning på ét minut.</li><li>Vil du se den igen, trykker du på <span class="ui">⋯</span> øverst til højre i Øvelser og så på <span class="ui">Vis rundvisningen</span>.</li><li>Alt ligger i appen. Du behøver ingen konto, og den virker uden net.</li></ol>
 <div class="ex"><b>Eksempel</b><p>Du står på banen en time før træning. Åbn <span class="ui">Øvelser</span>, find en øvelse og tryk på <span class="ui">Tilføj</span>. Den ligger nu i <span class="ui">Kladde</span>, klar til at blive gemt.</p></div>
-<div class="figs p"><figure><img src="/guide/img/tour-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Rundvisningen i appen: en taleboble med ”Fanerne nederst” og de fem faner"></figure></div>
+<div class="figs p"><figure><img src="/guide/img/home-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Hjem, med de fem faner nederst"></figure></div>
 </section>
 <section class="g card" id="da-finn"><h2><span class="n">2.</span>Find øvelser, der passer</h2>
 <p>Listen viser kun det, der passer til dig. Vælg tema øverst, og åbn <span class="ui">Filtre</span> for at indsnævre.</p>
 <h3>Sådan gør du</h3><ol><li>Vælg et tema: <span class="ui">Angreb</span>, <span class="ui">Forsvar</span>, <span class="ui">Omstilling</span> eller <span class="ui">Individuel</span>.</li><li>Tryk på <span class="ui">Filtre</span>. Vælg et princip, hvor mange <span class="ui">Spillere</span> du har, og hvor stor en <span class="ui">Bane</span> du har.</li><li><span class="ui">Anbefalet alder</span> er et forslag, ikke en grænse. En træner kan godt bruge en øvelse til ældre spillere.</li><li>Under <span class="ui">Vis</span> kan du for eksempel vælge kun øvelser med spil og modspil. Skriv i søgefeltet for at søge i navne og opsætninger.</li><li>Tryk på <span class="ui">Kun favoritter</span> for kun at se dem, du har sat en stjerne på.</li></ol>
-<div class="ex"><b>Eksempel</b><p>Du har 8 spillere i en gruppe på 12–13 år og vil øve forsvarsspil. Vælg <span class="ui">Forsvar</span>, sæt <span class="ui">Spillere</span> til 8 og <span class="ui">Anbefalet alder</span> til 12–13 år. Så står der ”7 af 168 øvelser”, og du går de syv igennem.</p></div>
+<div class="ex"><b>Eksempel</b><p>Du har 8 spillere i en gruppe på 12–13 år og vil øve forsvarsspil. Vælg <span class="ui">Forsvar</span>, sæt <span class="ui">Spillere</span> til 8 og <span class="ui">Anbefalet alder</span> til 12–13 år. Så viser listen kun de øvelser, der passer, og hvor mange der er.</p></div>
 <div class="figs p"><figure><img src="/guide/img/filter-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Filtrene i Øvelser: tema, princip, spillere, bane og anbefalet alder"></figure></div>
 </section>
 <section class="g card" id="da-se"><h2><span class="n">3.</span>Se en øvelse</h2>
@@ -599,10 +600,10 @@ footer{margin-top:24px}
 <div class="vid"><h3>Se en øvelse med afleveringstæller</h3><video controls playsinline preload="none" poster="video/se-en-ovelse.jpg" src="video/se-en-ovelse.mp4" width="720" height="1600" aria-label="Se en øvelse med afleveringstæller"></video><p class="soon">Videoen kommer snart.</p><p class="vdesc">Video, 34 sekunder, uden lyd, tekst på norsk: en øvelse åbnes og afspilles. Tælleren i hjørnet af banen tæller afleveringerne til tre og bliver gul. Til sidst vises coachingpunkterne.</p></div>
 </section>
 <section class="g card" id="da-spiller"><h2><span class="n">4.</span>Se hvad en spiller ser</h2>
-<p>Læg telefonen på siden, så fylder øvelsen skærmen. Tryk på en spiller. Du ser, hvor kroppen peger hen, hvad han ser, og hvilket løb der passer.</p>
-<h3>Sådan gør du</h3><ol><li>Læg telefonen på siden.</li><li>Tryk på en spiller. Synsfeltet vises som en kile, og en tekst forklarer, hvad han bør kigge efter.</li><li>Til højre slår du visningerne til og fra: <span class="ui">Blik og krop</span>, <span class="ui">Bevægelse</span>, <span class="ui">Afstand til modstanderne</span> og <span class="ui">Afstand til bolden</span>.</li><li>Tryk på <span class="ui">Forklaring</span>, hvis du undrer dig over, hvad en farve eller en streg betyder.</li></ol>
-<div class="ex"><b>Eksempel</b><p>I rondoen trykker du på blå 2. Synsfeltet viser, hvor meget af ruden han ser nu, og teksten siger, hvilken vej han bør dreje sig for at se mere, før bolden kommer.</p></div>
-<div class="figs l"><figure><img src="/guide/img/player-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="En spiller er valgt: synsfeltet og teksten om, hvad han ser"></figure></div>
+<p>Læg telefonen på siden, så fylder øvelsen skærmen. Tryk på en spiller. Du ser, hvor kroppen peger hen, hvad spilleren ser, og hvilket løb der passer.</p>
+<h3>Sådan gør du</h3><ol><li>Læg telefonen på siden.</li><li>Tryk på en spiller. Synsfeltet vises som en kile, og en tekst forklarer, hvad spilleren bør kigge efter.</li><li>Til højre slår du visningerne til og fra: <span class="ui">Blik og krop</span>, <span class="ui">Bevægelse</span>, <span class="ui">Afstand til modstanderne</span> og <span class="ui">Afstand til bolden</span>.</li><li>Tryk på <span class="ui">Forklaring</span>, hvis du undrer dig over, hvad en farve eller en streg betyder.</li></ol>
+<div class="ex"><b>Eksempel</b><p>I rondoen trykker du på blå 2. Synsfeltet viser, hvor meget af ruden spilleren ser nu, og teksten siger, hvilken vej det er bedst at dreje sig for at se mere, før bolden kommer.</p></div>
+<div class="figs l"><figure><img src="/guide/img/player-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="En spiller er valgt: synsfeltet og teksten om, hvad spilleren ser"></figure></div>
 </section>
 <section class="g card" id="da-knapper"><h2><span class="n">5.</span>Træneren og de andre knapper</h2>
 <p>Knapperne til højre viser mere af det, der sker. Du vælger selv, hvilke der skal stå der: tryk på tandhjulet (<span class="ui">Indstillinger</span>) og vælg knapper.</p>
@@ -612,14 +613,14 @@ footer{margin-top:24px}
 </section>
 <section class="g card" id="da-hvaom"><h2><span class="n">6.</span>Hvad hvis? Flyt en spiller</h2>
 <p>Øvelsen kan fryses, mens du flytter en spiller og ser, hvad der ændrer sig. På den måde forstår du rum og tid bedre.</p>
-<h3>Sådan gør du</h3><ol><li>Læg telefonen på siden og tryk på en spiller.</li><li>Træk spilleren hen et andet sted.</li><li>Panelet siger, hvor langt du flyttede ham, hvor tæt den nærmeste modspiller står nu, og hvor meget han ser.</li><li>Tryk på <span class="ui">Sæt tilbage</span> for at sætte alle på plads igen.</li></ol>
-<div class="ex"><b>Eksempel</b><p>Træk blå 2 ind mod midten. Panelet viser, at den nærmeste modspiller går fra 11 m til 5,3 m, og at han kun ser 51 % af ruden mod 88 % før. Der er det ikke smart at stå.</p></div>
-<div class="figs l"><figure><img src="/guide/img/whatif-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Hvad hvis?: en spiller er flyttet, og panelet viser afstand og hvor meget han ser"></figure></div>
+<h3>Sådan gør du</h3><ol><li>Læg telefonen på siden og tryk på en spiller.</li><li>Træk spilleren hen et andet sted.</li><li>Panelet siger, hvor langt du flyttede spilleren, hvor tæt den nærmeste modspiller står nu, og hvor meget spilleren ser.</li><li>Tryk på <span class="ui">Sæt tilbage</span> for at sætte alle på plads igen.</li></ol>
+<div class="ex"><b>Eksempel</b><p>Træk blå 2 ind mod midten. Panelet viser, at den nærmeste modspiller går fra 11 m til 5,3 m, og at blå 2 kun ser 51 % af ruden mod 88 % før. Der er det ikke smart at stå.</p></div>
+<div class="figs l"><figure><img src="/guide/img/whatif-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Hvad hvis?: en spiller er flyttet, og panelet viser afstand og hvor meget spilleren ser"></figure></div>
 </section>
 <section class="g card" id="da-tredd"><h2><span class="n">7.</span>Se øvelsen i 3D</h2>
 <p>På telefoner med 3D vises banen i 3D, når du lægger telefonen på siden. Spillerne løber og ser sig omkring som i 2D, og rådene og reglerne er de samme.</p>
 <h3>Sådan gør du</h3><ol><li>Læg telefonen på siden. Banen vises i 3D af sig selv.</li><li>Tryk på <span class="ui">3D</span> øverst til venstre for at skifte til 2D, og igen for at få 3D tilbage.</li><li>Tryk på <span class="ui">Knapper</span> nederst for at vælge kamera: <span class="ui">TV</span> følger bolden, og du kan også se fra sidelinjen eller gennem en spillers øjne.</li><li>Knib for at zoome og træk for at flytte udsnittet. Dobbelttryk for at se hele banen igen.</li></ol>
-<div class="ex"><b>Eksempel</b><p>Vælg kameraet <span class="ui">Spiller</span> og vælg blå 6. Nu ser du rondoen, som han ser den, og kan se, om han har tid og plads, før bolden kommer.</p></div>
+<div class="ex"><b>Eksempel</b><p>Vælg kameraet <span class="ui">Spiller</span> og vælg blå 6. Nu ser du rondoen, som blå 6 ser den, og kan se, om der er tid og plads, før bolden kommer.</p></div>
 <p>Er 3D ikke slået til, har telefonen ikke 3D-visning, og du bruger 2D som før. Holdt oprejst er det altid 2D.</p>
 <div class="figs l"><figure><img src="/guide/img/threed-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="En øvelse i 3D med TV-kamera"></figure><figure><img src="/guide/img/threedcam-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Kameravalg i 3D: TV, sidelinje, spiller og zoom"></figure></div>
 </section>
@@ -632,16 +633,16 @@ footer{margin-top:24px}
 </section>
 <section class="g card" id="da-undervis"><h2><span class="n">9.</span>Undervis: flyt spillere og bolden</h2>
 <p>Vil du vise spillerne noget, kan du selv flytte dem. Øvelsen fryser, og du flytter spillere og bold derhen, hvor du vil.</p>
-<h3>Sådan gør du</h3><ol><li>Læg telefonen på siden og tryk på hånd-knappen (<span class="ui">Undervis</span>) nederst. Banen får en gul ramme.</li><li>Træk en spiller derhen, hvor du vil have ham. Træk bolden hen til en anden spiller, eller lad den ligge fri.</li><li><span class="ui">Fortryd</span> og <span class="ui">Gentag</span> tager dig et trin tilbage og frem. <span class="ui">Sæt tilbage</span> sætter alt som i tegningen.</li><li>Tryk på <span class="ui">Færdig</span>, når du er færdig.</li></ol>
-<div class="ex"><b>Eksempel</b><p>Du vil vise, hvad der sker, hvis bolden chippes bag forsvaret: sæt bolden hos en anden spiller, og tryk på en kantspiller for at se, hvad han ser fra den nye plads.</p></div>
+<h3>Sådan gør du</h3><ol><li>Læg telefonen på siden og tryk på hånd-knappen (<span class="ui">Undervis</span>) nederst. Banen får en gul ramme.</li><li>Træk en spiller derhen, hvor du vil. Træk bolden hen til en anden spiller, eller lad den ligge fri.</li><li><span class="ui">Fortryd</span> og <span class="ui">Gentag</span> tager dig et trin tilbage og frem. <span class="ui">Sæt tilbage</span> sætter alt som i tegningen.</li><li>Tryk på <span class="ui">Færdig</span>, når du er færdig.</li></ol>
+<div class="ex"><b>Eksempel</b><p>Du vil vise, hvad der sker, hvis bolden chippes bag forsvaret: sæt bolden hos en anden spiller, og tryk på en kantspiller for at se, hvad kantspilleren ser fra den nye plads.</p></div>
 <p>Intet gemmes: stillingen forsvinder, når du slår Undervis fra eller skifter øvelse.</p>
 <div class="figs l"><figure><img src="/guide/img/teach-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Undervis er slået til: gul ramme, Færdig-knap og fortryd-knapper"></figure></div>
 </section>
-<section class="g card" id="da-okt"><h2><span class="n">10.</span>Færdig træning</h2>
+<section class="g card" id="da-okt"><h2><span class="n">10.</span>Hurtig træning</h2>
 <p>Har du brug for en træning hurtigt? Vælg tema og tid, så sætter appen en træning sammen, der bygger sig op.</p>
-<h3>Sådan gør du</h3><ol><li>Åbn <span class="ui">Færdig træning</span>.</li><li>Vælg <span class="ui">Tema</span>, hvor mange minutter du har, hvor mange <span class="ui">Spillere</span> og hvor stor en <span class="ui">Bane</span>.</li><li>Du får nogle øvelser, der bygger sig op, og fri leg til sidst. Tryk på en øvelse for at se den.</li><li>Under <span class="ui">Fokus</span> står spørgsmål og sætninger, du kan bruge som træner.</li><li>Vil du have noget andet, trykker du på <span class="ui">Et andet forslag</span>. Tryk på <span class="ui">Brug som kladde</span> for at arbejde videre med træningen.</li></ol>
+<h3>Sådan gør du</h3><ol><li>Åbn <span class="ui">Hurtig træning</span> på <span class="ui">Hjem</span>.</li><li>Vælg <span class="ui">Tema</span>, hvor mange minutter du har, hvor mange <span class="ui">Spillere</span> og hvor stor en <span class="ui">Bane</span>.</li><li>Du får nogle øvelser, der bygger sig op, og fri leg til sidst. Tryk på en øvelse for at se den.</li><li>Under <span class="ui">Fokus</span> står spørgsmål og sætninger, du kan bruge som træner.</li><li>Vil du have noget andet, trykker du på knappen med de runde pile. Tryk på <span class="ui">Brug som kladde</span> for at arbejde videre med træningen.</li></ol>
 <div class="ex"><b>Eksempel</b><p>Temaet ”Spilvending: til svag side”, 60 minutter og 8 spillere giver 15 minutters aktivering, 25 minutters principdel og 20 minutters fri leg 4 mod 4.</p></div>
-<div class="figs p"><figure><img src="/guide/img/ready-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Færdig træning: tema, tid, spillere og en træning, der bygger sig op"></figure></div>
+<div class="figs p"><figure><img src="/guide/img/ready-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Hurtig træning: tema, tid, spillere og en træning, der bygger sig op"></figure></div>
 </section>
 <section class="g card" id="da-utkast"><h2><span class="n">11.</span>Kladde og gemte træninger</h2>
 <p>Det, du lægger til med <span class="ui">Tilføj</span>, havner i <span class="ui">Kladde</span>. Der sætter du træningen sammen og gemmer den.</p>
@@ -695,13 +696,13 @@ footer{margin-top:24px}
 
 </section>
 <div class="card pad"><h2>Brug for hjælp?</h2><p>Kan du ikke finde svaret her, står der mere på supportsiden. Du kan også skrive til os derfra.</p><a class="btn" href="/support/#da">Gå til support</a></div>
-<footer><a href="/">Pitch Instincts</a> · <a href="/support/">Support</a> · <a href="/privacy/">Privatliv</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
+<footer><a href="/">Pitch Instincts</a> · <a href="/support/">Support</a> · <a href="/privacy/">Privatliv</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a> · <a href="https://www.youtube.com/@PitchInstincts">YouTube</a></footer>
 </div>
 
 <div class="L" id="de" lang="de">
-<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Sprache"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="sv" lang="sv" aria-label="Svenska" href="#sv"><span>SV</span></a><a data-l="da" lang="da" aria-label="Dansk" href="#da"><span>DA</span></a><span class="on" aria-current="true" lang="de"><span>DE</span></span><a data-l="fi" lang="fi" aria-label="Suomi" href="#fi"><span>FI</span></a><a data-l="ja" lang="ja" aria-label="日本語" href="#ja"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Sprache: Deutsch"><span class="cur"><span>DE</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><a data-l="sv" lang="sv" href="#sv">Svenska</a><a data-l="da" lang="da" href="#da">Dansk</a><span class="on" aria-current="true" lang="de">Deutsch</span><a data-l="fi" lang="fi" href="#fi">Suomi</a><a data-l="ja" lang="ja" href="#ja">日本語</a></p></div></details></nav></div>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Sprache"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="sv" lang="sv" aria-label="Svenska" href="#sv"><span>SV</span></a><a data-l="da" lang="da" aria-label="Dansk" href="#da"><span>DA</span></a><span class="on" aria-current="true" lang="de"><span>DE</span></span><a data-l="fi" lang="fi" aria-label="Suomi" href="#fi"><span>FI</span></a><a data-l="ja" lang="ja" aria-label="日本語" href="#ja"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Sprache: Deutsch"><span class="cur"><span>DE</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><a data-l="sv" lang="sv" href="#sv">Svenska</a><a data-l="da" lang="da" href="#da">Dansk</a><span class="on" aria-current="true" lang="de">Deutsch</span><a data-l="fi" lang="fi" href="#fi">Suomi</a><a data-l="ja" lang="ja" href="#ja">日本語</a></p></div></details></nav><a class="getapp" href="/app/?ct=nettside_guide">Laden</a></div>
 <h1>So benutzt du die App</h1>
-<p class="lead">Eine kurze Anleitung für Trainer. Jede Funktion hat eine Erklärung, ein paar Schritte, ein Beispiel und ein Bild. Für Version 1.31.</p>
+<p class="lead">Eine kurze Anleitung für Trainer. Jede Funktion hat eine Erklärung, ein paar Schritte, ein Beispiel und ein Bild. Für Version 1.32.</p>
 <p class="note">Die Bilder sind vom iPhone und zeigen die App auf Englisch. Die App gibt es auch für Android.</p>
 <nav class="toc card" aria-label="Inhalt"><h2>Inhalt</h2><ol>
 <li><a href="#de-start">Erste Schritte</a></li>
@@ -713,7 +714,7 @@ footer{margin-top:24px}
 <li><a href="#de-tredd">Die Übung in 3D ansehen</a></li>
 <li><a href="#de-zoomut">Herauszoomen: sehen, wo die Übung hingehört</a></li>
 <li><a href="#de-undervis">Erklären: Spieler und Ball verschieben</a></li>
-<li><a href="#de-okt">Fertige Einheit</a></li>
+<li><a href="#de-okt">Schnelle Einheit</a></li>
 <li><a href="#de-utkast">Entwurf und gespeicherte Einheiten</a></li>
 <li><a href="#de-oktplan">Trainingsplan: der Plan für die ganze Einheit</a></li>
 <li><a href="#de-tavle">Eine eigene Tafel erstellen</a></li>
@@ -724,15 +725,15 @@ footer{margin-top:24px}
 <li><a href="#de-tips">Tipps für den Platz</a></li>
 </ol></nav>
 <section class="g card" id="de-start"><h2><span class="n">1.</span>Erste Schritte</h2>
-<p>Die App hat unten fünf Tabs. Unter <b>Übungen</b> findest du Übungen und siehst sie dir an. <b>Fertige Einheit</b> stellt dir eine Einheit zusammen. <b>Entwurf</b> ist die Einheit, die du gerade baust, und <b>Gespeicherte Einheiten</b> sind die, die du behalten hast. Unter <b>Tafel</b> machst du deine eigenen Tafeln.</p>
+<p>Die App hat unten fünf Tabs. Unter <b>Start</b> beginnst du: Schnelle Einheit, Trainingsplan und Konzepte. Unter <b>Übungen</b> findest du Übungen und siehst sie dir an. <b>Entwurf</b> ist die Einheit, die du gerade baust, und <b>Gespeicherte Einheiten</b> sind die, die du behalten hast. Unter <b>Tafel</b> machst du deine eigenen Tafeln.</p>
 <h3>So geht’s</h3><ol><li>Beim ersten Öffnen der App bekommst du eine einminütige Tour.</li><li>Um sie noch einmal zu sehen, tippe oben rechts in Übungen auf <span class="ui">⋯</span> und dann auf <span class="ui">Rundgang zeigen</span>.</li><li>Alles ist in der App. Du brauchst kein Konto, und sie funktioniert ohne Internet.</li></ol>
 <div class="ex"><b>Beispiel</b><p>Du bist eine Stunde vor dem Training auf dem Platz. Öffne <span class="ui">Übungen</span>, such eine Übung und tippe auf <span class="ui">Hinzufügen</span>. Sie liegt jetzt in <span class="ui">Entwurf</span>, bereit zum Speichern.</p></div>
-<div class="figs p"><figure><img src="/guide/img/tour-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Die Tour: eine Sprechblase mit „Die Tabs“ und die fünf Tabs"></figure></div>
+<div class="figs p"><figure><img src="/guide/img/home-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Start, mit den fünf Tabs unten"></figure></div>
 </section>
 <section class="g card" id="de-finn"><h2><span class="n">2.</span>Passende Übungen finden</h2>
 <p>Die Liste zeigt nur, was zu dir passt. Wähl oben ein Thema und öffne <span class="ui">Filter</span>, um weiter einzugrenzen.</p>
 <h3>So geht’s</h3><ol><li>Wähl ein Thema: <span class="ui">Angriff</span>, <span class="ui">Verteidigung</span>, <span class="ui">Umschalten</span> oder <span class="ui">Einzeln</span>.</li><li>Tippe auf <span class="ui">Filter</span>. Wähl ein Prinzip, wie viele <span class="ui">Spieler</span> du hast und wie groß das <span class="ui">Spielfeld</span> ist, das du hast.</li><li><span class="ui">Empfohlenes Alter</span> ist ein Vorschlag, keine Grenze. Ein Trainer kann ruhig eine Übung nutzen, die für ältere Spieler gedacht ist.</li><li>Unter <span class="ui">Anzeigen</span> kannst du zum Beispiel nur Übungen mit Gegnern auswählen. Gib im Suchfeld etwas ein, um nach Namen und Aufbauten zu suchen.</li><li>Schalte <span class="ui">Nur Favoriten</span> ein, um nur die zu sehen, die du mit einem Stern markiert hast.</li></ol>
-<div class="ex"><b>Beispiel</b><p>Du hast 8 Spieler im Alter von 12–13 und willst an der Verteidigung arbeiten. Wähl <span class="ui">Verteidigung</span>, stell <span class="ui">Spieler</span> auf 8 und <span class="ui">Empfohlenes Alter</span> auf 12–13. Die Liste zeigt „7 von 168 Übungen“, und du gehst die sieben durch.</p></div>
+<div class="ex"><b>Beispiel</b><p>Du hast 8 Spieler im Alter von 12–13 und willst an der Verteidigung arbeiten. Wähl <span class="ui">Verteidigung</span>, stell <span class="ui">Spieler</span> auf 8 und <span class="ui">Empfohlenes Alter</span> auf 12–13. Die Liste zeigt dann nur die Übungen, die passen, und wie viele es sind.</p></div>
 <div class="figs p"><figure><img src="/guide/img/filter-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Die Filter in Übungen: Thema, Prinzip, Spieler, Spielfeld und empfohlenes Alter"></figure></div>
 </section>
 <section class="g card" id="de-se"><h2><span class="n">3.</span>Eine Übung ansehen</h2>
@@ -743,10 +744,10 @@ footer{margin-top:24px}
 <div class="vid"><h3>Sieh dir eine Übung mit Passzähler an</h3><video controls playsinline preload="none" poster="video/se-en-ovelse.jpg" src="video/se-en-ovelse.mp4" width="720" height="1600" aria-label="Sieh dir eine Übung mit Passzähler an"></video><p class="soon">Das Video kommt bald.</p><p class="vdesc">Video, 34 Sekunden, ohne Ton, Text auf Norwegisch: Eine Übung wird geöffnet und abgespielt. Der Zähler in der Ecke des Spielfelds zählt die Pässe bis drei und wird gelb. Am Ende werden die Coaching-Punkte gezeigt.</p></div>
 </section>
 <section class="g card" id="de-spiller"><h2><span class="n">4.</span>Sehen, was ein Spieler sieht</h2>
-<p>Dreh das Telefon quer, dann füllt die Übung den Bildschirm. Tippe auf einen Spieler. Du siehst, wohin sein Körper zeigt, was er sieht und welcher Lauf passt.</p>
-<h3>So geht’s</h3><ol><li>Dreh das Telefon quer.</li><li>Tippe auf einen Spieler. Sein Blickfeld wird als Keil angezeigt, und ein Text sagt, worauf er achten sollte.</li><li>Rechts schaltest du die Ansichten ein und aus: <span class="ui">Sicht und Körper</span>, <span class="ui">Bewegung</span>, <span class="ui">Abstand zu Gegnern</span> und <span class="ui">Abstand zum Ball</span>.</li><li>Tippe auf <span class="ui">Erklärung</span>, wenn du wissen willst, was eine Farbe oder eine Linie bedeutet.</li></ol>
-<div class="ex"><b>Beispiel</b><p>Tippe im Rondo auf Blau 2. Das Blickfeld zeigt, wie viel vom Feld er gerade sieht, und der Text sagt, in welche Richtung er sich drehen sollte, um vor dem Ball mehr zu sehen.</p></div>
-<div class="figs l"><figure><img src="/guide/img/player-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Ein Spieler ist ausgewählt: das Blickfeld und der Text darüber, was er sieht"></figure></div>
+<p>Dreh das Telefon quer, dann füllt die Übung den Bildschirm. Tippe auf einen Spieler. Du siehst, wohin der Körper zeigt, was der Spieler sieht und welcher Lauf passt.</p>
+<h3>So geht’s</h3><ol><li>Dreh das Telefon quer.</li><li>Tippe auf einen Spieler. Das Blickfeld wird als Keil angezeigt, und ein Text sagt, worauf zu achten ist.</li><li>Rechts schaltest du die Ansichten ein und aus: <span class="ui">Sicht und Körper</span>, <span class="ui">Bewegung</span>, <span class="ui">Abstand zu Gegnern</span> und <span class="ui">Abstand zum Ball</span>.</li><li>Tippe auf <span class="ui">Erklärung</span>, wenn du wissen willst, was eine Farbe oder eine Linie bedeutet.</li></ol>
+<div class="ex"><b>Beispiel</b><p>Tippe im Rondo auf Blau 2. Das Blickfeld zeigt, wie viel vom Feld gerade zu sehen ist, und der Text sagt, in welche Richtung sich das Drehen lohnt, um vor dem Ball mehr zu sehen.</p></div>
+<div class="figs l"><figure><img src="/guide/img/player-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Ein Spieler ist ausgewählt: das Blickfeld und der Text darüber, was der Spieler sieht"></figure></div>
 </section>
 <section class="g card" id="de-knapper"><h2><span class="n">5.</span>Der Trainer und die anderen Tasten</h2>
 <p>Die Tasten rechts zeigen mehr von dem, was passiert. Du wählst selbst, welche dort stehen: Tippe auf das Zahnrad (<span class="ui">Einstellungen</span>) und wähl Tasten aus.</p>
@@ -756,14 +757,14 @@ footer{margin-top:24px}
 </section>
 <section class="g card" id="de-hvaom"><h2><span class="n">6.</span>Was wäre, wenn? Einen Spieler verschieben</h2>
 <p>Die Übung kann angehalten werden, während du einen Spieler verschiebst und siehst, was sich ändert. So verstehst du Raum und Zeit besser.</p>
-<h3>So geht’s</h3><ol><li>Dreh das Telefon quer und tippe auf einen Spieler.</li><li>Zieh den Spieler an eine andere Stelle.</li><li>Das Feld sagt, wie weit du ihn bewegt hast, wie nah der nächste Gegner jetzt ist und wie viel er sieht.</li><li>Tippe auf <span class="ui">Zurücksetzen</span>, um alle zurückzustellen.</li></ol>
-<div class="ex"><b>Beispiel</b><p>Zieh Blau 2 in Richtung Mitte. Das Feld zeigt, dass der nächste Gegner von 5,1 m auf 2,7 m herankommt und dass er 49 % des Feldes sieht statt 84 %. Dort zu stehen ist nicht klug.</p></div>
-<div class="figs l"><figure><img src="/guide/img/whatif-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Was wäre, wenn?: Ein Spieler wurde verschoben, und das Feld zeigt Abstand und wie viel er sieht"></figure></div>
+<h3>So geht’s</h3><ol><li>Dreh das Telefon quer und tippe auf einen Spieler.</li><li>Zieh den Spieler an eine andere Stelle.</li><li>Das Feld sagt, wie weit du den Spieler bewegt hast, wie nah der nächste Gegner jetzt ist und wie viel der Spieler sieht.</li><li>Tippe auf <span class="ui">Zurücksetzen</span>, um alle zurückzustellen.</li></ol>
+<div class="ex"><b>Beispiel</b><p>Zieh Blau 2 in Richtung Mitte. Das Feld zeigt, dass der nächste Gegner von 5,1 m auf 2,7 m herankommt und dass Blau 2 nur 49 % des Feldes sieht statt 84 %. Dort zu stehen ist nicht klug.</p></div>
+<div class="figs l"><figure><img src="/guide/img/whatif-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Was wäre, wenn?: Ein Spieler wurde verschoben, und das Feld zeigt Abstand und wie viel der Spieler sieht"></figure></div>
 </section>
 <section class="g card" id="de-tredd"><h2><span class="n">7.</span>Die Übung in 3D ansehen</h2>
 <p>Auf Telefonen mit 3D wird das Spielfeld in 3D gezeigt, wenn du das Telefon quer drehst. Die Spieler laufen und schauen sich um wie in 2D, und die Hinweise und die Regeln sind dieselben.</p>
 <h3>So geht’s</h3><ol><li>Dreh das Telefon quer. Das Spielfeld wird von selbst in 3D gezeigt.</li><li>Tippe oben links auf <span class="ui">3D</span>, um zu 2D zu wechseln, und noch einmal, um 3D zurückzubekommen.</li><li>Tippe unten auf <span class="ui">Tasten</span>, um eine Kamera zu wählen: <span class="ui">TV</span> folgt dem Ball, und du kannst auch von der Seitenlinie oder durch die Augen eines Spielers zusehen.</li><li>Zieh zwei Finger zusammen oder auseinander zum Zoomen und zieh, um den Ausschnitt zu verschieben. Doppeltippen zeigt wieder das ganze Spielfeld.</li></ol>
-<div class="ex"><b>Beispiel</b><p>Wähl die Kamera <span class="ui">Spieler</span> und wähl Blau 6. Jetzt siehst du das Rondo so, wie er es sieht, und erkennst, ob er Zeit und Raum hat, bevor der Ball kommt.</p></div>
+<div class="ex"><b>Beispiel</b><p>Wähl die Kamera <span class="ui">Spieler</span> und wähl Blau 6. Jetzt siehst du das Rondo so, wie Blau 6 es sieht, und erkennst, ob Zeit und Raum da sind, bevor der Ball kommt.</p></div>
 <p>Wenn 3D nicht eingeschaltet ist, hat das Telefon keine 3D-Ansicht, und du nutzt 2D wie bisher. Im Hochformat ist es immer 2D.</p>
 <div class="figs l"><figure><img src="/guide/img/threed-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Eine Übung in 3D mit der TV-Kamera"></figure><figure><img src="/guide/img/threedcam-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Kameraauswahl in 3D: TV, Seitenlinie, Spieler und Zoom"></figure></div>
 </section>
@@ -776,16 +777,16 @@ footer{margin-top:24px}
 </section>
 <section class="g card" id="de-undervis"><h2><span class="n">9.</span>Erklären: Spieler und Ball verschieben</h2>
 <p>Wenn du den Spielern etwas zeigen willst, verschieb sie selbst. Die Übung friert ein, und du verschiebst Spieler und Ball, wohin du willst.</p>
-<h3>So geht’s</h3><ol><li>Dreh das Telefon quer und tippe unten auf die Hand-Taste (<span class="ui">Erklären</span>). Das Spielfeld bekommt einen gelben Rahmen.</li><li>Zieh einen Spieler dorthin, wo du ihn haben willst. Zieh den Ball zu einem anderen Spieler oder lass ihn frei liegen.</li><li><span class="ui">Rückgängig</span> und <span class="ui">Wiederholen</span> führen dich einen Schritt zurück und vor. <span class="ui">Zurücksetzen</span> stellt alles wie in der Zeichnung.</li><li>Tippe auf <span class="ui">Fertig</span>, wenn du fertig bist.</li></ol>
-<div class="ex"><b>Beispiel</b><p>Du willst zeigen, was passiert, wenn der Ball hinter die Abwehr gelupft wird: Leg den Ball zu einem anderen Spieler und tippe auf einen Außenspieler, um zu sehen, was er von der neuen Stelle aus sieht.</p></div>
+<h3>So geht’s</h3><ol><li>Dreh das Telefon quer und tippe unten auf die Hand-Taste (<span class="ui">Erklären</span>). Das Spielfeld bekommt einen gelben Rahmen.</li><li>Zieh einen Spieler dorthin, wo du willst. Zieh den Ball zu einem anderen Spieler oder lass ihn frei liegen.</li><li><span class="ui">Rückgängig</span> und <span class="ui">Wiederholen</span> führen dich einen Schritt zurück und vor. <span class="ui">Zurücksetzen</span> stellt alles wie in der Zeichnung.</li><li>Tippe auf <span class="ui">Fertig</span>, wenn du fertig bist.</li></ol>
+<div class="ex"><b>Beispiel</b><p>Du willst zeigen, was passiert, wenn der Ball hinter die Abwehr gelupft wird: Leg den Ball zu einem anderen Spieler und tippe auf einen Außenspieler, um zu sehen, was von der neuen Stelle aus zu sehen ist.</p></div>
 <p>Nichts wird gespeichert: Die Stellung verschwindet, wenn du Erklären ausschaltest oder die Übung wechselst.</p>
 <div class="figs l"><figure><img src="/guide/img/teach-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Erklären ist eingeschaltet: gelber Rahmen, Taste Fertig und Rückgängig-Tasten"></figure></div>
 </section>
-<section class="g card" id="de-okt"><h2><span class="n">10.</span>Fertige Einheit</h2>
+<section class="g card" id="de-okt"><h2><span class="n">10.</span>Schnelle Einheit</h2>
 <p>Du brauchst schnell eine Einheit? Wähl ein Thema und eine Zeit, und die App stellt eine Einheit zusammen, die sich aufbaut.</p>
-<h3>So geht’s</h3><ol><li>Öffne <span class="ui">Fertige Einheit</span>.</li><li>Wähl ein <span class="ui">Thema</span>, wie viele Minuten du hast, wie viele <span class="ui">Spieler</span> und wie groß das <span class="ui">Spielfeld</span> ist.</li><li>Du bekommst ein paar Übungen, die sich aufbauen, und am Ende freies Spiel. Tippe auf eine Übung, um sie anzusehen.</li><li>Unter <span class="ui">Fokus</span> stehen Fragen und Sätze, die du als Trainer nutzen kannst.</li><li>Willst du etwas anderes? Tippe auf <span class="ui">Ein anderer Vorschlag</span>. Tippe auf <span class="ui">Als Entwurf verwenden</span>, um an der Einheit weiterzuarbeiten.</li></ol>
+<h3>So geht’s</h3><ol><li>Öffne <span class="ui">Schnelle Einheit</span> unter <span class="ui">Start</span>.</li><li>Wähl ein <span class="ui">Thema</span>, wie viele Minuten du hast, wie viele <span class="ui">Spieler</span> und wie groß das <span class="ui">Spielfeld</span> ist.</li><li>Du bekommst ein paar Übungen, die sich aufbauen, und am Ende freies Spiel. Tippe auf eine Übung, um sie anzusehen.</li><li>Unter <span class="ui">Fokus</span> stehen Fragen und Sätze, die du als Trainer nutzen kannst.</li><li>Willst du etwas anderes? Tippe auf den Knopf mit den runden Pfeilen. Tippe auf <span class="ui">Als Entwurf verwenden</span>, um an der Einheit weiterzuarbeiten.</li></ol>
 <div class="ex"><b>Beispiel</b><p>Das Thema „Spielverlagerung: auf die schwache Seite“, 60 Minuten und 8 Spieler ergeben 15 Minuten Aktivierung, 25 Minuten Prinzipteil und 20 Minuten freies Spiel, 4 gegen 4.</p></div>
-<div class="figs p"><figure><img src="/guide/img/ready-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Fertige Einheit: Thema, Zeit, Spieler und eine Einheit, die sich aufbaut"></figure></div>
+<div class="figs p"><figure><img src="/guide/img/ready-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Schnelle Einheit: Thema, Zeit, Spieler und Platz wählen"></figure></div>
 </section>
 <section class="g card" id="de-utkast"><h2><span class="n">11.</span>Entwurf und gespeicherte Einheiten</h2>
 <p>Was du mit <span class="ui">Hinzufügen</span> hinzufügst, landet in <span class="ui">Entwurf</span>. Dort stellst du die Einheit zusammen und behältst sie.</p>
@@ -839,13 +840,13 @@ footer{margin-top:24px}
 
 </section>
 <div class="card pad"><h2>Brauchst du Hilfe?</h2><p>Wenn du die Antwort hier nicht findest, gibt es mehr auf der Support-Seite. Von dort kannst du uns auch schreiben.</p><a class="btn" href="/support/#de">Zum Support</a></div>
-<footer><a href="/">Pitch Instincts</a> · <a href="/support/">Support</a> · <a href="/privacy/">Datenschutz</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
+<footer><a href="/">Pitch Instincts</a> · <a href="/support/">Support</a> · <a href="/privacy/">Datenschutz</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a> · <a href="https://www.youtube.com/@PitchInstincts">YouTube</a></footer>
 </div>
 
 <div class="L" id="fi" lang="fi">
-<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Kieli"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="sv" lang="sv" aria-label="Svenska" href="#sv"><span>SV</span></a><a data-l="da" lang="da" aria-label="Dansk" href="#da"><span>DA</span></a><a data-l="de" lang="de" aria-label="Deutsch" href="#de"><span>DE</span></a><span class="on" aria-current="true" lang="fi"><span>FI</span></span><a data-l="ja" lang="ja" aria-label="日本語" href="#ja"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Kieli: Suomi"><span class="cur"><span>FI</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><a data-l="sv" lang="sv" href="#sv">Svenska</a><a data-l="da" lang="da" href="#da">Dansk</a><a data-l="de" lang="de" href="#de">Deutsch</a><span class="on" aria-current="true" lang="fi">Suomi</span><a data-l="ja" lang="ja" href="#ja">日本語</a></p></div></details></nav></div>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="Kieli"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="sv" lang="sv" aria-label="Svenska" href="#sv"><span>SV</span></a><a data-l="da" lang="da" aria-label="Dansk" href="#da"><span>DA</span></a><a data-l="de" lang="de" aria-label="Deutsch" href="#de"><span>DE</span></a><span class="on" aria-current="true" lang="fi"><span>FI</span></span><a data-l="ja" lang="ja" aria-label="日本語" href="#ja"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Kieli: Suomi"><span class="cur"><span>FI</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><a data-l="sv" lang="sv" href="#sv">Svenska</a><a data-l="da" lang="da" href="#da">Dansk</a><a data-l="de" lang="de" href="#de">Deutsch</a><span class="on" aria-current="true" lang="fi">Suomi</span><a data-l="ja" lang="ja" href="#ja">日本語</a></p></div></details></nav><a class="getapp" href="/app/?ct=nettside_guide">Lataa</a></div>
 <h1>Näin käytät sovellusta</h1>
-<p class="lead">Lyhyt opas valmentajalle. Jokaisessa toiminnossa on selitys, muutama vaihe, esimerkki ja kuva. Versiolle 1.31.</p>
+<p class="lead">Lyhyt opas valmentajalle. Jokaisessa toiminnossa on selitys, muutama vaihe, esimerkki ja kuva. Versiolle 1.32.</p>
 <p class="note">Kuvat ovat iPhonesta ja näyttävät sovelluksen englanniksi. Sovellus on saatavilla myös Androidille.</p>
 <nav class="toc card" aria-label="Sisältö"><h2>Sisältö</h2><ol>
 <li><a href="#fi-start">Aloittaminen</a></li>
@@ -857,7 +858,7 @@ footer{margin-top:24px}
 <li><a href="#fi-tredd">Katso harjoite 3D:nä</a></li>
 <li><a href="#fi-zoomut">Loitonna: katso, mihin harjoite kuuluu</a></li>
 <li><a href="#fi-undervis">Opeta: siirrä pelaajia ja palloa</a></li>
-<li><a href="#fi-okt">Valmis harjoitus</a></li>
+<li><a href="#fi-okt">Pikaharjoitus</a></li>
 <li><a href="#fi-utkast">Luonnos ja tallennetut harjoitukset</a></li>
 <li><a href="#fi-oktplan">Harjoitussuunnitelma: suunnitelma koko harjoitukselle</a></li>
 <li><a href="#fi-tavle">Tee oma taulu</a></li>
@@ -868,15 +869,15 @@ footer{margin-top:24px}
 <li><a href="#fi-tips">Vinkkejä kentälle</a></li>
 </ol></nav>
 <section class="g card" id="fi-start"><h2><span class="n">1.</span>Aloittaminen</h2>
-<p>Sovelluksessa on alhaalla viisi välilehteä. Kohdassa <b>Harjoitteet</b> löydät harjoitteita ja katsot niitä. <b>Valmis harjoitus</b> kokoaa sinulle harjoituksen. <b>Luonnos</b> on harjoitus, jota rakennat juuri nyt, ja <b>Tallennetut harjoitukset</b> ovat ne, jotka olet tallentanut. Kohdassa <b>Taulu</b> teet omia tauluja.</p>
+<p>Sovelluksessa on alhaalla viisi välilehteä. <b>Koti</b> on paikka, josta aloitat: Pikaharjoitus, Harjoitussuunnitelma ja Konseptit. Kohdassa <b>Harjoitteet</b> löydät harjoitteita ja katsot niitä. <b>Luonnos</b> on harjoitus, jota rakennat juuri nyt, ja <b>Tallennetut harjoitukset</b> ovat ne, jotka olet tallentanut. Kohdassa <b>Taulu</b> teet omia tauluja.</p>
 <h3>Näin teet</h3><ol><li>Kun avaat sovelluksen ensimmäisen kerran, saat minuutin mittaisen kierroksen.</li><li>Nähdäksesi sen uudelleen napauta oikealta ylhäältä Harjoitteissa <span class="ui">⋯</span> ja sitten <span class="ui">Näytä kierros</span>.</li><li>Kaikki on sovelluksessa. Et tarvitse tiliä, ja se toimii ilman internetiä.</li></ol>
 <div class="ex"><b>Esimerkki</b><p>Olet kentällä tuntia ennen harjoituksia. Avaa <span class="ui">Harjoitteet</span>, etsi harjoite ja napauta <span class="ui">Lisää</span>. Se on nyt kohdassa <span class="ui">Luonnos</span>, valmiina tallennettavaksi.</p></div>
-<div class="figs p"><figure><img src="/guide/img/tour-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Kierros: puhekupla, jossa lukee ”Välilehdet”, ja viisi välilehteä"></figure></div>
+<div class="figs p"><figure><img src="/guide/img/home-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Koti ja viisi välilehteä alhaalla"></figure></div>
 </section>
 <section class="g card" id="fi-finn"><h2><span class="n">2.</span>Löydä sopivat harjoitteet</h2>
 <p>Lista näyttää vain sen, mikä sopii sinulle. Valitse ylhäältä teema ja avaa <span class="ui">Suodattimet</span> rajataksesi lisää.</p>
 <h3>Näin teet</h3><ol><li>Valitse teema: <span class="ui">Hyökkäys</span>, <span class="ui">Puolustus</span>, <span class="ui">Tilanteenvaihto</span> tai <span class="ui">Yksilö</span>.</li><li>Napauta <span class="ui">Suodattimet</span>. Valitse periaate, kuinka monta <span class="ui">Pelaajat</span> sinulla on ja kuinka iso <span class="ui">Kenttä</span> sinulla on.</li><li><span class="ui">Suositusikä</span> on ehdotus, ei raja. Valmentaja voi hyvin käyttää harjoitetta, joka on tehty vanhemmille pelaajille.</li><li>Kohdassa <span class="ui">Näytä</span> voit valita esimerkiksi vain harjoitteet, joissa on vastustaja. Kirjoita hakukenttään hakeaksesi nimiä ja asetelmia.</li><li>Kytke päälle <span class="ui">Vain suosikit</span> nähdäksesi vain tähdellä merkitsemäsi.</li></ol>
-<div class="ex"><b>Esimerkki</b><p>Sinulla on 8 pelaajaa, 12–13-vuotiaita, ja haluat harjoitella puolustamista. Valitse <span class="ui">Puolustus</span>, aseta <span class="ui">Pelaajat</span> arvoon 8 ja <span class="ui">Suositusikä</span> arvoon 12–13. Listassa lukee ”7 / 168 harjoitetta”, ja käyt ne seitsemän läpi.</p></div>
+<div class="ex"><b>Esimerkki</b><p>Sinulla on 8 pelaajaa, 12–13-vuotiaita, ja haluat harjoitella puolustamista. Valitse <span class="ui">Puolustus</span>, aseta <span class="ui">Pelaajat</span> arvoon 8 ja <span class="ui">Suositusikä</span> arvoon 12–13. Lista näyttää silloin vain sopivat harjoitteet ja niiden määrän.</p></div>
 <div class="figs p"><figure><img src="/guide/img/filter-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Suodattimet kohdassa Harjoitteet: teema, periaate, pelaajat, kenttä ja suositusikä"></figure></div>
 </section>
 <section class="g card" id="fi-se"><h2><span class="n">3.</span>Katso harjoitetta</h2>
@@ -925,11 +926,11 @@ footer{margin-top:24px}
 <p>Mitään ei tallenneta: asetelma katoaa, kun kytket Opeta pois tai vaihdat harjoitetta.</p>
 <div class="figs l"><figure><img src="/guide/img/teach-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="Opeta on päällä: keltainen kehys, Tehty-painike ja kumoa-painikkeet"></figure></div>
 </section>
-<section class="g card" id="fi-okt"><h2><span class="n">10.</span>Valmis harjoitus</h2>
+<section class="g card" id="fi-okt"><h2><span class="n">10.</span>Pikaharjoitus</h2>
 <p>Tarvitsetko harjoituksen nopeasti? Valitse teema ja aika, niin sovellus kokoaa harjoituksen, joka rakentuu vähitellen.</p>
-<h3>Näin teet</h3><ol><li>Avaa <span class="ui">Valmis harjoitus</span>.</li><li>Valitse <span class="ui">Teema</span>, kuinka monta minuuttia sinulla on, kuinka monta <span class="ui">Pelaajat</span> ja kuinka iso <span class="ui">Kenttä</span>.</li><li>Saat muutaman harjoitteen, jotka rakentuvat, ja lopuksi vapaata peliä. Napauta harjoitetta nähdäksesi sen.</li><li>Kohdassa <span class="ui">Painopiste</span> on kysymyksiä ja lauseita, joita voit käyttää valmentajana.</li><li>Haluatko jotain muuta? Napauta <span class="ui">Toinen ehdotus</span>. Napauta <span class="ui">Käytä luonnoksena</span> jatkaaksesi harjoituksen työstämistä.</li></ol>
+<h3>Näin teet</h3><ol><li>Avaa <span class="ui">Pikaharjoitus</span> välilehdeltä <span class="ui">Koti</span>.</li><li>Valitse <span class="ui">Teema</span>, kuinka monta minuuttia sinulla on, kuinka monta <span class="ui">Pelaajat</span> ja kuinka iso <span class="ui">Kenttä</span>.</li><li>Saat muutaman harjoitteen, jotka rakentuvat, ja lopuksi vapaata peliä. Napauta harjoitetta nähdäksesi sen.</li><li>Kohdassa <span class="ui">Painopiste</span> on kysymyksiä ja lauseita, joita voit käyttää valmentajana.</li><li>Haluatko jotain muuta? Napauta painiketta, jossa on pyöreät nuolet. Napauta <span class="ui">Käytä luonnoksena</span> jatkaaksesi harjoituksen työstämistä.</li></ol>
 <div class="ex"><b>Esimerkki</b><p>Teema ”Pelin vaihto: heikommalle puolelle”, 60 minuuttia ja 8 pelaajaa antavat 15 minuuttia aktivointia, 25 minuuttia periaateosaa ja 20 minuuttia vapaata peliä, 4 vastaan 4.</p></div>
-<div class="figs p"><figure><img src="/guide/img/ready-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Valmis harjoitus: teema, aika, pelaajat ja harjoitus, joka rakentuu"></figure></div>
+<div class="figs p"><figure><img src="/guide/img/ready-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="Pikaharjoitus: valitse teema, aika, pelaajat ja kenttä"></figure></div>
 </section>
 <section class="g card" id="fi-utkast"><h2><span class="n">11.</span>Luonnos ja tallennetut harjoitukset</h2>
 <p>Se, minkä lisäät kohdalla <span class="ui">Lisää</span>, päätyy kohtaan <span class="ui">Luonnos</span>. Siellä kokoat harjoituksen ja tallennat sen.</p>
@@ -983,13 +984,13 @@ footer{margin-top:24px}
 
 </section>
 <div class="card pad"><h2>Tarvitsetko apua?</h2><p>Jos et löydä vastausta tästä, tukisivulla on lisää. Sieltä voit myös kirjoittaa meille.</p><a class="btn" href="/support/#fi">Siirry tukeen</a></div>
-<footer><a href="/">Pitch Instincts</a> · <a href="/support/">Tuki</a> · <a href="/privacy/">Tietosuoja</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
+<footer><a href="/">Pitch Instincts</a> · <a href="/support/">Tuki</a> · <a href="/privacy/">Tietosuoja</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a> · <a href="https://www.youtube.com/@PitchInstincts">YouTube</a></footer>
 </div>
 
 <div class="L" id="ja" lang="ja">
-<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="言語"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="sv" lang="sv" aria-label="Svenska" href="#sv"><span>SV</span></a><a data-l="da" lang="da" aria-label="Dansk" href="#da"><span>DA</span></a><a data-l="de" lang="de" aria-label="Deutsch" href="#de"><span>DE</span></a><a data-l="fi" lang="fi" aria-label="Suomi" href="#fi"><span>FI</span></a><span class="on" aria-current="true" lang="ja"><span>JA</span></span></div><details class="langmenu"><summary aria-label="言語: 日本語"><span class="cur"><span>JA</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><a data-l="sv" lang="sv" href="#sv">Svenska</a><a data-l="da" lang="da" href="#da">Dansk</a><a data-l="de" lang="de" href="#de">Deutsch</a><a data-l="fi" lang="fi" href="#fi">Suomi</a><span class="on" aria-current="true" lang="ja">日本語</span></p></div></details></nav></div>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="static" aria-label="言語"><div class="seg"><a data-l="nb" lang="nb" aria-label="Norsk" href="#nb"><span>NO</span></a><a data-l="en" lang="en" aria-label="English" href="#en"><span>EN</span></a><a data-l="sv" lang="sv" aria-label="Svenska" href="#sv"><span>SV</span></a><a data-l="da" lang="da" aria-label="Dansk" href="#da"><span>DA</span></a><a data-l="de" lang="de" aria-label="Deutsch" href="#de"><span>DE</span></a><a data-l="fi" lang="fi" aria-label="Suomi" href="#fi"><span>FI</span></a><span class="on" aria-current="true" lang="ja"><span>JA</span></span></div><details class="langmenu"><summary aria-label="言語: 日本語"><span class="cur"><span>JA</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><p class="top"><a data-l="nb" lang="nb" href="#nb">Norsk</a><a data-l="en" lang="en" href="#en">English</a><a data-l="sv" lang="sv" href="#sv">Svenska</a><a data-l="da" lang="da" href="#da">Dansk</a><a data-l="de" lang="de" href="#de">Deutsch</a><a data-l="fi" lang="fi" href="#fi">Suomi</a><span class="on" aria-current="true" lang="ja">日本語</span></p></div></details></nav><a class="getapp" href="/app/?ct=nettside_guide">ダウンロード</a></div>
 <h1>アプリの使い方</h1>
-<p class="lead">コーチのための短いガイドです。各機能に、説明、いくつかの手順、例、画像があります。バージョン1.31向けです。</p>
+<p class="lead">コーチのための短いガイドです。各機能に、説明、いくつかの手順、例、画像があります。バージョン1.32向けです。</p>
 <p class="note">画像はiPhoneのもので、アプリは英語で表示されています。アプリはAndroid版もあります。</p>
 <nav class="toc card" aria-label="目次"><h2>目次</h2><ol>
 <li><a href="#ja-start">はじめに</a></li>
@@ -1001,7 +1002,7 @@ footer{margin-top:24px}
 <li><a href="#ja-tredd">練習メニューを3Dで見る</a></li>
 <li><a href="#ja-zoomut">ズームアウト：練習メニューが試合のどこに当たるかを見る</a></li>
 <li><a href="#ja-undervis">解説：選手とボールを動かす</a></li>
-<li><a href="#ja-okt">おすすめトレーニング</a></li>
+<li><a href="#ja-okt">クイックトレーニング</a></li>
 <li><a href="#ja-utkast">下書きと保存したトレーニング</a></li>
 <li><a href="#ja-oktplan">トレーニングプラン：トレーニング全体の計画</a></li>
 <li><a href="#ja-tavle">自分のボードを作る</a></li>
@@ -1012,15 +1013,15 @@ footer{margin-top:24px}
 <li><a href="#ja-tips">コートでのヒント</a></li>
 </ol></nav>
 <section class="g card" id="ja-start"><h2><span class="n">1.</span>はじめに</h2>
-<p>アプリの下部には5つのタブがあります。<b>練習メニュー</b>では練習メニューを探して見ることができます。<b>おすすめトレーニング</b>はトレーニングを自動で組み立てます。<b>下書き</b>は今作成中のトレーニング、<b>保存したトレーニング</b>は保存したものです。<b>作戦ボード</b>では自分のボードを作ります。</p>
+<p>アプリの下部には5つのタブがあります。<b>ホーム</b>から始めます。クイックトレーニング、トレーニングプラン、コンセプトを開けます。<b>練習メニュー</b>では練習メニューを探して見ることができます。<b>下書き</b>は今作成中のトレーニング、<b>保存したトレーニング</b>は保存したものです。<b>作戦ボード</b>では自分のボードを作ります。</p>
 <h3>手順</h3><ol><li>アプリを初めて開くと、1分間のツアーが表示されます。</li><li>もう一度見るには、練習メニューの右上の<span class="ui">⋯</span>をタップし、続けて<span class="ui">ツアーを表示</span>をタップします。</li><li>すべてがアプリの中にあります。アカウントは不要で、インターネットなしで動作します。</li></ol>
 <div class="ex"><b>例</b><p>練習の1時間前にコートにいます。<span class="ui">練習メニュー</span>を開いて練習メニューを探し、<span class="ui">追加</span>をタップします。それは<span class="ui">下書き</span>に入り、保存できる状態になります。</p></div>
-<div class="figs p"><figure><img src="/guide/img/tour-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="ツアー：「タブ」と書かれた吹き出しと5つのタブ"></figure></div>
+<div class="figs p"><figure><img src="/guide/img/home-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="ホームと、下にある5つのタブ"></figure></div>
 </section>
 <section class="g card" id="ja-finn"><h2><span class="n">2.</span>合う練習メニューを探す</h2>
 <p>リストには、あなたに合うものだけが表示されます。上部でテーマを選び、<span class="ui">絞り込み</span>を開いてさらに絞り込みます。</p>
 <h3>手順</h3><ol><li>テーマを選びます：<span class="ui">攻撃</span>、<span class="ui">守備</span>、<span class="ui">切り替え</span>、<span class="ui">個人</span>。</li><li><span class="ui">絞り込み</span>をタップします。原則、<span class="ui">選手</span>の人数、<span class="ui">コート</span>の大きさを選びます。</li><li><span class="ui">おすすめの年代</span>は目安であり、上限ではありません。コーチは、もっと上の年代向けの練習メニューを使っても構いません。</li><li><span class="ui">表示</span>では、たとえば相手がいる練習メニューだけを選べます。検索欄に入力すると、名前やセットアップを検索できます。</li><li><span class="ui">お気に入りのみ</span>をオンにすると、星を付けたものだけが表示されます。</li></ol>
-<div class="ex"><b>例</b><p>12〜13歳の選手が8人いて、守備を練習したいとします。<span class="ui">守備</span>を選び、<span class="ui">選手</span>を8に、<span class="ui">おすすめの年代</span>を12〜13に設定します。リストには「168件中7件」と表示され、その7つを見ていきます。</p></div>
+<div class="ex"><b>例</b><p>12〜13歳の選手が8人いて、守備を練習したいとします。<span class="ui">守備</span>を選び、<span class="ui">選手</span>を8に、<span class="ui">おすすめの年代</span>を12〜13に設定します。リストには、条件に合う練習メニューとその数だけが表示されます。</p></div>
 <div class="figs p"><figure><img src="/guide/img/filter-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="練習メニューのフィルター：テーマ、原則、人数、コート、おすすめの年代"></figure></div>
 </section>
 <section class="g card" id="ja-se"><h2><span class="n">3.</span>練習メニューを見る</h2>
@@ -1069,11 +1070,11 @@ footer{margin-top:24px}
 <p>何も保存されません。解説をオフにするか練習メニューを変えると、配置は消えます。</p>
 <div class="figs l"><figure><img src="/guide/img/teach-en.jpg" width="860" height="396" loading="lazy" decoding="async" alt="解説がオン：黄色い枠、完了ボタン、取り消しボタン"></figure></div>
 </section>
-<section class="g card" id="ja-okt"><h2><span class="n">10.</span>おすすめトレーニング</h2>
+<section class="g card" id="ja-okt"><h2><span class="n">10.</span>クイックトレーニング</h2>
 <p>すぐにトレーニングが必要ですか？テーマと時間を選ぶと、アプリが段階的に積み上がるトレーニングを組み立てます。</p>
-<h3>手順</h3><ol><li><span class="ui">おすすめトレーニング</span>を開きます。</li><li><span class="ui">テーマ</span>、使える分数、<span class="ui">選手</span>の人数、<span class="ui">コート</span>の大きさを選びます。</li><li>段階的に積み上がる練習メニューが数個と、最後にフリープレーが表示されます。練習メニューをタップして内容を見ます。</li><li><span class="ui">フォーカス</span>には、コーチとして使える問いかけやフレーズがあります。</li><li>別のものがよければ、<span class="ui">別の提案</span>をタップします。<span class="ui">下書きとして使う</span>をタップすると、そのトレーニングを続けて編集できます。</li></ol>
+<h3>手順</h3><ol><li><span class="ui">ホーム</span>で<span class="ui">クイックトレーニング</span>を開きます。</li><li><span class="ui">テーマ</span>、使える分数、<span class="ui">選手</span>の人数、<span class="ui">コート</span>の大きさを選びます。</li><li>段階的に積み上がる練習メニューが数個と、最後にフリープレーが表示されます。練習メニューをタップして内容を見ます。</li><li><span class="ui">フォーカス</span>には、コーチとして使える問いかけやフレーズがあります。</li><li>別のものがよければ、丸い矢印のボタンをタップします。<span class="ui">下書きとして使う</span>をタップすると、そのトレーニングを続けて編集できます。</li></ol>
 <div class="ex"><b>例</b><p>テーマ「サイドチェンジ：弱い側へ」、60分、8人の場合、活性化15分、原則パート25分、4対4のフリープレー20分になります。</p></div>
-<div class="figs p"><figure><img src="/guide/img/ready-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="おすすめトレーニング：テーマ、時間、人数、積み上がるトレーニング"></figure></div>
+<div class="figs p"><figure><img src="/guide/img/ready-en.jpg" width="560" height="1218" loading="lazy" decoding="async" alt="クイックトレーニング：テーマ、時間、人数、ピッチを選びます"></figure></div>
 </section>
 <section class="g card" id="ja-utkast"><h2><span class="n">11.</span>下書きと保存したトレーニング</h2>
 <p><span class="ui">追加</span>で追加したものは<span class="ui">下書き</span>に入ります。ここでトレーニングを組み立てて保存します。</p>
@@ -1127,6 +1128,6 @@ footer{margin-top:24px}
 
 </section>
 <div class="card pad"><h2>お困りですか？</h2><p>ここで答えが見つからない場合は、サポートページにさらに情報があります。そこから私たちにメッセージを送ることもできます。</p><a class="btn" href="/support/#ja">サポートへ</a></div>
-<footer><a href="/">Pitch Instincts</a> · <a href="/support/">サポート</a> · <a href="/privacy/">プライバシー</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
+<footer><a href="/">Pitch Instincts</a> · <a href="/support/">サポート</a> · <a href="/privacy/">プライバシー</a><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a> · <a href="https://www.youtube.com/@PitchInstincts">YouTube</a></footer>
 </div>
 </main></body></html>

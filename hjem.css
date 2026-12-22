@@ -3,16 +3,17 @@
    Systemskrift, ingenting hentes fra andre nettsteder. Statistikksiden har en kopi av denne fila lagt inn i selve sida (bygges på nytt hver uke). */
 :root{color-scheme:light dark;
 --bg:#f2f2f7;--glow:rgba(56,168,115,.10);--card:#fff;--cardline:rgba(0,0,0,.05);--cardshadow:0 4px 20px rgba(0,0,0,.06);--sheen:rgba(255,255,255,0);
---text:#000;--muted:#6c6c70;--accent:#1f734a;--glod:#38a873;--iconbg:rgba(56,168,115,.14);--track:rgba(0,0,0,.06);--trackline:rgba(0,0,0,.08);--segtext:rgba(0,0,0,.72);
---rule:rgba(0,0,0,.07);--focus:#1f734a;--heroshadow:rgba(26,153,89,.22);--menu:#fff;--btnbg:#1f734a;--btntext:#fff}
+--text:#000;--muted:#66666b;--accent:#1f734a;--glod:#38a873;--iconbg:rgba(56,168,115,.14);--track:rgba(0,0,0,.06);--trackline:rgba(0,0,0,.08);--segtext:rgba(0,0,0,.72);
+--rule:rgba(0,0,0,.07);--focus:#1f734a;--heroshadow:rgba(26,153,89,.22);--menu:#fff;--bar:rgba(242,242,247,.94);--barline:rgba(0,0,0,.09);--btnbg:#1f734a;--btntext:#fff}
 @media (prefers-color-scheme:dark){:root{
 --bg:#090a0d;--glow:rgba(56,168,115,.14);--card:#1a1c1f;--cardline:rgba(255,255,255,.07);--cardshadow:0 0 0 rgba(0,0,0,0);--sheen:rgba(255,255,255,.05);
 --text:#fff;--muted:#a1a1a8;--accent:#38a873;--iconbg:rgba(56,168,115,.16);--track:rgba(255,255,255,.08);--trackline:rgba(255,255,255,.08);--segtext:rgba(255,255,255,.72);
---rule:rgba(255,255,255,.08);--focus:#64bb92;--heroshadow:rgba(26,153,89,.28);--menu:#26282c;--btnbg:#38a873;--btntext:#000}}
+--rule:rgba(255,255,255,.08);--focus:#64bb92;--heroshadow:rgba(26,153,89,.28);--menu:#26282c;--bar:rgba(9,10,13,.94);--barline:rgba(255,255,255,.12);--btnbg:#38a873;--btntext:#000}}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+/* scroll-padding: linja øverst følger med når man ruller, så ankerlenker og tastaturfokus skal stoppe under den */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:72px}
 html,body{margin:0}
-body{color:var(--text);background:radial-gradient(circle 520px at 100% 0,var(--glow),rgba(56,168,115,0)) no-repeat,var(--bg);font:17px/1.47 -apple-system,BlinkMacSystemFont,system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+body{overflow-x:clip;color:var(--text);background:radial-gradient(circle 520px at 100% 0,var(--glow),rgba(56,168,115,0)) no-repeat,var(--bg);font:17px/1.47 -apple-system,BlinkMacSystemFont,system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
 main{max-width:600px;margin:0 auto;padding:10px max(16px,env(safe-area-inset-right)) 40px max(16px,env(safe-area-inset-left))}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--focus);outline-offset:3px}
@@ -24,25 +25,29 @@ h1,h2,h3{margin:0}
 svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .ico{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--iconbg);color:var(--accent)}
 
-/* Toppen: merket, språket i en pille som Fotball | Futsal, boblen med siste Reel */
-.hero{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:2px 0 8px}
+/* Linja øverst, lik på alle sidene: merket, språkmenyen og «Last ned». Den står fast når man ruller. Bakgrunnen går i full bredde (::before). */
+.hero{position:-webkit-sticky;position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:8px;min-height:56px;margin:-10px 0 8px;padding:6px 0}
+.hero::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:calc(50% - 50vw);width:100vw;background:var(--bar);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--barline)}
+a.getapp{flex:none;display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--btnbg);color:var(--btntext);font-size:15px;font-weight:700;line-height:1.1;white-space:nowrap;text-decoration:none}
+a.getapp:active{transform:scale(.96)}
 a.home{display:flex;align-items:center;gap:9px;min-height:44px;text-decoration:none;flex:1 1 auto;min-width:0;border-radius:12px}
 .logo{display:block;width:32px;height:32px;border-radius:9px;flex:none}
 .brand{font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);white-space:nowrap}
-.langs{flex:none;position:relative}
+@media (max-width:439px){.brand{display:none}}
+.langs{flex:none}
+/* Lista med korte koder vises ikke lenger; /hjem.js leser koden til språkmenyen fra den */
 .seg{display:none}
 .seg,.langmenu summary{align-items:center;border-radius:999px;background:var(--track);box-shadow:inset 0 0 0 1px var(--trackline)}
 .seg a,.seg>span{position:relative;display:grid;place-items:center;min-width:44px;min-height:44px;padding:0 4px;text-decoration:none;font-size:14px;font-weight:600;color:var(--segtext);border-radius:999px}
 .seg a span,.seg>span span,.langmenu summary span{position:relative}
 .seg a.on,.seg>span.on,.langmenu summary .cur{color:#000}
 .seg a.on::before,.seg>span.on::before,.langmenu summary .cur::before{content:"";position:absolute;inset:4px 2px;border-radius:999px;background:var(--glod);box-shadow:0 2px 12px rgba(56,168,115,.45)}
-.langmenu{position:relative}
 .langmenu summary{display:flex;list-style:none;cursor:pointer;min-height:44px;padding:0 10px 0 0;gap:2px;font-size:14px;font-weight:600}
 .langmenu summary::-webkit-details-marker{display:none}
 .langmenu summary .cur{position:relative;display:grid;place-items:center;min-width:48px;min-height:44px}
 .langmenu summary svg{width:14px;height:14px;color:var(--segtext);transition:transform .25s}
 .langmenu[open] summary svg{transform:rotate(180deg)}
-.menu{position:absolute;right:0;top:calc(100% + 8px);z-index:20;min-width:200px;max-height:calc(100vh - 140px);overflow-y:auto;padding:6px;border-radius:18px;background:var(--menu);box-shadow:0 14px 44px rgba(0,0,0,.20),inset 0 0 0 1px var(--cardline)}
+.menu{position:absolute;right:0;top:100%;z-index:20;min-width:200px;max-height:calc(100vh - 80px);max-height:calc(100dvh - 72px);overflow-y:auto;padding:6px;border-radius:18px;background:var(--menu);box-shadow:0 14px 44px rgba(0,0,0,.20),inset 0 0 0 1px var(--cardline)}
 .menu a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:0 12px;border-radius:12px;text-decoration:none;font-size:16px}
 .menu a:hover{background:var(--track)}
 .menu a.on{color:var(--accent);font-weight:600}
@@ -53,7 +58,7 @@ a.home{display:flex;align-items:center;gap:9px;min-height:44px;text-decoration:n
 .menu .top>span{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:0 12px;border-radius:12px;font-size:16px}
 .menu .top>.on{color:var(--accent);font-weight:600}
 .menu .top>.on::after,.menu.chk a.on::after{content:"";width:11px;height:6px;margin:0 3px 4px 0;border-left:2.2px solid currentColor;border-bottom:2.2px solid currentColor;transform:rotate(-45deg)}
-a.bubble{flex:1 1 100%;order:3;display:flex;background:var(--card);box-shadow:var(--cardshadow),inset 0 0 0 1px var(--cardline);align-items:center;gap:10px;min-height:56px;padding:6px 14px 6px 6px;border-radius:24px;text-decoration:none;font-weight:600;font-size:15px;line-height:1.25;color:var(--text)}
+a.bubble{margin:0 0 12px;display:flex;background:var(--card);box-shadow:var(--cardshadow),inset 0 0 0 1px var(--cardline);align-items:center;gap:10px;min-height:56px;padding:6px 14px 6px 6px;border-radius:24px;text-decoration:none;font-weight:600;font-size:15px;line-height:1.25;color:var(--text)}
 a.bubble .chev{width:16px;height:16px;color:var(--muted);margin-left:auto}
 #bubbletext{text-wrap:balance}
 .bubbleico{flex:none;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285aeb 90%)}
@@ -93,15 +98,10 @@ footer a{display:inline-flex;align-items:center;justify-content:center;min-heigh
 
 /* Bredere skjermer */
 @media (min-width:600px){
-main{max-width:720px;padding-top:18px}
-h1{font-size:36px}
-.langs{margin-left:auto}
-a.home{flex:0 0 auto}}
-/* Elleve språk: pillen trenger plass, så den kommer først på de bredeste skjermene; under det er det menyen. */
-@media (min-width:820px){
-.seg{display:flex}.langmenu{display:none}}
+main{max-width:720px}
+h1{font-size:36px}}
 @media (min-width:960px){
-a.bubble{flex:0 1 auto;order:0;max-width:440px}}
+a.bubble{width:fit-content;max-width:440px}}
 
 /* ---- Det under brukes av de andre sidene (ikke forsiden) ---- */
 

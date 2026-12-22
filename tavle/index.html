@@ -21,46 +21,56 @@
 <meta property="og:image" content="https://pitchinstincts.no/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Pitch Instincts logo">
+<meta property="og:image:alt" content="Football players on a pitch, and the Pitch Instincts logo">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/hjem.css">
 <script src="/hjem.js" defer></script>
 <style>
-/* Delte lenker: kortet med «Åpne i Pitch Instincts», butikkortet som heltekortet på forsiden, og boksen for nettleseren inni Messenger, Facebook og Instagram */
+/* Delte lenker: «Last ned gratis» rett til riktig butikk, en mindre lenke for den som har appen, butikkortet som heltekortet på forsiden, og en liten boks for nettleseren inni Messenger, Facebook og Instagram */
 h1{overflow-wrap:anywhere}
 .pad>h2{margin-bottom:4px}
 .note{white-space:pre-wrap;color:var(--muted);font-size:16px;line-height:1.45;border-left:3px solid var(--glod);padding-left:12px;margin:10px 0 0}
 .helt .soon{margin:12px 0 0}
-.iab{padding:18px;margin:0 0 12px;box-shadow:var(--cardshadow),inset 0 0 0 2px var(--glod)}
+[hidden]{display:none!important}
+.get{margin:12px 0 16px}
+.get .btn{margin:0}
+a.have{display:flex;align-items:center;justify-content:center;min-height:48px;padding:4px 8px;color:var(--text);font-size:16px;line-height:1.3;text-align:center;text-decoration:underline;text-decoration-color:var(--muted);text-underline-offset:3px}
+.iab{margin:0 0 16px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--cardline)}
+.iab summary{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px;padding:6px 14px;font-size:16px;line-height:1.3;cursor:pointer;list-style:none}
+.iab summary::-webkit-details-marker{display:none}
+.iab summary::after{content:"";flex:none;width:8px;height:8px;margin:-4px 3px 0 0;border:solid var(--muted);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.iab[open] summary::after{margin-top:4px;transform:rotate(225deg)}
+.iabin{padding:0 14px 14px}
 .iab p{color:var(--muted);font-size:16px;line-height:1.45;margin:0 0 8px}
 .iab .btn{margin-top:12px}
 .iab .btn~.btn{background:var(--track);color:var(--text);box-shadow:inset 0 0 0 1px var(--trackline)}
 .iab .iabfield{display:block;width:100%;margin:12px 0 0;padding:12px;font:14px/1.3 ui-monospace,Menlo,monospace;color:var(--text);background:var(--bg);border:1px solid var(--trackline);border-radius:12px}
 .iab .iabhint{color:var(--muted);font-size:15px;margin:6px 0 0}
 .meta{color:var(--muted);font-size:15px;margin:12px 0 0}.by{color:var(--muted);font-size:15px;margin:2px 0 0;overflow-wrap:anywhere}
-svg.pitch{display:block;width:100%;height:auto;border-radius:14px}
-#board{padding:10px 10px 16px}#board .meta,#board .by{padding:0 8px}#board .btn{width:calc(100% - 16px);margin:14px 8px 0}
+svg.pitch{display:block;width:100%;height:auto;max-height:42vh;max-height:42svh;border-radius:14px}
+@media (min-width:600px){svg.pitch{max-height:460px}}
+#board{padding:10px 10px 14px}#board .meta,#board .by{padding:0 8px}
 .helt ol.steps li::before{background:rgba(255,255,255,.12);color:#fff}
 .report{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;color:rgba(255,255,255,.82);font-size:15px}
 </style>
 </head>
 <body><main>
-<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="q" aria-label="Språk"><div class="seg"><a href="?lang=nb" lang="nb" data-l="nb" aria-label="Norsk"><span>NO</span></a><a href="?lang=en" lang="en" data-l="en" aria-label="English"><span>EN</span></a><a href="?lang=pt" lang="pt-BR" data-l="pt" aria-label="Português"><span>PT</span></a><a href="?lang=it" lang="it" data-l="it" aria-label="Italiano"><span>IT</span></a><a href="?lang=es" lang="es" data-l="es" aria-label="Español"><span>ES</span></a><a href="?lang=fr" lang="fr" data-l="fr" aria-label="Français"><span>FR</span></a><a href="?lang=sv" lang="sv" data-l="sv" aria-label="Svenska"><span>SV</span></a><a href="?lang=da" lang="da" data-l="da" aria-label="Dansk"><span>DA</span></a><a href="?lang=de" lang="de" data-l="de" aria-label="Deutsch"><span>DE</span></a><a href="?lang=fi" lang="fi" data-l="fi" aria-label="Suomi"><span>FI</span></a><a href="?lang=ja" lang="ja" data-l="ja" aria-label="日本語"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Språk: Norsk"><span class="cur"><span>NO</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><a href="?lang=nb" lang="nb" data-l="nb">Norsk<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=en" lang="en" data-l="en">English<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=pt" lang="pt-BR" data-l="pt">Português<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=it" lang="it" data-l="it">Italiano<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=es" lang="es" data-l="es">Español<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=fr" lang="fr" data-l="fr">Français<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=sv" lang="sv" data-l="sv">Svenska<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=da" lang="da" data-l="da">Dansk<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=de" lang="de" data-l="de">Deutsch<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=fi" lang="fi" data-l="fi">Suomi<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=ja" lang="ja" data-l="ja">日本語<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a></div></details></nav></div>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="q" aria-label="Språk"><div class="seg"><a href="?lang=nb" lang="nb" data-l="nb" aria-label="Norsk"><span>NO</span></a><a href="?lang=en" lang="en" data-l="en" aria-label="English"><span>EN</span></a><a href="?lang=pt" lang="pt-BR" data-l="pt" aria-label="Português"><span>PT</span></a><a href="?lang=it" lang="it" data-l="it" aria-label="Italiano"><span>IT</span></a><a href="?lang=es" lang="es" data-l="es" aria-label="Español"><span>ES</span></a><a href="?lang=fr" lang="fr" data-l="fr" aria-label="Français"><span>FR</span></a><a href="?lang=sv" lang="sv" data-l="sv" aria-label="Svenska"><span>SV</span></a><a href="?lang=da" lang="da" data-l="da" aria-label="Dansk"><span>DA</span></a><a href="?lang=de" lang="de" data-l="de" aria-label="Deutsch"><span>DE</span></a><a href="?lang=fi" lang="fi" data-l="fi" aria-label="Suomi"><span>FI</span></a><a href="?lang=ja" lang="ja" data-l="ja" aria-label="日本語"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Språk: Norsk"><span class="cur"><span>NO</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><a href="?lang=nb" lang="nb" data-l="nb">Norsk<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=en" lang="en" data-l="en">English<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=pt" lang="pt-BR" data-l="pt">Português<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=it" lang="it" data-l="it">Italiano<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=es" lang="es" data-l="es">Español<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=fr" lang="fr" data-l="fr">Français<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=sv" lang="sv" data-l="sv">Svenska<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=da" lang="da" data-l="da">Dansk<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=de" lang="de" data-l="de">Deutsch<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=fi" lang="fi" data-l="fi">Suomi<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=ja" lang="ja" data-l="ja">日本語<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a></div></details></nav><a class="getapp" href="/app/?ct=delt_tavle">Last ned</a></div>
 <h1 id="title">Delt tavle</h1>
 <p class="tag" id="sub">En trener har delt en taktikktavle fra Pitch Instincts med deg.</p>
 <div class="card" id="board" hidden>
 <svg class="pitch" id="pitch" role="img" aria-labelledby="pitchlabel" viewBox="0 0 10 10"><title id="pitchlabel">Startoppstillingen</title></svg>
 <p class="meta" id="meta"></p>
 <p class="by" id="by" hidden></p>
-<a class="btn" id="open" href="#" hidden>Åpne i Pitch Instincts</a>
 </div>
 <div class="card pad" id="problem" hidden><h2 id="problemtitle"></h2><p id="problemtext"></p></div>
+<div class="get" id="get"><a class="btn" id="dl" href="/app/?ct=delt_tavle">Last ned gratis</a><a class="have" id="open" href="#" hidden></a></div>
 <div class="helt pad"><h2 id="noapp">Har du ikke appen?</h2>
 <ol class="steps"><li id="step1">Last ned Pitch Instincts (gratis).</li><li id="step2">Åpne appen én gang.</li><li id="step3">Trykk på lenka igjen: tavla åpnes i appen, og du kan se den spilles og lagre en kopi.</li></ol>
 <div class="store"><a class="badge" id="appstore" href="https://apps.apple.com/app/apple-store/id6818114354?pt=129520659&amp;ct=delt_tavle&amp;mt=8"><img src="/badges/app-store-no.png" width="144" height="48" alt="Last ned fra App Store"></a><a class="badge" id="play" hidden><img width="161" height="48" alt=""></a></div><p class="soon" id="soon">Android-utgaven kommer.</p>
 <a class="report" id="report" href="#" hidden></a>
 </div>
-<footer><span id="by2"></span><br><a id="guidefoot" href="/guide/"></a> · <a id="support" href="/support/"></a> · <a id="privacy" href="/privacy/"></a> · <span id="langswitch"></span><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
+<footer><span id="by2"></span><br><a id="guidefoot" href="/guide/"></a> · <a id="support" href="/support/"></a> · <a id="privacy" href="/privacy/"></a> · <span id="langswitch"></span><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a> · <a href="https://www.youtube.com/@PitchInstincts">YouTube</a></footer>
 </main>
 <script>
 "use strict";
@@ -96,6 +106,7 @@ function pickLang(langs,search,hash){
 /*end*/
 const LANG=pickLang(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language],location.search,location.hash);const nb=LANG==="nb",pt=LANG==="pt",it=LANG==="it",es=LANG==="es",fr=LANG==="fr";
 const ua=navigator.userAgent||"";
+const isIOS=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
 const isAndroid=/Android/.test(ua);
 function t(o){var v=o[LANG];return v!==undefined?v:o.en}
 function setText(id,s){const e=document.getElementById(id);if(e)e.textContent=s}
@@ -110,21 +121,33 @@ function stores(){
   // Begge butikkmerkene vises på alle enheter (Ørjan 7. nov); Android får Google Play først
   if(isAndroid&&PLAY_LIVE)a.parentNode.insertBefore(p,a);
 }
+// «Last ned gratis» er hovedknappen: rett til App Store på iPhone og iPad, rett til Google Play på Android. På PC virker ingen av delene, så der står begge butikkene i kortet under.
+// Den mindre lenka til appen vises bare når lenka er hel, og bare på telefon og nettbrett (på en PC finnes ikke appen).
+function getApp(label,href){
+  const d=document.getElementById("dl"),o=document.getElementById("open"),phone=isIOS||isAndroid;
+  d.textContent=t({nb:"Last ned gratis",en:"Download free",pt:"Baixar grátis",it:"Scarica gratis",es:"Descargar gratis",fr:"Télécharger gratuitement",sv:"Ladda ned gratis",da:"Download gratis",de:"Kostenlos laden",fi:"Lataa ilmaiseksi",ja:"無料でダウンロード"});
+  if(phone)d.href=isAndroid?PLAY:APP_STORE;else{d.hidden=true;setText("noapp",d.textContent)}
+  if(href&&phone){o.textContent=label;o.href=href;o.hidden=false;inAppBox({href:href})}
+}
 /*inapp*/
-// Innebygde nettlesere (Messenger, Facebook, Instagram, Android WebView): universal links og app links virker ikke der, og treningsapp:// blir ofte stoppet. Da vises en boks øverst med
-// stegene for å åpne lenka i Safari/Chrome, «Kopier lenka» og (Android) en intent-lenke. Vanlige nettlesere ser ingenting av dette. Ingen sporing, ingenting hentes utenfra.
+// Innebygde nettlesere (Messenger, Facebook, Instagram, Android WebView): universal links og app links virker ikke der, og treningsapp:// blir ofte stoppet. Da får den som har appen en liten
+// boks under øvelsen, økta eller tavla (den åpnes med et trykk) med stegene for å åpne lenka i Safari/Chrome, «Kopier lenka» og (Android) en intent-lenke. Vanlige nettlesere ser ingenting av dette. Ingen sporing, ingenting hentes utenfra.
 const IAB=/FBAN|FBAV|FB_IAB|FBIOS|FB4A|Messenger|Instagram|; wv\)/i.test(ua);
 function inAppBox(o){
   if(!IAB||document.getElementById("iab"))return;
-  const box=document.createElement("div");box.className="card iab";box.id="iab";box.setAttribute("role","note");
+  const det=document.createElement("details");det.className="iab";det.id="iab";det.open=!!o.cut;
+  const box=document.createElement("div");box.className="iabin";
   function el(tag,txt,cls){const e=document.createElement(tag);if(txt)e.textContent=txt;if(cls)e.className=cls;return e}
-  box.appendChild(el("h2",t({nb:"Åpne lenka i nettleseren din",en:"Open the link in your browser",pt:"Abra o link no seu navegador",it:"Apri il link nel tuo browser",es:"Abre el enlace en tu navegador",fr:"Ouvre le lien dans ton navigateur",sv:"Öppna länken i din webbläsare",da:"Åbn linket i din browser",de:"Öffne den Link in deinem Browser",fi:"Avaa linkki selaimessa",ja:"リンクをブラウザで開く"})));
+  // Kuttet lenke: boksen står åpen og sier hvordan lenka åpnes. Ellers er den lukket, og lenka «Har du appen?» er flyttet inn i den.
+  const lab=document.getElementById("open");
+  det.appendChild(el("summary",o.cut?t({nb:"Åpne lenka i nettleseren din",en:"Open the link in your browser",pt:"Abra o link no seu navegador",it:"Apri il link nel tuo browser",es:"Abre el enlace en tu navegador",fr:"Ouvre le lien dans ton navigateur",sv:"Öppna länken i din webbläsare",da:"Åbn linket i din browser",de:"Öffne den Link in deinem Browser",fi:"Avaa linkki selaimessa",ja:"リンクをブラウザで開く"}):lab.textContent));
+  if(!o.cut)lab.hidden=true;
   box.appendChild(el("p",o.cut?t({nb:"Lenka kan være kuttet av appen den ble åpnet i. Åpne den i nettleseren din (stegene under), eller be om en ny lenke.",en:"The link may have been cut off by the app it was opened in. Open it in your browser (steps below), or ask for a new link.",pt:"O link pode ter sido cortado pelo app em que foi aberto. Abra-o no seu navegador (passos abaixo) ou peça um novo link.",it:"Il link potrebbe essere stato tagliato dall'app in cui è stato aperto. Aprilo nel tuo browser (passaggi qui sotto) o chiedine uno nuovo.",es:"Puede que la app en la que se abrió haya cortado el enlace. Ábrelo en tu navegador (pasos abajo) o pide uno nuevo.",fr:"Le lien a peut-être été coupé par l'app dans laquelle il s'est ouvert. Ouvre-le dans ton navigateur (étapes ci-dessous) ou demande un nouveau lien.",sv:"Länken kan ha klippts av av appen den öppnades i. Öppna den i din webbläsare (stegen nedan), eller be om en ny länk.",da:"Linket kan være blevet afkortet af den app, det blev åbnet i. Åbn det i din browser (trinnene nedenfor), eller bed om et nyt link.",de:"Der Link wurde möglicherweise von der App abgeschnitten, in der er geöffnet wurde. Öffne ihn in deinem Browser (Schritte unten) oder bitte um einen neuen Link.",fi:"Sovellus, jossa linkki avattiin, on voinut katkaista sen. Avaa se selaimessa (vaiheet alla) tai pyydä uusi linkki.",ja:"リンクが、開いたアプリによって途中で切れている可能性があります。ブラウザで開くか（下の手順）、新しいリンクをもらってください。"})
     :t({nb:"Lenker åpnes ikke i appen fra nettleseren inni Messenger, Facebook og Instagram.",en:"Links don't open in the app from the browser inside Messenger, Facebook and Instagram.",pt:"Os links não abrem no app a partir do navegador dentro do Messenger, Facebook e Instagram.",it:"I link non si aprono nell'app dal browser interno di Messenger, Facebook e Instagram.",es:"Los enlaces no se abren en la app desde el navegador integrado de Messenger, Facebook e Instagram.",fr:"Les liens ne s'ouvrent pas dans l'app depuis le navigateur intégré de Messenger, Facebook et Instagram.",sv:"Länkar öppnas inte i appen från webbläsaren inuti Messenger, Facebook och Instagram.",da:"Links åbner ikke i appen fra browseren inde i Messenger, Facebook og Instagram.",de:"Links öffnen sich nicht in der App, wenn sie im Browser innerhalb von Messenger, Facebook und Instagram angetippt werden.",fi:"Linkit eivät avaudu sovelluksessa Messengerin, Facebookin ja Instagramin sisäisestä selaimesta.",ja:"MessengerやFacebook、Instagramの内蔵ブラウザからは、リンクがアプリで開きません。"})));
   const ol=el("ol",0,"steps");
   ol.appendChild(el("li",isAndroid?t({nb:"Trykk ⋮ eller ⋯ og velg «Åpne i Chrome» (eller «Åpne i nettleser»).",en:"Tap ⋮ or ⋯ and choose “Open in Chrome” (or “Open in browser”).",pt:"Toque em ⋮ ou ⋯ e escolha “Abrir no Chrome” (ou “Abrir no navegador”).",it:"Tocca ⋮ o ⋯ e scegli «Apri in Chrome» (o «Apri nel browser»).",es:"Toca ⋮ o ⋯ y elige «Abrir en Chrome» (o «Abrir en el navegador»).",fr:"Touche ⋮ ou ⋯ et choisis « Ouvrir dans Chrome » (ou « Ouvrir dans le navigateur »).",sv:"Tryck på ⋮ eller ⋯ och välj ”Öppna i Chrome” (eller ”Öppna i webbläsare”).",da:"Tryk på ⋮ eller ⋯ og vælg »Åbn i Chrome« (eller »Åbn i browser«).",de:"Tippe auf ⋮ oder ⋯ und wähle „In Chrome öffnen“ (oder „Im Browser öffnen“).",fi:"Napauta ⋮ tai ⋯ ja valitse ”Avaa Chromessa” (tai ”Avaa selaimessa”).",ja:"⋮ または ⋯ をタップして、「Chromeで開く」（または「ブラウザで開く」）を選びます。"})
     :t({nb:"Trykk ⋯ eller del-ikonet og velg «Åpne i Safari» (eller «Åpne i nettleser»).",en:"Tap ⋯ or the share icon and choose “Open in Safari” (or “Open in browser”).",pt:"Toque em ⋯ ou no ícone de compartilhar e escolha “Abrir no Safari” (ou “Abrir no navegador”).",it:"Tocca ⋯ o l'icona di condivisione e scegli «Apri in Safari» (o «Apri nel browser»).",es:"Toca ⋯ o el icono de compartir y elige «Abrir en Safari» (o «Abrir en el navegador»).",fr:"Touche ⋯ ou l'icône de partage et choisis « Ouvrir dans Safari » (ou « Ouvrir dans le navigateur »).",sv:"Tryck på ⋯ eller delningsikonen och välj ”Öppna i Safari” (eller ”Öppna i webbläsare”).",da:"Tryk på ⋯ eller delingsikonet og vælg »Åbn i Safari« (eller »Åbn i browser«).",de:"Tippe auf ⋯ oder das Teilen-Symbol und wähle „In Safari öffnen“ (oder „Im Browser öffnen“).",fi:"Napauta ⋯ tai jakokuvaketta ja valitse ”Avaa Safarissa” (tai ”Avaa selaimessa”).",ja:"⋯ または共有アイコンをタップして、「Safariで開く」（または「ブラウザで開く」）を選びます。"})));
-  if(!o.cut)ol.appendChild(el("li",t({nb:"Trykk «Åpne i Pitch Instincts».",en:"Tap “Open in Pitch Instincts”.",pt:"Toque em “Abrir no Pitch Instincts”.",it:"Tocca «Apri in Pitch Instincts».",es:"Toca «Abrir en Pitch Instincts».",fr:"Touche « Ouvrir dans Pitch Instincts ».",sv:"Tryck på ”Öppna i Pitch Instincts”.",da:"Tryk på »Åbn i Pitch Instincts«.",de:"Tippe auf „In Pitch Instincts öffnen“.",fi:"Napauta ”Avaa Pitch Instinctsissa”.",ja:"「Pitch Instinctsで開く」をタップします。"})));
+  if(!o.cut)ol.appendChild(el("li",t({nb:"Trykk «{x}».",en:"Tap “{x}”.",pt:"Toque em “{x}”.",it:"Tocca «{x}».",es:"Toca «{x}».",fr:"Touche « {x} ».",sv:"Tryck på ”{x}”.",da:"Tryk på »{x}«.",de:"Tippe auf „{x}“.",fi:"Napauta ”{x}”.",ja:"「{x}」をタップします。"}).replace("{x}",lab.textContent)));
   box.appendChild(ol);
   const copy=el("button",t({nb:"Kopier lenka",en:"Copy the link",pt:"Copiar o link",it:"Copia il link",es:"Copiar el enlace",fr:"Copier le lien",sv:"Kopiera länken",da:"Kopiér linket",de:"Link kopieren",fi:"Kopioi linkki",ja:"リンクをコピー"}),"btn");copy.type="button";
   const hint=el("p",0,"iabhint");hint.hidden=true;
@@ -152,7 +175,8 @@ function inAppBox(o){
     a.href="intent://"+o.href.slice("treningsapp://".length)+"#Intent;scheme=treningsapp;package=no.hoff.treningsapp;S.browser_fallback_url="+encodeURIComponent(PLAY)+";end";
     box.appendChild(a);
   }
-  const anchor=document.getElementById("sub");if(anchor&&anchor.parentNode)anchor.parentNode.insertBefore(box,anchor.nextSibling);else document.querySelector("main").insertBefore(box,document.querySelector("main").firstChild);
+  det.appendChild(box);
+  const anchor=document.getElementById("get");anchor.parentNode.insertBefore(det,anchor.nextSibling);
 }
 /*end-inapp*/
 document.documentElement.lang=LANG==="pt"?"pt-BR":LANG;
@@ -378,10 +402,8 @@ async function show(){
   setText("meta",formatName(info.format)+" · "+stepsText(info.steps)+teamsText(info.teams.length));
   setText("pitchlabel",t({nb:"Startoppstillingen",en:"The starting line-up",pt:"A escalação inicial",it:"Lo schieramento iniziale",es:"La alineación inicial",fr:"La composition de départ",sv:"Startuppställningen",da:"Startopstillingen",de:"Die Startaufstellung",fi:"Avauskokoonpano",ja:"スターティングメンバー"}));
   if(info.sharedBy){const by=document.getElementById("by");by.hidden=false;by.textContent=t({nb:"Delt av: ",en:"Shared by: ",pt:"Compartilhada por: ",it:"Condivisa da: ",es:"Compartida por: ",fr:"Partagé par : ",sv:"Delad av: ",da:"Delt af: ",de:"Geteilt von: ",fi:"Jakanut: ",ja:"共有者："})+info.sharedBy}
-  const o=document.getElementById("open");o.hidden=false;
-  o.textContent=t({nb:"Åpne i Pitch Instincts",en:"Open in Pitch Instincts",pt:"Abrir no Pitch Instincts",it:"Apri in Pitch Instincts",es:"Abrir en Pitch Instincts",fr:"Ouvrir dans Pitch Instincts",sv:"Öppna i Pitch Instincts",da:"Åbn i Pitch Instincts",de:"In Pitch Instincts öffnen",fi:"Avaa Pitch Instinctsissa",ja:"Pitch Instinctsで開く"});
   // Bare de sjekkede verdiene går videre til appen, aldri resten av hashen
-  o.href="treningsapp://tavle?f="+q.f+"&d="+q.d;inAppBox({href:o.href});
+  getApp(t({nb:"Har du appen? Åpne tavla der",en:"Have the app? Open the board there",pt:"Já tem o app? Abra a prancheta nele",it:"Hai già l'app? Apri lì la lavagna",es:"¿Ya tienes la app? Abre la pizarra ahí",fr:"Tu as déjà l'app ? Ouvre le tableau dedans",sv:"Har du appen? Öppna tavlan där",da:"Har du appen? Åbn tavlen der",de:"Hast du die App? Öffne die Tafel dort",fi:"Onko sinulla sovellus? Avaa taulu siinä",ja:"アプリをお持ちですか？アプリで開く"}),"treningsapp://tavle?f="+q.f+"&d="+q.d);
   const rep=document.getElementById("report");rep.hidden=false;
   rep.textContent=t({nb:"Rapporter tavla",en:"Report the board",pt:"Denunciar a prancheta",it:"Segnala la lavagna",es:"Denunciar la pizarra",fr:"Signaler le tableau",sv:"Rapportera tavlan",da:"Anmeld tavlen",de:"Die Tafel melden",fi:"Ilmoita taulusta",ja:"このボードを報告"});
   // Rapporter: til støttesida, der adressen står (e-postadressen står bare på støtte- og personvernsida)
@@ -390,7 +412,7 @@ async function show(){
   // Til prøving mot appens fasit (verdien blir på siden; ingenting sendes)
   document.body.dataset.result="ok";document.body.dataset.info=JSON.stringify(info);
 }
-show();
+getApp();show();
 // Språkvalg i bunnlinja: de andre språkene. Hashen (tavla) følger med.
 (function(){const w=document.getElementById("langswitch");if(w){const names={nb:["Norsk","nb"],en:["English","en"],pt:["Português","pt-BR"],it:["Italiano","it"],es:["Español","es"],fr:["Français","fr"],sv:["Svenska","sv"],da:["Dansk","da"],de:["Deutsch","de"],fi:["Suomi","fi"],ja:["日本語","ja"]};const cur=LANG;w.textContent="";["nb","en","pt","it","es","fr","sv","da","de","fi","ja"].filter(function(x){return x!==cur}).forEach(function(x,i){if(i)w.appendChild(document.createTextNode(" · "));const a=document.createElement("a");a.textContent=names[x][0];a.lang=names[x][1];a.href=location.pathname+"?lang="+x+location.hash;w.appendChild(a)})}})();
 </script></body></html>

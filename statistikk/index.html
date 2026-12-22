@@ -21,7 +21,7 @@
 <meta property="og:image" content="https://pitchinstincts.no/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Pitch Instincts logo">
+<meta property="og:image:alt" content="Football players on a pitch, and the Pitch Instincts logo">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 /* Felles stil for pitchinstincts.no, samme som Hjem i appen (1.29): lys, svakt grønn bakgrunn, hvite kort med runde hjørner,
@@ -29,16 +29,17 @@
    Systemskrift, ingenting hentes fra andre nettsteder. Statistikksiden har en kopi av denne fila lagt inn i selve sida (bygges på nytt hver uke). */
 :root{color-scheme:light dark;
 --bg:#f2f2f7;--glow:rgba(56,168,115,.10);--card:#fff;--cardline:rgba(0,0,0,.05);--cardshadow:0 4px 20px rgba(0,0,0,.06);--sheen:rgba(255,255,255,0);
---text:#000;--muted:#6c6c70;--accent:#1f734a;--glod:#38a873;--iconbg:rgba(56,168,115,.14);--track:rgba(0,0,0,.06);--trackline:rgba(0,0,0,.08);--segtext:rgba(0,0,0,.72);
---rule:rgba(0,0,0,.07);--focus:#1f734a;--heroshadow:rgba(26,153,89,.22);--menu:#fff;--btnbg:#1f734a;--btntext:#fff}
+--text:#000;--muted:#66666b;--accent:#1f734a;--glod:#38a873;--iconbg:rgba(56,168,115,.14);--track:rgba(0,0,0,.06);--trackline:rgba(0,0,0,.08);--segtext:rgba(0,0,0,.72);
+--rule:rgba(0,0,0,.07);--focus:#1f734a;--heroshadow:rgba(26,153,89,.22);--menu:#fff;--bar:rgba(242,242,247,.94);--barline:rgba(0,0,0,.09);--btnbg:#1f734a;--btntext:#fff}
 @media (prefers-color-scheme:dark){:root{
 --bg:#090a0d;--glow:rgba(56,168,115,.14);--card:#1a1c1f;--cardline:rgba(255,255,255,.07);--cardshadow:0 0 0 rgba(0,0,0,0);--sheen:rgba(255,255,255,.05);
 --text:#fff;--muted:#a1a1a8;--accent:#38a873;--iconbg:rgba(56,168,115,.16);--track:rgba(255,255,255,.08);--trackline:rgba(255,255,255,.08);--segtext:rgba(255,255,255,.72);
---rule:rgba(255,255,255,.08);--focus:#64bb92;--heroshadow:rgba(26,153,89,.28);--menu:#26282c;--btnbg:#38a873;--btntext:#000}}
+--rule:rgba(255,255,255,.08);--focus:#64bb92;--heroshadow:rgba(26,153,89,.28);--menu:#26282c;--bar:rgba(9,10,13,.94);--barline:rgba(255,255,255,.12);--btnbg:#38a873;--btntext:#000}}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+/* scroll-padding: linja øverst følger med når man ruller, så ankerlenker og tastaturfokus skal stoppe under den */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:72px}
 html,body{margin:0}
-body{color:var(--text);background:radial-gradient(circle 520px at 100% 0,var(--glow),rgba(56,168,115,0)) no-repeat,var(--bg);font:17px/1.47 -apple-system,BlinkMacSystemFont,system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+body{overflow-x:clip;color:var(--text);background:radial-gradient(circle 520px at 100% 0,var(--glow),rgba(56,168,115,0)) no-repeat,var(--bg);font:17px/1.47 -apple-system,BlinkMacSystemFont,system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
 main{max-width:600px;margin:0 auto;padding:10px max(16px,env(safe-area-inset-right)) 40px max(16px,env(safe-area-inset-left))}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--focus);outline-offset:3px}
@@ -50,25 +51,29 @@ h1,h2,h3{margin:0}
 svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .ico{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--iconbg);color:var(--accent)}
 
-/* Toppen: merket, språket i en pille som Fotball | Futsal, boblen med siste Reel */
-.hero{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:2px 0 8px}
+/* Linja øverst, lik på alle sidene: merket, språkmenyen og «Last ned». Den står fast når man ruller. Bakgrunnen går i full bredde (::before). */
+.hero{position:-webkit-sticky;position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:8px;min-height:56px;margin:-10px 0 8px;padding:6px 0}
+.hero::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:calc(50% - 50vw);width:100vw;background:var(--bar);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--barline)}
+a.getapp{flex:none;display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--btnbg);color:var(--btntext);font-size:15px;font-weight:700;line-height:1.1;white-space:nowrap;text-decoration:none}
+a.getapp:active{transform:scale(.96)}
 a.home{display:flex;align-items:center;gap:9px;min-height:44px;text-decoration:none;flex:1 1 auto;min-width:0;border-radius:12px}
 .logo{display:block;width:32px;height:32px;border-radius:9px;flex:none}
 .brand{font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);white-space:nowrap}
-.langs{flex:none;position:relative}
+@media (max-width:439px){.brand{display:none}}
+.langs{flex:none}
+/* Lista med korte koder vises ikke lenger; /hjem.js leser koden til språkmenyen fra den */
 .seg{display:none}
 .seg,.langmenu summary{align-items:center;border-radius:999px;background:var(--track);box-shadow:inset 0 0 0 1px var(--trackline)}
 .seg a,.seg>span{position:relative;display:grid;place-items:center;min-width:44px;min-height:44px;padding:0 4px;text-decoration:none;font-size:14px;font-weight:600;color:var(--segtext);border-radius:999px}
 .seg a span,.seg>span span,.langmenu summary span{position:relative}
 .seg a.on,.seg>span.on,.langmenu summary .cur{color:#000}
 .seg a.on::before,.seg>span.on::before,.langmenu summary .cur::before{content:"";position:absolute;inset:4px 2px;border-radius:999px;background:var(--glod);box-shadow:0 2px 12px rgba(56,168,115,.45)}
-.langmenu{position:relative}
 .langmenu summary{display:flex;list-style:none;cursor:pointer;min-height:44px;padding:0 10px 0 0;gap:2px;font-size:14px;font-weight:600}
 .langmenu summary::-webkit-details-marker{display:none}
 .langmenu summary .cur{position:relative;display:grid;place-items:center;min-width:48px;min-height:44px}
 .langmenu summary svg{width:14px;height:14px;color:var(--segtext);transition:transform .25s}
 .langmenu[open] summary svg{transform:rotate(180deg)}
-.menu{position:absolute;right:0;top:calc(100% + 8px);z-index:20;min-width:200px;max-height:calc(100vh - 140px);overflow-y:auto;padding:6px;border-radius:18px;background:var(--menu);box-shadow:0 14px 44px rgba(0,0,0,.20),inset 0 0 0 1px var(--cardline)}
+.menu{position:absolute;right:0;top:100%;z-index:20;min-width:200px;max-height:calc(100vh - 80px);max-height:calc(100dvh - 72px);overflow-y:auto;padding:6px;border-radius:18px;background:var(--menu);box-shadow:0 14px 44px rgba(0,0,0,.20),inset 0 0 0 1px var(--cardline)}
 .menu a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:0 12px;border-radius:12px;text-decoration:none;font-size:16px}
 .menu a:hover{background:var(--track)}
 .menu a.on{color:var(--accent);font-weight:600}
@@ -79,7 +84,7 @@ a.home{display:flex;align-items:center;gap:9px;min-height:44px;text-decoration:n
 .menu .top>span{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:0 12px;border-radius:12px;font-size:16px}
 .menu .top>.on{color:var(--accent);font-weight:600}
 .menu .top>.on::after,.menu.chk a.on::after{content:"";width:11px;height:6px;margin:0 3px 4px 0;border-left:2.2px solid currentColor;border-bottom:2.2px solid currentColor;transform:rotate(-45deg)}
-a.bubble{flex:1 1 100%;order:3;display:flex;background:var(--card);box-shadow:var(--cardshadow),inset 0 0 0 1px var(--cardline);align-items:center;gap:10px;min-height:56px;padding:6px 14px 6px 6px;border-radius:24px;text-decoration:none;font-weight:600;font-size:15px;line-height:1.25;color:var(--text)}
+a.bubble{margin:0 0 12px;display:flex;background:var(--card);box-shadow:var(--cardshadow),inset 0 0 0 1px var(--cardline);align-items:center;gap:10px;min-height:56px;padding:6px 14px 6px 6px;border-radius:24px;text-decoration:none;font-weight:600;font-size:15px;line-height:1.25;color:var(--text)}
 a.bubble .chev{width:16px;height:16px;color:var(--muted);margin-left:auto}
 #bubbletext{text-wrap:balance}
 .bubbleico{flex:none;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285aeb 90%)}
@@ -119,15 +124,10 @@ footer a{display:inline-flex;align-items:center;justify-content:center;min-heigh
 
 /* Bredere skjermer */
 @media (min-width:600px){
-main{max-width:720px;padding-top:18px}
-h1{font-size:36px}
-.langs{margin-left:auto}
-a.home{flex:0 0 auto}}
-/* Elleve språk: pillen trenger plass, så den kommer først på de bredeste skjermene; under det er det menyen. */
-@media (min-width:820px){
-.seg{display:flex}.langmenu{display:none}}
+main{max-width:720px}
+h1{font-size:36px}}
 @media (min-width:960px){
-a.bubble{flex:0 1 auto;order:0;max-width:440px}}
+a.bubble{width:fit-content;max-width:440px}}
 
 /* ---- Det under brukes av de andre sidene (ikke forsiden) ---- */
 
@@ -247,7 +247,7 @@ footer{margin-top:32px}
 </style>
 </head>
 <body data-src="/stats.json"><main>
-<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="q" aria-label="Språk"><div class="seg"><a href="?lang=nb" lang="nb" data-l="nb" aria-label="Norsk"><span>NO</span></a><a href="?lang=en" lang="en" data-l="en" aria-label="English"><span>EN</span></a><a href="?lang=pt" lang="pt-BR" data-l="pt" aria-label="Português"><span>PT</span></a><a href="?lang=it" lang="it" data-l="it" aria-label="Italiano"><span>IT</span></a><a href="?lang=es" lang="es" data-l="es" aria-label="Español"><span>ES</span></a><a href="?lang=fr" lang="fr" data-l="fr" aria-label="Français"><span>FR</span></a><a href="?lang=sv" lang="sv" data-l="sv" aria-label="Svenska"><span>SV</span></a><a href="?lang=da" lang="da" data-l="da" aria-label="Dansk"><span>DA</span></a><a href="?lang=de" lang="de" data-l="de" aria-label="Deutsch"><span>DE</span></a><a href="?lang=fi" lang="fi" data-l="fi" aria-label="Suomi"><span>FI</span></a><a href="?lang=ja" lang="ja" data-l="ja" aria-label="日本語"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Språk: Norsk"><span class="cur"><span>NO</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><a href="?lang=nb" lang="nb" data-l="nb">Norsk<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=en" lang="en" data-l="en">English<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=pt" lang="pt-BR" data-l="pt">Português<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=it" lang="it" data-l="it">Italiano<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=es" lang="es" data-l="es">Español<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=fr" lang="fr" data-l="fr">Français<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=sv" lang="sv" data-l="sv">Svenska<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=da" lang="da" data-l="da">Dansk<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=de" lang="de" data-l="de">Deutsch<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=fi" lang="fi" data-l="fi">Suomi<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=ja" lang="ja" data-l="ja">日本語<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a></div></details></nav></div>
+<div class="hero"><a class="home" href="/" aria-label="Pitch Instincts"><img class="logo" src="/logo.png" width="32" height="32" alt=""><span class="brand" aria-hidden="true">Pitch Instincts</span></a><nav class="langs" data-mode="q" aria-label="Språk"><div class="seg"><a href="?lang=nb" lang="nb" data-l="nb" aria-label="Norsk"><span>NO</span></a><a href="?lang=en" lang="en" data-l="en" aria-label="English"><span>EN</span></a><a href="?lang=pt" lang="pt-BR" data-l="pt" aria-label="Português"><span>PT</span></a><a href="?lang=it" lang="it" data-l="it" aria-label="Italiano"><span>IT</span></a><a href="?lang=es" lang="es" data-l="es" aria-label="Español"><span>ES</span></a><a href="?lang=fr" lang="fr" data-l="fr" aria-label="Français"><span>FR</span></a><a href="?lang=sv" lang="sv" data-l="sv" aria-label="Svenska"><span>SV</span></a><a href="?lang=da" lang="da" data-l="da" aria-label="Dansk"><span>DA</span></a><a href="?lang=de" lang="de" data-l="de" aria-label="Deutsch"><span>DE</span></a><a href="?lang=fi" lang="fi" data-l="fi" aria-label="Suomi"><span>FI</span></a><a href="?lang=ja" lang="ja" data-l="ja" aria-label="日本語"><span>JA</span></a></div><details class="langmenu"><summary aria-label="Språk: Norsk"><span class="cur"><span>NO</span></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu"><a href="?lang=nb" lang="nb" data-l="nb">Norsk<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=en" lang="en" data-l="en">English<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=pt" lang="pt-BR" data-l="pt">Português<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=it" lang="it" data-l="it">Italiano<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=es" lang="es" data-l="es">Español<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=fr" lang="fr" data-l="fr">Français<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=sv" lang="sv" data-l="sv">Svenska<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=da" lang="da" data-l="da">Dansk<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=de" lang="de" data-l="de">Deutsch<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=fi" lang="fi" data-l="fi">Suomi<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a><a href="?lang=ja" lang="ja" data-l="ja">日本語<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></a></div></details></nav><a class="getapp" href="/app/?ct=nettside_statistikk">Last ned</a></div>
 <h1 id="title">Pitch Instincts i tall</h1>
 <p class="lead" id="lead">Så mange laster ned appen, og så mange ser Reelsene våre. Åpne tall, samlet, uten enkeltpersoner.</p>
 <p class="upd" id="upd">Oppdatert 21. desember 2026</p>
@@ -283,7 +283,7 @@ footer{margin-top:32px}
 <li>Alt er samlede tall. Ingen enkeltpersoner, ingen sporing og ingen informasjonskapsler på denne siden, og den henter ingenting fra andre nettsteder.</li>
 </ul>
 
-<footer><a href="/">Pitch Instincts</a> · <a id="support" href="/support/">Støtte</a> · <a id="privacy" href="/privacy/">Personvern</a> · <span id="langswitch"></span><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a></footer>
+<footer><a href="/">Pitch Instincts</a> · <a id="support" href="/support/">Støtte</a> · <a id="privacy" href="/privacy/">Personvern</a> · <span id="langswitch"></span><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a> · <a href="https://www.youtube.com/@PitchInstincts">YouTube</a></footer>
 </main>
 <script>
 // Siden leser én fil, stats.json (aggregerte tall), og tegner alt selv: ingen eksterne skript, ingen sporing.
@@ -524,15 +524,30 @@ fetch(src,{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()}
 (function(){
   var d=document.documentElement;
   var WORD={nb:"Språk",en:"Language",pt:"Idioma",it:"Lingua",es:"Idioma",fr:"Langue",sv:"Språk",da:"Sprog",de:"Sprache",fi:"Kieli",ja:"言語"};
+  // «Last ned» i linja øverst. Uten JavaScript og på PC går den til /app/ (begge butikkene); på telefonen rett til riktig butikk, med samme merke (ct).
+  var GET={nb:"Last ned",en:"Download",pt:"Baixar",it:"Scarica",es:"Descargar",fr:"Télécharger",sv:"Ladda ned",da:"Download",de:"Laden",fi:"Lataa",ja:"ダウンロード"};
+  var ua=navigator.userAgent||"",IOS=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1),DROID=/Android/.test(ua);
+  function getapp(){
+    var as=document.querySelectorAll("a.getapp");
+    for(var i=0;i<as.length;i++){
+      var a=as[i],b=a.closest?a.closest(".L"):null,m=/^\/app\/\?ct=([a-z_]+)$/.exec(a.getAttribute("href")||"");
+      a.textContent=GET[String((b||d).lang||d.lang||"nb").slice(0,2).toLowerCase()]||GET.en;
+      if(!m)continue;
+      if(IOS)a.href="https://apps.apple.com/app/apple-store/id6818114354?pt=129520659&ct="+m[1]+"&mt=8";
+      else if(DROID)a.href="https://play.google.com/store/apps/details?id=no.hoff.treningsapp&referrer=utm_source%3Dpitchinstincts.no%26utm_medium%3Dlink%26utm_campaign%3D"+m[1];
+    }
+  }
+  var CT=/[?&]ct=([a-z0-9_-]{1,40})(?=&|$)/.exec(location.search);CT=CT?"&ct="+CT[1]:"";      // kampanjenavnet følger med når språket byttes
   function cur(mode){var l=mode==="hash"?d.getAttribute("data-lang"):d.lang;return String(l||"nb").slice(0,2).toLowerCase()}
   function sync(){
+    getapp();
     var m=/^#(?:nb|en|pt|it|es|fr|sv|da|de|fi|ja)(-[a-z]+)$/.exec(location.hash),rest=m?m[1]:"";
     var navs=document.querySelectorAll("nav.langs");
     for(var i=0;i<navs.length;i++){
       var nav=navs[i],mode=nav.getAttribute("data-mode")||"q",l=cur(mode),as=nav.querySelectorAll("a[data-l]");
       for(var j=0;j<as.length;j++){
         var a=as[j],x=a.getAttribute("data-l");
-        a.href=mode==="q"?location.pathname+"?lang="+x+location.hash:"#"+x+rest;
+        a.href=mode==="q"?location.pathname+"?lang="+x+CT+location.hash:"#"+x+rest;
         if(mode==="static")continue;
         if(x===l){a.classList.add("on");a.setAttribute("aria-current","true")}else{a.classList.remove("on");a.removeAttribute("aria-current")}
       }

@@ -8,15 +8,30 @@
 (function(){
   var d=document.documentElement;
   var WORD={nb:"Språk",en:"Language",pt:"Idioma",it:"Lingua",es:"Idioma",fr:"Langue",sv:"Språk",da:"Sprog",de:"Sprache",fi:"Kieli",ja:"言語"};
+  // «Last ned» i linja øverst. Uten JavaScript og på PC går den til /app/ (begge butikkene); på telefonen rett til riktig butikk, med samme merke (ct).
+  var GET={nb:"Last ned",en:"Download",pt:"Baixar",it:"Scarica",es:"Descargar",fr:"Télécharger",sv:"Ladda ned",da:"Download",de:"Laden",fi:"Lataa",ja:"ダウンロード"};
+  var ua=navigator.userAgent||"",IOS=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1),DROID=/Android/.test(ua);
+  function getapp(){
+    var as=document.querySelectorAll("a.getapp");
+    for(var i=0;i<as.length;i++){
+      var a=as[i],b=a.closest?a.closest(".L"):null,m=/^\/app\/\?ct=([a-z_]+)$/.exec(a.getAttribute("href")||"");
+      a.textContent=GET[String((b||d).lang||d.lang||"nb").slice(0,2).toLowerCase()]||GET.en;
+      if(!m)continue;
+      if(IOS)a.href="https://apps.apple.com/app/apple-store/id6818114354?pt=129520659&ct="+m[1]+"&mt=8";
+      else if(DROID)a.href="https://play.google.com/store/apps/details?id=no.hoff.treningsapp&referrer=utm_source%3Dpitchinstincts.no%26utm_medium%3Dlink%26utm_campaign%3D"+m[1];
+    }
+  }
+  var CT=/[?&]ct=([a-z0-9_-]{1,40})(?=&|$)/.exec(location.search);CT=CT?"&ct="+CT[1]:"";      // kampanjenavnet følger med når språket byttes
   function cur(mode){var l=mode==="hash"?d.getAttribute("data-lang"):d.lang;return String(l||"nb").slice(0,2).toLowerCase()}
   function sync(){
+    getapp();
     var m=/^#(?:nb|en|pt|it|es|fr|sv|da|de|fi|ja)(-[a-z]+)$/.exec(location.hash),rest=m?m[1]:"";
     var navs=document.querySelectorAll("nav.langs");
     for(var i=0;i<navs.length;i++){
       var nav=navs[i],mode=nav.getAttribute("data-mode")||"q",l=cur(mode),as=nav.querySelectorAll("a[data-l]");
       for(var j=0;j<as.length;j++){
         var a=as[j],x=a.getAttribute("data-l");
-        a.href=mode==="q"?location.pathname+"?lang="+x+location.hash:"#"+x+rest;
+        a.href=mode==="q"?location.pathname+"?lang="+x+CT+location.hash:"#"+x+rest;
         if(mode==="static")continue;
         if(x===l){a.classList.add("on");a.setAttribute("aria-current","true")}else{a.classList.remove("on");a.removeAttribute("aria-current")}
       }
