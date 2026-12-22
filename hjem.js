@@ -7,9 +7,9 @@
             hashen (#nb-player blir #en-player), så et åpent svar følger med til det andre språket. */
 (function(){
   var d=document.documentElement;
-  var WORD={nb:"Språk",en:"Language",pt:"Idioma",it:"Lingua",es:"Idioma",fr:"Langue",sv:"Språk",da:"Sprog",de:"Sprache",fi:"Kieli",ja:"言語"};
+  var WORD={nb:"Språk",en:"Language",pt:"Idioma",it:"Lingua",es:"Idioma",fr:"Langue",sv:"Språk",da:"Sprog",de:"Sprache",fi:"Kieli",ja:"言語",ar:"اللغة"};
   // «Last ned» i linja øverst. Uten JavaScript og på PC går den til /app/ (begge butikkene); på telefonen rett til riktig butikk, med samme merke (ct).
-  var GET={nb:"Last ned",en:"Download",pt:"Baixar",it:"Scarica",es:"Descargar",fr:"Télécharger",sv:"Ladda ned",da:"Download",de:"Laden",fi:"Lataa",ja:"ダウンロード"};
+  var GET={nb:"Last ned",en:"Download",pt:"Baixar",it:"Scarica",es:"Descargar",fr:"Télécharger",sv:"Ladda ned",da:"Download",de:"Laden",fi:"Lataa",ja:"ダウンロード",ar:"تنزيل"};
   var ua=navigator.userAgent||"",IOS=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1),DROID=/Android/.test(ua);
   function getapp(){
     var as=document.querySelectorAll("a.getapp");
@@ -25,7 +25,7 @@
   function cur(mode){var l=mode==="hash"?d.getAttribute("data-lang"):d.lang;return String(l||"nb").slice(0,2).toLowerCase()}
   function sync(){
     getapp();
-    var m=/^#(?:nb|en|pt|it|es|fr|sv|da|de|fi|ja)(-[a-z]+)$/.exec(location.hash),rest=m?m[1]:"";
+    var m=/^#(?:nb|en|pt|it|es|fr|sv|da|de|fi|ja|ar)(-[a-z]+)$/.exec(location.hash),rest=m?m[1]:"";
     var navs=document.querySelectorAll("nav.langs");
     for(var i=0;i<navs.length;i++){
       var nav=navs[i],mode=nav.getAttribute("data-mode")||"q",l=cur(mode),as=nav.querySelectorAll("a[data-l]");

@@ -54,7 +54,7 @@ ol.steps li.wait{counter-increment:none;background:transparent;box-shadow:inset 
   var d=document.documentElement;
   /*pickLang*/
   function pickLang(langs,search,hash){
-    var o=/^#(nb|en|pt|it|es|fr|sv|da|de|fi|ja)(?:-[a-z]+)?$/.exec(hash||"")||/[?&]lang=(nb|en|pt|it|es|fr|sv|da|de|fi|ja)(?![a-z])/.exec(search||"");
+    var o=/^#(nb|en|pt|it|es|fr|sv|da|de|fi|ja|ar)(?:-[a-z]+)?$/.exec(hash||"")||/[?&]lang=(nb|en|pt|it|es|fr|sv|da|de|fi|ja|ar)(?![a-z])/.exec(search||"");
     if(o)return o[1];
     var known=false,port=false,ital=false,span=false,fren=false,nw="";
     for(var i=0;langs&&i<langs.length;i++){
@@ -66,7 +66,7 @@ ol.steps li.wait{counter-increment:none;background:transparent;box-shadow:inset 
       if(/^it$/i.test(m[1]))ital=true;
       if(/^es$/i.test(m[1]))span=true;
       if(/^fr$/i.test(m[1]))fren=true;
-      if(!nw&&/^(sv|da|de|fi|ja)$/i.test(m[1]))nw=m[1].toLowerCase();
+      if(!nw&&/^(sv|da|de|fi|ja|ar)$/i.test(m[1]))nw=m[1].toLowerCase();
     }
     return port?"pt":ital?"it":span?"es":fren?"fr":nw?nw:known?"en":"nb";
   }
@@ -74,6 +74,7 @@ ol.steps li.wait{counter-increment:none;background:transparent;box-shadow:inset 
   function lang(){
     var h=location.hash.slice(1),m=/^(nb|en|pt|it|es|fr|sv|da|de|fi|ja)(-[a-z]+)?$/.exec(h);
     var l=pickLang(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language],location.search,location.hash);
+    if(l==="ar")l="en";   // sida finnes ikke på arabisk ennå: engelsk
     d.className="js";d.setAttribute("data-lang",l);d.lang=l==="pt"?"pt-BR":l;
     document.title=l==="nb"?"Pitch Instincts på Android":l==="pt"?"Pitch Instincts no Android":l==="it"?"Pitch Instincts su Android":l==="es"?"Pitch Instincts en Android":l==="fr"?"Pitch Instincts sur Android":l==="sv"||l==="da"?"Pitch Instincts på Android":l==="de"?"Pitch Instincts auf Android":l==="fi"?"Pitch Instincts Androidilla":l==="ja"?"Android版 Pitch Instincts":"Pitch Instincts on Android";
     return m&&m[2]?h:"";

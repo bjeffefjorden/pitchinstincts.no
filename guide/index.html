@@ -77,7 +77,7 @@ footer{margin-top:24px}
   var d=document.documentElement,HAVE=["nb", "en", "sv", "da", "de", "fi", "ja"],TITLES={"nb": "Slik bruker du appen · Pitch Instincts", "en": "How to use the app · Pitch Instincts", "sv": "Så använder du appen · Pitch Instincts", "da": "Sådan bruger du appen · Pitch Instincts", "de": "So benutzt du die App · Pitch Instincts", "fi": "Näin käytät sovellusta · Pitch Instincts", "ja": "アプリの使い方 · Pitch Instincts"};
   /*pickLang*/
   function pickLang(langs,search,hash){
-    var o=/^#(nb|en|pt|it|es|fr|sv|da|de|fi|ja)(?:-[a-z]+)?$/.exec(hash||"")||/[?&]lang=(nb|en|pt|it|es|fr|sv|da|de|fi|ja)(?![a-z])/.exec(search||"");
+    var o=/^#(nb|en|pt|it|es|fr|sv|da|de|fi|ja|ar)(?:-[a-z]+)?$/.exec(hash||"")||/[?&]lang=(nb|en|pt|it|es|fr|sv|da|de|fi|ja|ar)(?![a-z])/.exec(search||"");
     if(o)return o[1];
     var known=false,port=false,ital=false,span=false,fren=false,nw="";
     for(var i=0;langs&&i<langs.length;i++){
@@ -89,7 +89,7 @@ footer{margin-top:24px}
       if(/^it$/i.test(m[1]))ital=true;
       if(/^es$/i.test(m[1]))span=true;
       if(/^fr$/i.test(m[1]))fren=true;
-      if(!nw&&/^(sv|da|de|fi|ja)$/i.test(m[1]))nw=m[1].toLowerCase();
+      if(!nw&&/^(sv|da|de|fi|ja|ar)$/i.test(m[1]))nw=m[1].toLowerCase();
     }
     return port?"pt":ital?"it":span?"es":fren?"fr":nw?nw:known?"en":"nb";
   }
