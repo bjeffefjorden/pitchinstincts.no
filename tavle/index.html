@@ -418,8 +418,6 @@ async function show(){
   document.body.dataset.result="ok";document.body.dataset.info=JSON.stringify(info);
 }
 getApp();show();
-// Bare på arabisk: appen er ikke på arabisk ennå, og det står ved nedlastingen (Ørjan 22. des 2026)
-if(LANG==="ar"){const n=document.createElement("p");n.className="arnote";n.textContent=/*ar:notis_kort*/"التطبيق متوفر اليوم بالإنجليزية ولغات أخرى، والعربية في التحديث القادم.";const g=document.getElementById("get");g.insertBefore(n,g.firstChild)}
 // Språkvalg i bunnlinja: de andre språkene. Hashen (tavla) følger med.
 (function(){const w=document.getElementById("langswitch");if(w){const names={nb:["Norsk","nb"],en:["English","en"],pt:["Português","pt-BR"],it:["Italiano","it"],es:["Español","es"],fr:["Français","fr"],sv:["Svenska","sv"],da:["Dansk","da"],de:["Deutsch","de"],fi:["Suomi","fi"],ja:["日本語","ja"],ar:["العربية","ar"]};const cur=LANG;w.textContent="";["nb","en","pt","it","es","fr","sv","da","de","fi","ja","ar"].filter(function(x){return x!==cur}).forEach(function(x,i){if(i)w.appendChild(document.createTextNode(" · "));const a=document.createElement("a");a.textContent=names[x][0];a.lang=names[x][1];a.href=location.pathname+"?lang="+x+location.hash;w.appendChild(a)})}})();
 </script></body></html>
