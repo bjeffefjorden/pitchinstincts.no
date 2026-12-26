@@ -345,7 +345,7 @@ footer{margin-top:32px}
 <li>Alt er samlede tall. Ingen enkeltpersoner, ingen sporing og ingen informasjonskapsler på denne siden, og den henter ingenting fra andre nettsteder.</li>
 </ul>
 
-<footer><a href="/">Pitch Instincts</a> · <a id="support" href="/support/">Støtte</a> · <a id="privacy" href="/privacy/">Personvern</a> · <span id="langswitch"></span><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a> · <a href="https://www.youtube.com/@PitchInstincts">YouTube</a></footer>
+<footer><a href="/">Pitch Instincts</a> · <a id="support" href="/support/">Støtte</a> · <a id="privacy" href="/privacy/">Personvern</a> · <span id="langswitch"></span><br><a href="https://www.instagram.com/pitch_instincts/">Instagram</a> · <a href="https://www.threads.com/@pitch_instincts">Threads</a> · <a href="https://www.facebook.com/PitchInstincts">Facebook</a><span id="ytfoot" hidden> · <a href="https://www.youtube.com/@PitchInstincts">YouTube</a></span></footer>
 </main>
 <script>
 // Siden leser én fil, stats.json (aggregerte tall), og tegner alt selv: ingen eksterne skript, ingen sporing.
@@ -423,6 +423,8 @@ setText("title",X.title);document.title=t({nb:"Tall",en:"Numbers",pt:"Números",
 setText("lead",X.lead);setText("ownbig",X.ownbig);setText("ownlab",X.ownlab);setText("ownsub",X.ownsub);setText("sampleh",X.sampleh);setText("samplep",X.samplep);setText("rangel",X.range);
 document.getElementById("range").setAttribute("aria-label",X.range);
 setText("reelh",X.reelh);setText("reelsub",X.reelsub);setText("cth",X.cth);setText("ctsub",X.ctsub);setText("fh",X.fh);setText("howh",X.howh);
+// YouTube-lenka vises bare for språkene med egne filmer der
+const YT=["es","ar","ja"].includes(LANG);document.getElementById("ytfoot").hidden=!YT;
 setText("support",t({nb:"Støtte",en:"Support",pt:"Suporte",it:"Supporto",es:"Ayuda",fr:"Assistance",sv:"Support",da:"Support",de:"Support",fi:"Tuki",ja:"サポート",ar:"الدعم"}));setText("privacy",t({nb:"Personvern",en:"Privacy",pt:"Privacidade",it:"Privacy",es:"Privacidad",fr:"Confidentialité",sv:"Integritet",da:"Privatliv",de:"Datenschutz",fi:"Tietosuoja",ja:"プライバシー",ar:"الخصوصية"}));
 (function(){const ul=document.getElementById("how");ul.textContent="";X.how.forEach(function(s){const li=document.createElement("li");li.textContent=s;ul.appendChild(li)})})();
 (function(){const b=document.querySelectorAll("#range button");b[0].textContent=X.r30;b[1].textContent=X.r90;b[2].textContent=X.rall})();
