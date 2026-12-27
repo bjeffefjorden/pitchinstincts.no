@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "sample": false,
- "updated": "2026-12-21",
- "data_through": "2026-12-20",
+ "updated": "2026-12-27",
+ "data_through": "2026-12-26",
  "channels": {
   "instagram": {
-   "followers": 373,
+   "followers": 374,
    "followers_weekly": [
     {
      "week_start": "2026-10-19",
@@ -45,12 +45,12 @@
     },
     {
      "week_start": "2026-12-21",
-     "followers": 373
+     "followers": 374
     }
    ],
-   "views_total": 70126,
-   "likes_total": 846,
-   "posts_published": 142,
+   "views_total": 79565,
+   "likes_total": 945,
+   "posts_published": 150,
    "weekly": [
     {
      "week_start": "2026-10-26",
@@ -91,11 +91,17 @@
      "week_start": "2026-12-14",
      "views": 6969,
      "likes": 64
+    },
+    {
+     "week_start": "2026-12-21",
+     "views": 9439,
+     "likes": 100,
+     "partial": true
     }
    ]
   },
   "facebook": {
-   "followers": 34,
+   "followers": 54,
    "followers_weekly": [
     {
      "week_start": "2026-10-19",
@@ -135,12 +141,12 @@
     },
     {
      "week_start": "2026-12-21",
-     "followers": 34
+     "followers": 54
     }
    ],
-   "views_total": 38110,
-   "likes_total": 99,
-   "posts_published": 151,
+   "views_total": 47550,
+   "likes_total": 135,
+   "posts_published": 160,
    "weekly": [
     {
      "week_start": "2026-10-26",
@@ -181,13 +187,19 @@
      "week_start": "2026-12-14",
      "views": 3027,
      "likes": 9
+    },
+    {
+     "week_start": "2026-12-21",
+     "views": 9440,
+     "likes": 36,
+     "partial": true
     }
    ]
   },
   "app_store": {
-   "downloads_total": 280,
+   "downloads_total": 284,
    "last_7d": 4,
-   "last_30d": 18,
+   "last_30d": 16,
    "weekly": [
     {
      "week_start": "2026-10-05",
@@ -231,13 +243,18 @@
     },
     {
      "week_start": "2026-12-14",
-     "downloads": 4
+     "downloads": 5
+    },
+    {
+     "week_start": "2026-12-21",
+     "downloads": 3,
+     "partial": true
     }
    ]
   },
   "google_play": {
-   "downloads_total": 52,
-   "last_7d": 7,
+   "downloads_total": 55,
+   "last_7d": 4,
    "last_30d": 17,
    "weekly": [
     {
@@ -274,7 +291,11 @@
     },
     {
      "week_start": "2026-12-14",
-     "downloads": 4,
+     "downloads": 5
+    },
+    {
+     "week_start": "2026-12-21",
+     "downloads": 2,
      "partial": true
     }
    ],
@@ -289,7 +310,7 @@
    "hook": "Up. Back. Through.",
    "url": "https://www.instagram.com/reel/DfAp41ugm8M/",
    "date": "2026-10-27",
-   "views": 2964,
+   "views": 2966,
    "likes": 30
   },
   {
@@ -298,7 +319,7 @@
    "hook": "あえて言う。失った後に下がるのは、ただの逃げだ。",
    "url": "https://www.instagram.com/reel/Dg487cTARfb/",
    "date": "2026-12-13",
-   "views": 2450,
+   "views": 2464,
    "likes": 9
   },
   {
@@ -344,7 +365,7 @@
    "url": "https://www.instagram.com/reel/DerfRdci7O4/",
    "date": "2026-10-19",
    "views": 1504,
-   "likes": 27
+   "likes": 26
   },
   {
    "rank": 8,
@@ -352,7 +373,7 @@
    "hook": "The third man is the one nobody is watching.",
    "url": "https://www.instagram.com/reel/DfeMrH9AZw8/",
    "date": "2026-11-08",
-   "views": 1464,
+   "views": 1465,
    "likes": 9
   },
   {
@@ -376,45 +397,44 @@
  ],
  "bubbles": [
   {
+   "h": "Your striker drops to get the ball. The defender follows.",
+   "u": "https://www.instagram.com/reel/DhcXhtuAEFU/"
+  },
+  {
+   "h": "Run straight at goal and the defender gets there first.",
+   "u": "https://www.instagram.com/reel/DhalpPlg96C/"
+  },
+  {
+   "h": "Who has to move? Keeper or defender?",
+   "u": "https://www.instagram.com/reel/DhX1gjGBUfd/"
+  },
+  {
+   "h": "Who did they forget?",
+   "u": "https://www.instagram.com/reel/DhXVKtgA5RE/"
+  },
+  {
+   "h": "Everyone blames the 6. Wrong.",
+   "u": "https://www.instagram.com/reel/DhUnbyZhykG/"
+  },
+  {
+   "h": "Why is nobody free?",
+   "u": "https://www.instagram.com/reel/DhScPKQAPzk/"
+  },
+  {
+   "h": "If your keeper only kicks it long, you play with 10.",
+   "u": "https://www.instagram.com/reel/DhQ8z4igfld/"
+  },
+  {
+   "h": "The diagonal shows you more of your team.",
+   "u": "https://www.instagram.com/reel/DhQbvMLhGsC/"
+  },
+  {
    "h": "Two players pass. The third one wins.",
    "u": "https://www.instagram.com/reel/DhItRL5BsBQ/"
   },
   {
    "h": "Which pass beats two pressers? Wide, back or through?",
    "u": "https://www.instagram.com/reel/DhGjPl6A85S/"
-  },
-  {
-   "h": "Habits are trained, not explained.",
-   "u": "https://www.instagram.com/reel/DhFz6waBiu_/"
-  },
-  {
-   "h": "Eight v two. One touch. Which pass is worth five points?",
-   "u": "https://www.instagram.com/reel/DhFz6PCh_em/"
-  },
-  {
-   "h": "Hot take: you don’t lose to a front three.",
-   "u": "https://www.instagram.com/reel/DhDc5OhBYZs/"
-  },
-  {
-   "h": "Pressing is not running harder. It is knowing when to go.",
-   "u": "https://www.instagram.com/reel/DhDa-mhgB3A/"
-  },
-  {
-   "h": "Every pass in a rondo is a pass from the match.",
-   "u": "https://www.instagram.com/reel/DhAxIj7h63E/"
-  },
-  {
-   "h": "Stop giving the answer. Ask your players.",
-   "u": "https://www.instagram.com/reel/Dg-MafCBJ-G/"
-  },
-  {
-   "h": "あえて言う。5対3で安心した瞬間、ビルドアップは終わる。",
-   "u": "https://www.instagram.com/reel/Dg9yD2FgT7r/",
-   "l": "ja"
-  },
-  {
-   "h": "4v2 rondo that turns into 6v4. 10 players.",
-   "u": "https://www.instagram.com/reel/Dg7ubcZhvH8/"
   }
  ],
  "countries": {
@@ -422,11 +442,11 @@
   "rows": [
    {
     "code": "NO",
-    "downloads": 283
+    "downloads": 285
    },
    {
     "code": "US",
-    "downloads": 11
+    "downloads": 12
    },
    {
     "code": "BR",
@@ -473,6 +493,10 @@
     "downloads": 1
    },
    {
+    "code": "DZ",
+    "downloads": 1
+   },
+   {
     "code": "EG",
     "downloads": 1
    },
@@ -505,6 +529,14 @@
     "downloads": 1
    },
    {
+    "code": "NP",
+    "downloads": 1
+   },
+   {
+    "code": "OM",
+    "downloads": 1
+   },
+   {
     "code": "PE",
     "downloads": 1
    },
@@ -523,6 +555,10 @@
    {
     "code": "TW",
     "downloads": 1
+   },
+   {
+    "code": "ZA",
+    "downloads": 1
    }
   ],
   "other": 0,
@@ -530,11 +566,11 @@
    "app_store": [
     {
      "code": "NO",
-     "downloads": 251
+     "downloads": 253
     },
     {
      "code": "US",
-     "downloads": 11
+     "downloads": 12
     },
     {
      "code": "AU",
@@ -585,6 +621,10 @@
      "downloads": 1
     },
     {
+     "code": "OM",
+     "downloads": 1
+    },
+    {
      "code": "TR",
      "downloads": 1
     }
@@ -619,6 +659,10 @@
      "downloads": 1
     },
     {
+     "code": "DZ",
+     "downloads": 1
+    },
+    {
      "code": "FR",
      "downloads": 1
     },
@@ -636,6 +680,10 @@
     },
     {
      "code": "NG",
+     "downloads": 1
+    },
+    {
+     "code": "NP",
      "downloads": 1
     },
     {
@@ -657,6 +705,10 @@
     {
      "code": "TW",
      "downloads": 1
+    },
+    {
+     "code": "ZA",
+     "downloads": 1
     }
    ]
   }
@@ -672,7 +724,7 @@
   }
  ],
  "app": {
-  "latest_version": "1.32",
-  "exercises": 247
+  "latest_version": "1.33",
+  "exercises": 245
  }
 }
