@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "sample": false,
- "updated": "2026-12-27",
- "data_through": "2026-12-26",
+ "updated": "2026-12-28",
+ "data_through": "2026-12-27",
  "channels": {
   "instagram": {
    "followers": 374,
@@ -45,6 +45,10 @@
     },
     {
      "week_start": "2026-12-21",
+     "followers": 374
+    },
+    {
+     "week_start": "2026-12-28",
      "followers": 374
     }
    ],
@@ -95,8 +99,7 @@
     {
      "week_start": "2026-12-21",
      "views": 9439,
-     "likes": 100,
-     "partial": true
+     "likes": 100
     }
    ]
   },
@@ -141,6 +144,10 @@
     },
     {
      "week_start": "2026-12-21",
+     "followers": 54
+    },
+    {
+     "week_start": "2026-12-28",
      "followers": 54
     }
    ],
@@ -191,14 +198,13 @@
     {
      "week_start": "2026-12-21",
      "views": 9440,
-     "likes": 36,
-     "partial": true
+     "likes": 36
     }
    ]
   },
   "app_store": {
-   "downloads_total": 284,
-   "last_7d": 4,
+   "downloads_total": 286,
+   "last_7d": 5,
    "last_30d": 16,
    "weekly": [
     {
@@ -247,15 +253,14 @@
     },
     {
      "week_start": "2026-12-21",
-     "downloads": 3,
-     "partial": true
+     "downloads": 5
     }
    ]
   },
   "google_play": {
-   "downloads_total": 55,
-   "last_7d": 4,
-   "last_30d": 17,
+   "downloads_total": 57,
+   "last_7d": 5,
+   "last_30d": 18,
    "weekly": [
     {
      "week_start": "2026-10-19",
@@ -295,7 +300,7 @@
     },
     {
      "week_start": "2026-12-21",
-     "downloads": 2,
+     "downloads": 4,
      "partial": true
     }
    ],
@@ -446,7 +451,7 @@
    },
    {
     "code": "US",
-    "downloads": 12
+    "downloads": 13
    },
    {
     "code": "BR",
@@ -454,6 +459,10 @@
    },
    {
     "code": "IT",
+    "downloads": 4
+   },
+   {
+    "code": "QA",
     "downloads": 4
    },
    {
@@ -465,15 +474,15 @@
     "downloads": 3
    },
    {
-    "code": "QA",
-    "downloads": 3
-   },
-   {
     "code": "FI",
     "downloads": 2
    },
    {
     "code": "FR",
+    "downloads": 2
+   },
+   {
+    "code": "KE",
     "downloads": 2
    },
    {
@@ -570,7 +579,7 @@
     },
     {
      "code": "US",
-     "downloads": 12
+     "downloads": 13
     },
     {
      "code": "AU",
@@ -582,7 +591,7 @@
     },
     {
      "code": "QA",
-     "downloads": 2
+     "downloads": 3
     },
     {
      "code": "CN",
@@ -644,6 +653,10 @@
     },
     {
      "code": "JP",
+     "downloads": 2
+    },
+    {
+     "code": "KE",
      "downloads": 2
     },
     {
