@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "sample": false,
- "updated": "2026-12-28",
- "data_through": "2026-12-27",
+ "updated": "2026-12-29",
+ "data_through": "2026-12-28",
  "channels": {
   "instagram": {
-   "followers": 374,
+   "followers": 388,
    "followers_weekly": [
     {
      "week_start": "2026-10-19",
@@ -49,12 +49,12 @@
     },
     {
      "week_start": "2026-12-28",
-     "followers": 374
+     "followers": 388
     }
    ],
-   "views_total": 79565,
-   "likes_total": 945,
-   "posts_published": 150,
+   "views_total": 85214,
+   "likes_total": 1027,
+   "posts_published": 154,
    "weekly": [
     {
      "week_start": "2026-10-26",
@@ -100,11 +100,17 @@
      "week_start": "2026-12-21",
      "views": 9439,
      "likes": 100
+    },
+    {
+     "week_start": "2026-12-28",
+     "views": 5649,
+     "likes": 82,
+     "partial": true
     }
    ]
   },
   "facebook": {
-   "followers": 54,
+   "followers": 56,
    "followers_weekly": [
     {
      "week_start": "2026-10-19",
@@ -148,12 +154,12 @@
     },
     {
      "week_start": "2026-12-28",
-     "followers": 54
+     "followers": 56
     }
    ],
-   "views_total": 47550,
-   "likes_total": 135,
-   "posts_published": 160,
+   "views_total": 50422,
+   "likes_total": 146,
+   "posts_published": 164,
    "weekly": [
     {
      "week_start": "2026-10-26",
@@ -199,13 +205,19 @@
      "week_start": "2026-12-21",
      "views": 9440,
      "likes": 36
+    },
+    {
+     "week_start": "2026-12-28",
+     "views": 2872,
+     "likes": 11,
+     "partial": true
     }
    ]
   },
   "app_store": {
-   "downloads_total": 286,
-   "last_7d": 5,
-   "last_30d": 16,
+   "downloads_total": 287,
+   "last_7d": 6,
+   "last_30d": 17,
    "weekly": [
     {
      "week_start": "2026-10-05",
@@ -253,14 +265,19 @@
     },
     {
      "week_start": "2026-12-21",
-     "downloads": 5
+     "downloads": 6
+    },
+    {
+     "week_start": "2026-12-28",
+     "downloads": 0,
+     "partial": true
     }
    ]
   },
   "google_play": {
    "downloads_total": 57,
    "last_7d": 5,
-   "last_30d": 18,
+   "last_30d": 17,
    "weekly": [
     {
      "week_start": "2026-10-19",
@@ -315,7 +332,7 @@
    "hook": "Up. Back. Through.",
    "url": "https://www.instagram.com/reel/DfAp41ugm8M/",
    "date": "2026-10-27",
-   "views": 2966,
+   "views": 2968,
    "likes": 30
   },
   {
@@ -351,7 +368,7 @@
    "hook": "The third man runs before the ball arrives. ⚽",
    "url": "https://www.instagram.com/reel/DfsDYDiAQ2d/",
    "date": "2026-11-13",
-   "views": 1835,
+   "views": 1836,
    "likes": 28
   },
   {
@@ -360,7 +377,7 @@
    "hook": "Unpopular opinion: crossing is the laziest way to attack. 🐺",
    "url": "https://www.instagram.com/reel/DfJXqz0N4vZ/",
    "date": "2026-10-31",
-   "views": 1512,
+   "views": 1513,
    "likes": 20
   },
   {
@@ -402,6 +419,22 @@
  ],
  "bubbles": [
   {
+   "h": "Your 6 drops. Who is free now?",
+   "u": "https://www.instagram.com/reel/Dhhfaukhok6/"
+  },
+  {
+   "h": "This is part 1. Part 2: what if your 6 drops instead?",
+   "u": "https://www.instagram.com/reel/DhhYo3wh6BP/"
+  },
+  {
+   "h": "Play it now, or wait?",
+   "u": "https://www.instagram.com/reel/Dhe-W_tAAJz/"
+  },
+  {
+   "h": "One stays. All four pay.",
+   "u": "https://www.instagram.com/reel/Dhc_CacBXj_/"
+  },
+  {
    "h": "Your striker drops to get the ball. The defender follows.",
    "u": "https://www.instagram.com/reel/DhcXhtuAEFU/"
   },
@@ -424,22 +457,6 @@
   {
    "h": "Why is nobody free?",
    "u": "https://www.instagram.com/reel/DhScPKQAPzk/"
-  },
-  {
-   "h": "If your keeper only kicks it long, you play with 10.",
-   "u": "https://www.instagram.com/reel/DhQ8z4igfld/"
-  },
-  {
-   "h": "The diagonal shows you more of your team.",
-   "u": "https://www.instagram.com/reel/DhQbvMLhGsC/"
-  },
-  {
-   "h": "Two players pass. The third one wins.",
-   "u": "https://www.instagram.com/reel/DhItRL5BsBQ/"
-  },
-  {
-   "h": "Which pass beats two pressers? Wide, back or through?",
-   "u": "https://www.instagram.com/reel/DhGjPl6A85S/"
   }
  ],
  "countries": {
@@ -474,6 +491,10 @@
     "downloads": 3
    },
    {
+    "code": "CN",
+    "downloads": 2
+   },
+   {
     "code": "FI",
     "downloads": 2
    },
@@ -491,10 +512,6 @@
    },
    {
     "code": "CD",
-    "downloads": 1
-   },
-   {
-    "code": "CN",
     "downloads": 1
    },
    {
@@ -595,7 +612,7 @@
     },
     {
      "code": "CN",
-     "downloads": 1
+     "downloads": 2
     },
     {
      "code": "DK",
